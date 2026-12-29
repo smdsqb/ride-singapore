@@ -22,9 +22,9 @@ test('north then east is one right turn, north then west one left turn', () => {
   const r = turnsOf(line([...steps(0, 0, 0, -100), ...steps(0, -100, 100, -100), [100, -100]]), () => 'B Road'); assert.equal(r.length, 1); assert.equal(r[0].dir, 'right'); assert.ok(Math.abs(r[0].at - 100) < 12, `at ${r[0].at}`)
   assert.equal(turnsOf(line([...steps(0, 0, 0, -100), ...steps(0, -100, -100, -100), [-100, -100]]), () => '')[0].dir, 'left'); assert.equal(turnsOf(line([...steps(0, 0, 0, -200, 20), [0, -200]]), () => '').length, 0)
 })
-test('a route from Inorbit to Cyber Towers follows real roads and counts down', { skip: !existsSync('public/world/roads.json') }, () => {
+test('a route from Gardens by the Bay to Raffles Place follows real roads and counts down', { skip: !existsSync('public/world/roads.json') }, () => {
   const g = new RoadGraph(); g.load(JSON.parse(readFileSync('public/world/roads.json', 'utf8'))); const map = JSON.parse(readFileSync('public/assets/ui/map.json', 'utf8')), at = (id: string) => map.places.find((p: { id: string }) => p.id === id)
-  let drawn = 0; const nav = new Nav(g, () => { drawn++ }), a = at('inorbit'), b = at('cyber-towers'), s = g.nearest(a.x, a.z, 200, undefined, e => e.cls !== 'foot')!, p = { x: s.x, y: s.y, z: s.z, heading: 0 }
+  let drawn = 0; const nav = new Nav(g, () => { drawn++ }), a = at('gardens-by-the-bay'), b = at('raffles-place'), s = g.nearest(a.x, a.z, 200, undefined, e => e.cls !== 'foot')!, p = { x: s.x, y: s.y, z: s.z, heading: 0 }
   nav.go({ x: b.x, z: b.z, name: b.name, id: b.id, r: b.r }, p, 'scooter'); let n = 0; while (!nav.route && n++ < 2000) nav.update(1 / 60, p, 'scooter', false)
   assert.ok(nav.route, 'no route'); const r = nav.route!, crow = Math.hypot(a.x - b.x, a.z - b.z); assert.ok(r.len > crow * .8 && r.len < crow * 3, `${r.len} m for ${crow} m`); assert.ok(drawn >= 2)
   assert.equal(nav.line()!.length, r.n * 2); let arrived = false, was = nav.left, up = 0; for (let i = 0; i < r.n && !arrived; i++) { arrived = nav.update(.2, { x: r.x[i], y: r.y[i], z: r.z[i], heading: 0 }, 'scooter', true); if (nav.left > was + 1) up++; was = nav.left } assert.ok(arrived, 'did not arrive'); assert.equal(up, 0)

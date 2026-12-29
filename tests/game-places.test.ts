@@ -26,9 +26,9 @@ test('positions agree with OpenStreetMap', { skip: !hasRaw }, () => {
     else { const b = e.bounds, m = 12; assert.ok(p.x > toX(b.minlon) - m && p.x < toX(b.maxlon) + m && p.z < toZ(b.minlat) + m && p.z > toZ(b.maxlat) - m, p.id + ' lies outside its element') }
   }
 })
-test('one can ride to every place and every surprise, and back', { skip: !r }, () => {
-  const home = halt(r!, 'home', toX(78.38655), toZ(17.43235)), atlas = new Atlas(r!), bad: string[] = []
-  for (const p of PLACES) { const h = atlas.get(p.id); if (h.off <= 0 && !h.heading) bad.push(p.id + ' has no road'); if (h.off > 60) bad.push(`${p.id}: ${h.off.toFixed(0)} m from the road`); if (!r!.find(home, h) || !r!.find(h, home)) bad.push(p.id + ' cannot be reached') }
+test('one can ride to every place and every surprise, and back', { skip: !r }, () => { // one-way approaches can put a halt up to 75 m from its door
+  const home = halt(r!, 'home', toX(103.8593), toZ(1.2834)), atlas = new Atlas(r!), bad: string[] = []
+  for (const p of PLACES) { const h = atlas.get(p.id); if (h.off <= 0 && !h.heading) bad.push(p.id + ' has no road'); if (h.off > 75) bad.push(`${p.id}: ${h.off.toFixed(0)} m from the road`); if (!r!.find(home, h) || !r!.find(h, home)) bad.push(p.id + ' cannot be reached') }
   for (const s of SECRETS) { const h = halt(r!, s.id, s.x, s.z, s.deck); if (h.off > 45) bad.push(`secret ${s.id}: ${h.off.toFixed(0)} m from the road`); if (!r!.find(home, h)) bad.push('secret ' + s.id) }
   assert.deepEqual(bad, [], source)
 })

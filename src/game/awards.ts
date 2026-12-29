@@ -36,8 +36,8 @@ const BASE: readonly AwardDef[] = [
   { id: 'sunrise', name: 'Before the milk', text: 'On the cable bridge at sunrise. Only the walkers and you.', test: (_, r) => r.onBridge && r.hour > 5.8 && r.hour < 6.8 },
   { id: 'night', name: 'Raatko chai', text: 'Riding at three at night. The dogs have noted your number plate.', test: (_, r) => r.hour >= 2.9 && r.hour < 4 && r.speed > 3 },
   { id: 'signal', name: 'Patience is also a gear', text: 'You stood still for a whole minute. In HITEC City. Voluntarily.', test: (_, r) => r.still >= 60 && r.metres > 300 },
-  { id: 'trial1', name: 'Timepass, but timed', text: 'You finished a time trial. The clock was honest about it.', test: s => gold(s) >= 1 },
-  { id: 'trials', name: 'Four roads, one hurry', text: 'A time on every course. The ghosts talk about you.', test: s => gold(s) >= TRIALS.length },
+  // the time-trial awards return with the island's courses
+  // the four-courses award returns with the island's time trials
   { id: 'rich', name: 'Biryani for the whole lane', text: 'Five thousand rupees earned. Everybody has already heard.', test: s => s.rupees >= 5000 },
 ]
 const LOCAL: AwardDef[] = [

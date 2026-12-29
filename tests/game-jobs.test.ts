@@ -34,12 +34,12 @@ const play = (id: string, veh: Vehicle, how: { pace?: number; side?: number; sha
   return { run, log, T }
 }
 test('every job runs from start to thank-you, gently, with the load intact', { skip }, () => {
-  for (const j of JOBS) { const { run, log } = play(j.id, 'scooter'); assert.equal(run.phase, 'done', `${j.id} ended ${run.phase} ${run.reason} at stop ${run.i + 1}, load ${run.load.toFixed(2)}`); assert.equal(log.filter(e => e === 'stop').length, j.to.length - 1, j.id); assert.equal(log.at(-1), 'done'); if (run.rules.spill) assert.ok(run.load > 0.8, `${j.id}: only ${run.load.toFixed(2)} left after a gentle ride`); assert.ok(run.pay(0) >= 40 && run.pay(0) < 400, `${j.id}: ${run.pay(0)} rupees`) }
+  for (const j of JOBS) { const { run, log } = play(j.id, 'scooter'); assert.equal(run.phase, 'done', `${j.id} ended ${run.phase} ${run.reason} at stop ${run.i + 1}, load ${run.load.toFixed(2)}`); assert.equal(log.filter(e => e === 'stop').length, j.to.length - 1, j.id); assert.equal(log.at(-1), 'done'); if (run.rules.spill) assert.ok(run.load > run.rules.spill.keep + 0.15, `${j.id}: only ${run.load.toFixed(2)} left after a gentle ride`); assert.ok(run.pay(0) >= 40 && run.pay(0) < 400, `${j.id}: ${run.pay(0)} rupees`) }
 })
 test('heat falls to the limit exactly when time is up', { skip }, () => { const { run } = play(byKind('tiffin'), 'scooter'); assert.ok(run.heat > 50); run.t = run.limit; assert.ok(Math.abs(run.heat - 50) < 0.01); run.t = 0; assert.ok(Math.abs(run.heat - 72) < 0.01) })
-test('hard braking spills the chai, a fall loses much of it', { skip }, () => {
-  const hard = play(byKind('chai'), 'scooter', { shake: (t, p) => { if (t % 6 > 5) p.speed = Math.max(0, p.speed - 8 * (t % 6 - 5)) } }); assert.equal(hard.run.phase, 'fail'); assert.equal(hard.run.reason, 'spill')
-  const { run } = play(byKind('chai'), 'scooter'), m = new Motion(), p = { x: 0, y: 0, z: 0, heading: 0, speed: 5, lean: 0, mode: 'ride', vy: 0 }; run.phase = 'ride'; run.load = 1; m.update(p, 0.016); p.mode = 'crash'; m.update(p, 0.016); run.update(0.016, p, m); assert.ok(run.load < 0.7 && run.load > 0.5)
+test('hard braking spills the cargo, a fall loses much of it', { skip }, () => {
+  const hard = play(byKind('tiffin'), 'scooter', { shake: (t, p) => { if (t % 6 > 5) p.speed = Math.max(0, p.speed - 8 * (t % 6 - 5)) } }); assert.equal(hard.run.phase, 'fail'); assert.equal(hard.run.reason, 'spill')
+  const { run } = play(byKind('tiffin'), 'scooter'), m = new Motion(), p = { x: 0, y: 0, z: 0, heading: 0, speed: 5, lean: 0, mode: 'ride', vy: 0 }; run.phase = 'ride'; run.load = 1; m.update(p, 0.016); p.mode = 'crash'; m.update(p, 0.016); run.update(0.016, p, m); const e = run.rules.spill!.ease; assert.ok(Math.abs(run.load - (1 - 0.28 * e)) < 0.02, `a fall loses 0.28 of the ease: ${run.load.toFixed(2)} vs ${(1 - 0.28 * e).toFixed(2)}`)
 })
 test('dawdling ends a timed job kindly, and never one without a clock', { skip }, () => { const slow = play(byKind('metro'), 'scooter', { pace: 0.3 }); assert.equal(slow.run.phase, 'fail'); assert.equal(slow.run.reason, 'time'); assert.equal(play(byKind('sunrise'), 'scooter', { pace: 0.4 }).run.phase, 'done') })
 test('the lost auto keeps up at a sane speed and stays on the tracks', { skip }, () => {

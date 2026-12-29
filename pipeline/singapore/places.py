@@ -12,7 +12,7 @@ from geo import ROOT, WORLD, Clock, load, ll2xz
 # (id, name, local, kind, lon, lat, r, keywords)
 PLACES = [
     ('marina-bay-sands', 'Marina Bay Sands', '滨海湾金沙', 'hotel', 103.8607, 1.2834, 150, 'hotel casino skypark mall 滨海湾金沙'),
-    ('gardens-by-the-bay', 'Gardens by the Bay', '滨海湾花园', 'park', 103.8637, 1.2816, 260, 'gardens supertrees conservatory cloud forest 花园'),
+    ('gardens-by-the-bay', 'Gardens by the Bay', '滨海湾花园', 'park', 103.8660, 1.2830, 260, 'gardens supertrees conservatory cloud forest 花园'),
     ('merlion-park', 'Merlion Park', '鱼尾狮公园', 'park', 103.8544, 1.2868, 60, 'merlion lion fountain 鱼尾狮'),
     ('artscience-museum', 'ArtScience Museum', '艺术科学博物馆', 'museum', 103.8597, 1.2838, 60, 'museum lotus artscience 博物馆'),
     ('marina-bay', 'Marina Bay waterfront', '滨海湾', 'lake', 103.8553, 1.2870, 0, 'bay water promenade 滨海湾'),
@@ -26,7 +26,7 @@ PLACES = [
     ('esplanade', 'Esplanade Theatres', '滨海艺术中心', 'theatre', 103.8555, 1.2915, 70, 'esplanade durian theatre 滨海艺术中心'),
     ('marina-square', 'Marina Square', '美年径', 'mall', 103.8575, 1.2925, 90, 'mall shopping millenia 美年广场'),
     ('suntec', 'Suntec City', '新达城', 'mall', 103.8580, 1.2965, 110, 'suntec fountain mall 新达城'),
-    ('singapore-flyer', 'Singapore Flyer', '新加坡摩天观景轮', 'wheel', 103.8697, 1.2893, 70, 'flyer wheel ferris 摩天轮'),
+    ('singapore-flyer', 'Singapore Flyer', '新加坡摩天观景轮', 'landmark', 103.8688, 1.2815, 70, 'flyer wheel ferris 摩天轮'),
     ('marina-barrage', 'Marina Barrage', '滨海堤坝', 'bridge', 103.8705, 1.2800, 80, 'barrage dam reservoir 滨海堤坝'),
     ('helix-bridge', 'Helix Bridge', '双螺旋桥', 'bridge', 103.8595, 1.2870, 0, 'helix bridge 双螺旋桥'),
     ('fullerton', 'The Fullerton Hotel', '富丽敦酒店', 'hotel', 103.8530, 1.2860, 50, 'fullerton hotel post office 富丽敦'),

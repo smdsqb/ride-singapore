@@ -6,21 +6,22 @@ import { toX, toZ } from '../core/geo.ts'
 /** Where it begins: Inorbit Mall Road in front of Sattva Knowledge City, its towers on the right, Inorbit and the lake ahead (the user's wish; the same point as START in core/main.ts). */
 export const BEGIN = start
 /** Mid-water on the carriageway that leaves the Inorbit side (OSM way 852586032). */
-export const END = { x: toX(103.8544), z: toZ(1.2868), deck: false }
+export const END = { x: -241.04, z: 165.17, deck: false }   // where the streets meet Raffles Place
 /** Golden hour: the sun stands about 5 degrees high in core/env.ts. */
 export const GOLD = 17.4
-export const DESTINATION = { id:'merlion-park', icon:'flag', name:'Merlion Park', task:'To the Merlion' }
+export const DESTINATION = { id:'raffles-place', icon:'flag', name:'Raffles Place', task:'To Raffles Place' }
 export type Lesson = { teach: First['teach']; text: string; sub: string; /** seconds after which it lets one go on anyway */ long: number }
 export const LESSONS: Lesson[] = schoolLessons.length && MIYAPUR ? [] : [
   { teach: 'go', text: 'Set off', sub: 'Marina Bay is ahead, the Merlion and the river to your right.', long: 25 },
   { teach: 'steer', text: 'Lean left, then right', sub: 'Keep to the left side of the road. Everybody does, mostly.', long: 14 },
   { teach: 'brake', text: 'Brake once, softly', sub: 'One day there will be kopi on the back.', long: 12 },
   { teach: 'horn', text: 'Say hello with the bell', sub: 'Along the promenade, it is a greeting.', long: 12 },
-  { teach: 'ride', text: 'Now ride on to the Merlion', sub: 'The sun is doing the rest.', long: 1e9 },
+  { teach: 'ride', text: 'Now ride on to Raffles Place', sub: 'The sun is doing the rest.', long: 1e9 },
 ]
 export interface Hands { throttle: number; brake: number; steer: number; horn: boolean }
 export class FirstRide {
   i = 0; t = 0; all = 0; done = 0; private l = 0; private r = 0; private from = 0; private horn = false; private far0 = 0; far = 0; readonly view: First = { teach: 'go', text: '', sub: '', step: 1, steps: LESSONS.length, done: 0 }
+  farBest = 1e9; px = 0; pz = 0; ex = 0; ez = 0; awayRide = 0
   constructor() { this.show() }
   private show() { const l = LESSONS[this.i], v = this.view; v.teach = l.teach; v.text = l.text; v.sub = l.sub; v.step = this.i + 1; v.done = 0 }
   /** Returns 'next' when the lesson changed, 'end' on the bridge, 'away' if the rider went for a ride of their own. */
@@ -39,7 +40,14 @@ export class FirstRide {
     }
     this.view.done = this.done = d
     if (MIYAPUR ? this.far<9 && v<.56 : this.far<16) return 'end'
-    if ((MIYAPUR && this.i<4 && (p.z>168 || p.x>658 || p.x<582)) || this.far > this.far0 + 260 || this.all > 420) return 'away'
+    // 'Away' is giving up on the destination: riding away from it, further
+    // than the best approach, for most of a minute and a half — however the
+    // city's one-way streets may swing the road there.
+    if (this.far < this.farBest) this.farBest = this.far
+    const awayDot = this.far === 0 ? 1 : ((p.x - this.px) * (END.x - p.x) + (p.z - this.pz) * (END.z - p.z)) / (Math.hypot(p.x - this.px, p.z - this.pz) * this.far || 1)
+    this.awayRide = awayDot < -0.2 && this.far > this.farBest + 40 ? this.awayRide + dt : Math.max(0, this.awayRide - dt * 2)
+    this.px = p.x; this.pz = p.z
+    if ((MIYAPUR && this.i<4 && (p.z>168 || p.x>658 || p.x<582)) || (this.awayRide > 90 && this.far > this.farBest + 40) || this.all > 900) return 'away'
     if (this.i < LESSONS.length - 1 && (d >= 1 || (this.t > LESSONS[this.i].long && v > 1))) { this.i++; this.t = 0; this.show(); return 'next' }
     return ''
   }

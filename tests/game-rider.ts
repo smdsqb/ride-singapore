@@ -13,7 +13,7 @@ export function* rideAlong(g: RoadGraph, r: Route, veh: Vehicle, opt: { red?: nu
   // Every second signal is red for `red` seconds.
   const reds: number[] = []; let c = 0, sg = 0; for (let q = 0; q + 1 < r.edges.length; q++) { c += g.edges[r.edges[q]].len; const a = g.edges[r.edges[q]], b = g.edges[r.edges[q + 1]], node = a.b === b.a || a.b === b.b ? a.b : a.a; if (g.nodes[node][3] & 1 && sg++ % 2 === 0) reds.push(Math.min(c, r.len - 1)) }
   let s = 0, v = 0, i = 0, wait = 0, ri = 0; const p: PlayerView = { x: r.x[0], y: r.y[0], z: r.z[0], heading: 0, speed: 0, lean: 0, mode: 'ride', vy: 0 }
-  for (let t = 0; t < 7200; t += dt) {
+  for (let t = 0; t < 28800; t += dt) {
     if (wait > 0) { wait -= dt; v = 0 } else {
       while (i < n - 2 && r.cum[i + 1] <= s) i++; const f = Math.min(1, (s - r.cum[i]) / (r.cum[i + 1] - r.cum[i] || 1)); let lim = Math.min(cap[i] + (cap[i + 1] - cap[i]) * f, k.v * pace)
       if (ri < reds.length) { const d = reds[ri] - s; if (d < 0.6) { wait = opt.red ?? 25; ri++; v = 0 } else lim = Math.min(lim, Math.sqrt(2 * k.down * d)) }

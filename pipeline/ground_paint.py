@@ -183,8 +183,11 @@ def main():
     if ht is not None: keep[ht.query(G, predicate='intersects')[0]] = False
     c(len(G), 'strokes,', int(keep.sum()), 'kept')
 
-    # speed breakers
+    # speed breakers: none on this island's roads
     B = []
+    if SINGAPORE:
+        save('paint', {'geom': G[keep], 'tree': STRtree(G[keep]), 'org': np.array(S.o)[keep], 'dir': np.array(S.d)[keep], 'col': np.array(S.c, np.uint8)[keep], 'wear': np.array(S.w, float)[keep], 'bumps': []}); c('no breakers')
+        return
     def breaker(i, s, wid, h):
         e, ln = E[i], lines[i]; x = ln.at(s); d = ln.at(s + .5) - ln.at(s - .5); q = Point(x)
         if any(abs(b[0] - x[0]) + abs(b[1] - x[1]) < 45 for b in B[-60:]) or (ht is not None and len(ht.query(q, predicate='dwithin', distance=6))): return
