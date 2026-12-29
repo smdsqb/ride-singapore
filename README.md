@@ -14,8 +14,6 @@ Ride a bicycle, a scooter or a motorbike around Marina Bay and the Downtown Core
 - Traffic that drives on the left, people, weather, and a day that passes.
 - Built with [three.js](https://threejs.org) (WebGPU, with WebGL 2 as the fallback) and TypeScript. No ready-made game engine, and no server behind the game.
 
-This is a fork of [Ride Hyderabad](https://github.com/Saimanish123/ride-hyderabad) by Saimanish and contributors — the engine, the traffic and the idea are theirs; the city here is Singapore's. Under the [GNU AGPL](LICENSE), version 3 or later, like the original.
-
 ## Run it
 
 You need [Node.js](https://nodejs.org) 24, Git and about 1 GB of free disk space.
@@ -67,5 +65,3 @@ Deploying on Vercel works out of the box: `npm run build` produces `dist/`.
 The code is under the [GNU AGPL](LICENSE), version 3 or later: use it and change it as you like, but whoever puts a changed version online must offer its source code too. The city data is ODbL, and third-party art keeps its own licence. [LICENSING.md](LICENSING.md) says which is which. **Read it before you reuse anything.**
 
 Buildings, shops and offices carry their real names because the game shows a real place. The names and trademarks belong to their owners. None of them made, sponsored or approved this game. What the drivers and people in the game do and say is invented.
-
-Based on [Ride Hyderabad](https://github.com/Saimanish123/ride-hyderabad), which was inspired by [Bike NYC](https://bikenyc.netlify.app).
