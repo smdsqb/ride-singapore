@@ -1,6 +1,6 @@
 // Where one really stops for a place: the nearest road one can ride to, and a spot at its left edge for the person or the marker. Pure.
 import { MIYAPUR } from '../districts/active.ts'
-import { pickups } from '../districts/miyapur/curbs.ts'
+import { pickups } from '../districts/legacy.ts'
 import type { OnRoad, RoadGraph } from '../core/roads.ts'
 import { toX, toZ } from '../core/geo.ts'
 import { PLACES, type Place } from './places.ts'
@@ -26,7 +26,7 @@ export class Atlas {
   readonly halts = new Map<string, Halt>()
   constructor(r: Router, places: readonly Place[] = PLACES) {
     for (const p of places) {
-      const curb = MIYAPUR ? pickups[p.id] : undefined
+      const curb = (MIYAPUR ? pickups[p.id] : undefined) as unknown as number[] | undefined
       this.halts.set(p.id, curb ? halt(r,p.id,curb[0],curb[1],false,curb[2]) : halt(r,p.id,p.x,p.z,p.deck))
     }
     for (const k in SPOTS) this.halts.set(k, halt(r,k,toX(SPOTS[k].lon),toZ(SPOTS[k].lat)))

@@ -1,14 +1,8 @@
 {
-  "name": "sg-3d",
+  "name": "ride-singapore",
   "private": true,
   "version": "0.1.0",
-  "description": "Ride a cycle, a scooter or a motorbike around Marina Bay and the Downtown Core of Singapore, in your browser",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Saimanish123/ride-hyderabad.git"
-  },
-  "bugs": "https://github.com/Saimanish123/ride-hyderabad/issues",
-  "homepage": "https://ride-hyderabad.pages.dev",
+  "description": "Ride around Marina Bay and the Downtown Core of Singapore, in your browser",
   "license": "AGPL-3.0-or-later",
   "engines": {
     "node": ">=24"

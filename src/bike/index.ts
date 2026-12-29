@@ -4,9 +4,9 @@ import { BufferGeometry, Mesh, Quaternion, Vector3 } from 'three/webgpu'
 import { audio } from '../audio/api'
 import { LAYER, type Ctx, type System } from '../core/types'
 import { MOVER } from '../core/movers'
-import type { Carrier } from '../districts/miyapur/cargo/index.ts'
+import type { Carrier } from '../districts/legacy.ts'
 import { MIYAPUR } from '../districts/active.ts'
-import { easeTurn, paceLesson } from '../districts/miyapur/lesson.ts'
+import { easeTurn, paceLesson } from '../districts/legacy.ts'
 import { game } from '../game/store'
 import { BOUNDS } from '../core/geo'
 import { onPrefs, prefs, setPref } from '../ui/prefs'
@@ -224,7 +224,7 @@ const sys: System = {
   async init(ctx) {
     C = ctx; const p = ctx.player, want = (ctx.params.get('vehicle') || prefs.vehicle || p.vehicle || 'bullet') as VehicleId, id = IDS.includes(want) ? want : 'bullet'
     const [list, bumps, dec, who] = await Promise.all([ctx.assets.json('assets/vehicles/vehicles.json').catch(() => null), ctx.assets.json('world/bumps.json').catch(() => []), import('three/addons/libs/meshopt_decoder.module.js').catch(() => null), ctx.params.get('rider') === 'old' ? null : ctx.assets.bin('assets/people/rider.glb').then(b => readPerson(b as any, !!ctx.quality.small)).catch(e => { console.warn('[bike] rider.glb', e); return null })])
-    if (MIYAPUR) { const { Carrier } = await import('../districts/miyapur/cargo/index.ts'); parcels=new Carrier(ctx) }
+    if (MIYAPUR) { const { Carrier } = await import('../districts/legacy.ts'); parcels=new Carrier(ctx) }
     entries = ((list as any)?.vehicles ?? []).filter((v: any) => v.player); decoder = (dec as any)?.MeshoptDecoder ?? null
     world = { ground: ctx.ground, solids: ctx.solids, movers: ctx.movers, roads: ctx.roads as any, bumps: new Bumps(Array.isArray(bumps) ? bumps : []), moverAge: 0, wet: 0, windX: 0, windZ: 0 }
     bike = new Bike(id); cam = new CameraRig(); seen = Object.create(bike.out, { riderOff: { value: true }, riderX: { value: 0, writable: true }, riderY: { value: 0, writable: true }, riderZ: { value: 0, writable: true } })

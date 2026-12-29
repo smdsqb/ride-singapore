@@ -17,7 +17,7 @@ from shapely import Polygon, box, Point as Pt
 
 import bake_buildings as city
 import buildings_lib as lib
-from miyapur import skyline
+from . import skyline
 
 from geo import ROOT, WORLD, Grid, ll2xz, load, load_osm
 from .level import EXTENT

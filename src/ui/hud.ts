@@ -99,7 +99,7 @@ export class Hud {
   }
   card(c: Card) {
     if (c.line) this.speak({ text: c.line.text, roman: c.line.roman, mean: c.line.mean, till: performance.now() / 1000 + Math.max(4, c.secs), min: performance.now() / 1000 + 2 })
-    const bits = [...(c.rupees ? [`₹${c.rupees}`] : []), ...c.bits]; this.show({ id: c.kind + c.id + (c.kind === 'place' ? '' : performance.now()), secs: c.secs || 5, bad: c.kind === 'fail', now: MIYAPUR && (c.kind==='job'||c.kind==='fail'), kids: [h('p.te', { lang: 'te' }, c.te), h('h2', c.title), c.body ? h('p', c.body) : '', bits.length ? h('p.bits', ...bits.map((b, i) => h(c.rupees && !i ? 'b' : 'span', b))) : ''] })
+    const bits = [...(c.rupees ? [`S$${c.rupees}`] : []), ...c.bits]; this.show({ id: c.kind + c.id + (c.kind === 'place' ? '' : performance.now()), secs: c.secs || 5, bad: c.kind === 'fail', now: MIYAPUR && (c.kind==='job'||c.kind==='fail'), kids: [h('p.te', { lang: 'te' }, c.te), h('h2', c.title), c.body ? h('p', c.body) : '', bits.length ? h('p.bits', ...bits.map((b, i) => h(c.rupees && !i ? 'b' : 'span', b))) : ''] })
   }
   /** The day runs on to another moment: its name and the running hour, until shortly after it has arrived. */
   moment(m: Moment) { this.momName.set(m.name); this.momTe.set(m.te); this.momTill = 1e9; this.momOn.set(true); this.live.textContent = `${m.name}, ${clock(m.hour, prefs.clock24)}`; this.wake() }

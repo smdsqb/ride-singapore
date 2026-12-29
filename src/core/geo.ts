@@ -1,12 +1,10 @@
 // Conversions between latitude/longitude and the game's local metres. Same constants as pipeline/geo.py.
-import { MIYAPUR } from '../districts/active.ts'
-import region from '../districts/miyapur.json' with { type: 'json' }
-// The main world is Singapore (Downtown Core around Marina Bay); the optional
-// second district is Miyapur. Constants agree with pipeline/geo.py.
-import region0 from '../districts/singapore.json' with { type: 'json' }
-export const LAT0 = MIYAPUR ? region.lat : region0.lat, LON0 = MIYAPUR ? region.lon : region0.lon, MX = MIYAPUR ? 106212 : region0.mx, MZ = MIYAPUR ? 110668 : region0.mz, SEA = MIYAPUR ? 560 : region0.sea
+import region from '../districts/singapore.json' with { type: 'json' }
+// The world is Singapore: the Downtown Core around Marina Bay. Constants agree
+// with pipeline/geo.py under HYD_DISTRICT=singapore.
+export const LAT0 = region.lat, LON0 = region.lon, MX = region.mx, MZ = region.mz, SEA = region.sea
 export const TILE = 256
-export const BOUNDS = MIYAPUR ? region.bounds : region0.bounds
+export const BOUNDS = region.bounds
 export const toX = (lon: number) => (lon - LON0) * MX
 export const toZ = (lat: number) => -(lat - LAT0) * MZ
 export const toLon = (x: number) => LON0 + x / MX

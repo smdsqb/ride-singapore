@@ -61,7 +61,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: non
   // Where the ride begins: ?ll=lat,lon,heading or the same start as src/core/main.ts.
   const params = new URLSearchParams(location.search), miyapur = params.get('district') === 'miyapur'
   if (miyapur) {
-    document.title = 'Ride Singapore · Miyapur'
+    document.title = 'Ride Singapore'
     $('h1', cover).textContent = 'Miyapur · మియాపూర్'
     $('.help', cover).textContent += ' This area is in beta: not every building is checked yet.'
   }

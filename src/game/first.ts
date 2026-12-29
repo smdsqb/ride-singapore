@@ -1,24 +1,22 @@
 // The first ride: five small lessons learned by doing, from Knowledge City past Inorbit to the middle of the cable bridge, while the sun goes golden. Pure.
 import { MIYAPUR, start } from '../districts/active.ts'
-import { schoolLessons, schoolProgress } from '../districts/miyapur/lesson.ts'
+import { schoolLessons, schoolProgress } from '../districts/legacy.ts'
 import type { First } from './store.ts'
 import { toX, toZ } from '../core/geo.ts'
 /** Where it begins: Inorbit Mall Road in front of Sattva Knowledge City, its towers on the right, Inorbit and the lake ahead (the user's wish; the same point as START in core/main.ts). */
 export const BEGIN = start
 /** Mid-water on the carriageway that leaves the Inorbit side (OSM way 852586032). */
-export const END = MIYAPUR ? { x:621.9, z:-56.6, deck:false } : { x: toX(78.38994), z: toZ(17.43177), deck: true }
+export const END = { x: toX(103.8544), z: toZ(1.2868), deck: false }
 /** Golden hour: the sun stands about 5 degrees high in core/env.ts. */
 export const GOLD = 17.4
-export const DESTINATION = MIYAPUR
-  ? { id:'community', icon:'book', name:'MRWA Community Center', task:'Stop at the book exchange' }
-  : { id:'bridge', icon:'bridge', name:'Cable bridge', task:'To the cable bridge' }
+export const DESTINATION = { id:'merlion-park', icon:'flag', name:'Merlion Park', task:'To the Merlion' }
 export type Lesson = { teach: First['teach']; text: string; sub: string; /** seconds after which it lets one go on anyway */ long: number }
-export const LESSONS: Lesson[] = MIYAPUR ? schoolLessons : [
-  { teach: 'go', text: 'Set off', sub: 'Knowledge City is on your right, Inorbit and the lake are ahead.', long: 25 },
+export const LESSONS: Lesson[] = schoolLessons.length && MIYAPUR ? [] : [
+  { teach: 'go', text: 'Set off', sub: 'Marina Bay is ahead, the Merlion and the river to your right.', long: 25 },
   { teach: 'steer', text: 'Lean left, then right', sub: 'Keep to the left side of the road. Everybody does, mostly.', long: 14 },
-  { teach: 'brake', text: 'Brake once, softly', sub: 'One day there will be chai on the back.', long: 12 },
-  { teach: 'horn', text: 'Say hello with the bell', sub: 'In Hyderabad this is a greeting.', long: 12 },
-  { teach: 'ride', text: 'Now ride on to the cable bridge', sub: 'The sun is doing the rest.', long: 1e9 },
+  { teach: 'brake', text: 'Brake once, softly', sub: 'One day there will be kopi on the back.', long: 12 },
+  { teach: 'horn', text: 'Say hello with the bell', sub: 'Along the promenade, it is a greeting.', long: 12 },
+  { teach: 'ride', text: 'Now ride on to the Merlion', sub: 'The sun is doing the rest.', long: 1e9 },
 ]
 export interface Hands { throttle: number; brake: number; steer: number; horn: boolean }
 export class FirstRide {
