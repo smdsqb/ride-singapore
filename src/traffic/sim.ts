@@ -17,7 +17,7 @@ export interface World { hour: number; /** 0..1 */ rain: number; wet: number }
 /** CONTRA: a two-wheeler riding against a one-way carriageway along the kerb, to save a U-turn */
 /** Seconds over which horns are counted. */ const HEAR = 40
 export const MODE = { DRIVE: 0, DWELL: 1, SHELTER: 2, ENDED: 3, CONTRA: 4, /** hit by somebody on foot: stands until `until`, or until release() */ HELD: 5 } as const
-export const TAG = { CAB: 1, ELECTRIC: 2, CRAWL: 4 } as const
+export const TAG = { CAB: 1, ELECTRIC: 2, CRAWL: 4, POLICE: 8, AMBULANCE: 16 } as const
 export const WHY = { FREE: 0, LEAD: 1, LINE: 2, YIELD: 3, STOP: 4, PLAYER: 5, END: 6 } as const
 export const OBST = 96
 const KS = 9, NB = 72, ADJ = 10, CELL = 12, HASH = 2048, BIG = 1e9
@@ -252,7 +252,8 @@ export class TrafficSim {
     const { net, me, rng } = this, q = this.stands[k], l = q.link, s = q.at[p], c = this.p; let i = -1; for (let n = 0; n < this.cap; n++) if (!this.on[n]) { i = n; break } if (i < 0) return
     const ty = typeFor(q.kind, rng.next()), t = this.types[ty]; net.at(l, s, 0, c); const d = c.lo + this.kerb[l] + t.W / 2; net.at(l, s, d, c); const X = c.x, Z = c.z
     for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) for (let j = this.head[cell(X + a * CELL, Z + b * CELL)]; j >= 0; j = this.nxt[j]) if (Math.hypot(this.x[j] - X, this.z[j] - Z) < 0.4 + (j < this.cap && this.standOf[j] === k ? 2.5 : this.hl[j] + t.L / 2) && Math.abs(this.y[j] - c.y) < 3) return
-    this.type[i] = ty; this.seed[i] = rng.next(); this.load[i] = Math.floor(rng.next() * 256) & (t.key === 'auto' ? ~3 : 255); this.tag[i] = q.kind === 'cabs' || q.kind === 'officeCabs' || q.kind === 'drop' && rng.chance(0.6) ? TAG.CAB : 0; this.keen[i] = rng.range(0.82, 1.2); this.pref[i] = 0; this.d[i] = d
+    this.type[i] = ty; this.seed[i] = rng.next(); this.load[i] = Math.floor(rng.next() * 256) & 255; this.tag[i] = q.kind === 'cabs' || q.kind === 'officeCabs' || q.kind === 'drop' && rng.chance(0.6) ? TAG.CAB : 0
+    if (!this.tag[i]) { if (t.key === 'sedan' && rng.next() < 0.006) this.tag[i] |= TAG.POLICE; else if (t.key === 'van' && rng.next() < 0.008) this.tag[i] |= TAG.AMBULANCE } this.keen[i] = rng.range(0.82, 1.2); this.pref[i] = 0; this.d[i] = d
     this.enter(i, l, s, 0, t, Math.hypot(X - me.x, Z - me.z), c); this.route(i); this.f[fDT] = 0; this.pose(i, t); this.put(i); this.fare[i] = 0; this.stand(i, k, p); this.stopSeg[i] = l; this.stopS[i] = s; this.mode[i] = MODE.DWELL; this.until[i] += this.time
   }
 

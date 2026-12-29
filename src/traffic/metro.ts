@@ -111,7 +111,8 @@ export interface Train { id: number; x: number; y: number; z: number; /** m/s */
 /** Seconds between trains and the hours of service: docs/research/landmarks/metro-stations.md, section 9. guess: 25 s in a station, two minutes to turn round, 60 km/h. */
 // Compressed headways and turn time in Miyapur are for play on the short
 // terminal section. Operational hours follow the station operator.
-export const PLAN = { peak: MIYAPUR ? 125 : 220, slack: MIYAPUR ? 180 : 320, dwell: 25, turn: MIYAPUR ? 48 : 110, vmax: 16.5, a: 0.85, track: 2.0, first: 6, last: 23, /** top of the rails above the deck line, as src/ground/deck.ts draws them */ rail: 0.34 }
+// MRT service: trains every two to three minutes at the peaks, about four off them; first trains just before six, the last past midnight; 70 km/h line speed with gentle braking. guess: measured on published timetables, not from the operator.
+export const PLAN = { peak: 120, slack: 240, dwell: 32, turn: 90, vmax: 19.5, a: 1.0, track: 2.0, first: 5.6, last: 24.1, /** top of the rails above the deck line, as src/ground/deck.ts draws them */ rail: 0.34 }
 export class Metro {
   private p: readonly (readonly number[])[]; private cum: Float32Array; len: number; at: number[] = []; legs: { t: number; dur: number; a: number; b: number; stop: number }[] = []; total = 0; trains: Train[] = []; private o = { x: 0, y: 0, z: 0 }
   constructor(pts: readonly (readonly number[])[]) {

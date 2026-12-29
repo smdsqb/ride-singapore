@@ -31,8 +31,8 @@ const LIST: VType[] = [
   // model          kind       share  L      W     H     wb     front axle  kg with load. Share: of its kind. guess where the dossier has no split.
   t('scooter',      'scooter', 1,     1.78,  0.70, 1.65, 1.249, -0.665, 180),
   t('bike_commuter', 'bike',   0.86,  1.965, 0.75, 1.65, 1.25,  -0.65,  215),
-  t('bike_classic', 'bike',    0.14,  2.14,  0.80, 1.65, 1.434, -0.715, 265),
-  t('auto',         'auto',    1,     2.68,  1.30, 1.72, 1.983, -1.096, 520),
+  t('bike_classic', 'bike',    0.03,  2.14,  0.80, 1.65, 1.434, -0.715, 265),
+  
   t('hatch_modern', 'hatch',   0.8,   3.96,  1.76, 1.49, 2.49,  -1.13,  1050),
   t('hatch_micro',  'hatch',   0.2,   3.13,  1.60, 1.60, 2.271, -1.06,  850),
   t('sedan_city',   'sedan',   0.6,   4.42,  1.68, 1.49, 2.6,   -1.36,  1200),
@@ -60,15 +60,17 @@ export const K = Object.fromEntries(TYPES.map((q, i) => [q.key.toUpperCase(), i]
 export const AREA = { MAIN: 0, SIDE: 1, CAMPUS: 2, BRIDGE: 3 } as const
 // Per cent: two-wheeler, auto, private car, cab, bus (city and company), light goods, lorry, bicycle. From docs/research/street/traffic.md,
 // "Mix by vehicle type", an estimate between published counts near by. guess: the dawn row (milk vans, first buses).
-const PEAK = [47, 9, 31, 8, 2, 2, 0.5, 0.5], MID = [45, 11, 28, 7, 2, 5, 1.5, 0.5], EVE = [46, 9, 32, 9, 1, 2, 0.5, 0.5], NIGHT = [30, 8, 26, 24, 1, 4, 7, 0], DAWN = [42, 10, 22, 8, 4, 11, 2, 1]
-const CAMPUS = [45, 5, 36, 10, 2, 1.5, 0.5, 0], SIDE = [58, 12, 20, 4, 0, 5, 0.5, 0.5], BRIDGE = [42, 5, 42, 9, 0.5, 1.5, 0, 0]
+// Singapore: no auto-rickshaws. Cars dominate the vehicle count; goods vehicles
+// run at night. Two-wheeler, auto, private car, cab, bus, light goods, lorry, bicycle.
+const PEAK = [16, 0, 61, 4, 3, 12, 2, 2], MID = [15, 0, 59, 4, 3, 15, 2.5, 1.5], EVE = [15, 0, 62, 4, 2.5, 12.5, 2, 2], NIGHT = [8, 0, 55, 5, 1, 20, 10, 1], DAWN = [8, 0, 45, 3, 5, 30, 8, 1]
+const CAMPUS = [10, 0, 70, 8, 2, 9, 0.5, 0.5], SIDE = [14, 0, 66, 3, 1, 14, 1.5, 0.5], BRIDGE = [12, 0, 68, 5, 2, 11, 2, 0]
 const DAY: [number, number[]][] = [[0, NIGHT], [4.6, NIGHT], [5.6, DAWN], [7, DAWN], [8, PEAK], [11, PEAK], [11.6, MID], [16.4, MID], [17, PEAK], [20, PEAK], [20.5, EVE], [22.6, EVE], [23.3, NIGHT], [24, NIGHT]]
 const row = new Float32Array(8), KINDS: Record<string, number> = {}
 /** Share of each kind at an hour, in the order of TYPES; returns the share of cabs among the cars. */
 export function mixAt(hour: number, out: Float32Array, area = 0): number {
   const h = ((hour % 24) + 24) % 24; let k = 0; while (DAY[k + 1][0] <= h) k++; const [h0, A] = DAY[k], [h1, B] = DAY[k + 1], f = (h - h0) / (h1 - h0), W = area === AREA.SIDE ? SIDE : area === AREA.CAMPUS ? CAMPUS : area === AREA.BRIDGE ? BRIDGE : null, late = h < 5 || h > 22.8 ? 0.4 : 1
   for (let i = 0; i < 8; i++) { const v = A[i] * (1 - f) + B[i] * f; row[i] = W ? W[i] * late + v * (1 - late) : v }
-  const [two, auto, car, cab, bus, light, lorry, cyc] = row, C = KINDS; C.scooter = two * 0.52; C.bike = two * 0.48; C.auto = auto; C.hatch = car * 0.38 + cab * 0.28; C.sedan = car * 0.22 + cab * 0.62; C.suv = car * 0.4 + cab * 0.1; C.bus = bus * 0.6; C.van = bus * 0.4; C.lcv = light; C.truck = lorry; C.cycle = cyc
+  const [two, auto, car, cab, bus, light, lorry, cyc] = row, C = KINDS, cars = car + auto; C.scooter = two * 0.55; C.bike = two * 0.45; C.auto = 0; C.hatch = cars * 0.42 + cab * 0.25; C.sedan = cars * 0.25 + cab * 0.7; C.suv = cars * 0.33 + cab * 0.05; C.bus = bus * 0.75; C.van = bus * 0.25; C.lcv = light; C.truck = lorry; C.cycle = cyc
   for (let i = 0; i < TYPES.length; i++) out[i] = C[TYPES[i].key] * TYPES[i].share; return cab / (car + cab)
 }
 /** Volume by hour as a share of the 9 o'clock peak: docs/research/street/traffic.md. */

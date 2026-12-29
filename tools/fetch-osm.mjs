@@ -2,13 +2,13 @@
 // Usage: node tools/fetch-osm.mjs [layer ...]   (default: every layer that is missing)
 import { writeFile, stat, mkdir } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
-import region from '../src/districts/miyapur.json' with { type: 'json' }
 import sgRegion from '../src/districts/singapore.json' with { type: 'json' }
-const which = process.argv.includes('--singapore') ? 'singapore' : process.argv.includes('--miyapur') ? 'miyapur' : null
-const region2 = which === 'singapore' ? sgRegion : region
-const miyapur = which === 'miyapur', singapore = which === 'singapore'
-const raw = singapore ? 'data/raw/singapore' : miyapur ? 'data/raw/miyapur' : 'data/raw'
-const BB = singapore ? region2.fetch.join(',') : miyapur ? region.fetch.join(',') : '17.416,78.362,17.460,78.404'
+import islandRegion from '../src/districts/island.json' with { type: 'json' }
+const which = process.argv.includes('--island') ? 'island' : 'singapore'
+const region2 = which === 'island' ? islandRegion : sgRegion
+const singapore = which === 'singapore'
+const raw = singapore ? 'data/raw/singapore' : 'data/raw/island'
+const BB = region2.fetch.join(',')
 const MIRRORS = ['https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass-api.de/api/interpreter']
 const L = {
   roads: `(way["highway"](${BB});way["railway"](${BB});way["bridge"](${BB});way["man_made"](${BB}););out body geom;`,
@@ -28,7 +28,7 @@ await Promise.all(layers.map(async (k, i) => {
     const url = MIRRORS[(i + t) % MIRRORS.length], t0 = Date.now()
     try {
       let s = ''
-      try { s = execFileSync('curl', ['-sS', '--max-time', '150', '-G', url, '--data-urlencode', 'data=' + '[out:json][timeout:60];' + L[k]], { maxBuffer: 1 << 30 }).toString() } catch (e) { console.log(k, 'curl err', e.status ?? '') }
+      try { s = execFileSync('curl', ['-sS', '--max-time', '600', '-G', url, '--data-urlencode', 'data=' + '[out:json][timeout:300];' + L[k]], { maxBuffer: 1 << 30 }).toString() } catch (e) { console.log(k, 'curl err', e.status ?? '') }
       if (s.trimStart().startsWith('{')) { const n = JSON.parse(s).elements.length; if (n) { await writeFile(`${raw}/osm_${k}.json`, s); console.log(k, n, 'elements', (s.length / 1e6).toFixed(1) + 'MB', new URL(url).host, Date.now() - t0 + 'ms'); return } }
       console.log(k, 'retry', s.slice(0, 80), new URL(url).host)
     } catch (e) { console.log(k, 'retry', e.name, new URL(url).host) }

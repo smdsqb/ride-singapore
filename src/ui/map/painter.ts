@@ -7,7 +7,8 @@ type AnyCanvas = OffscreenCanvas | HTMLCanvasElement
 export interface PackedRoads { xy: Float32Array; off: Uint32Array; rank: Uint8Array; up: Uint8Array; name: Uint16Array; names: string[] }
 export interface Place { id: string; name: string; te?: string; keywords?: string; x: number; z: number; r: number; kind: string; /** folders in src/landmarks this name stands for */ lm?: string[]; /** 1: on the map only from closer up */ minor?: number }
 export interface Area { name: string; te?: string; x: number; z: number; pull: number; hide?: number }
-export interface MapFile { places: Place[]; areas: Area[]; water: number[][]; parks: number[][]; metro: number[][]; streets: Record<string, string> }
+export type MetroLine = number[] | { /** the line's official colour */ c: string; line?: string; p: number[] }
+export interface MapFile { places: Place[]; areas: Area[]; water: number[][]; parks: number[][]; metro: MetroLine[]; streets: Record<string, string> }
 export interface MapPin { kind: string; id: string; name: string; x: number; z: number; done: boolean }
 export type ToMap =
   | { t: 'data'; roads: PackedRoads; file: MapFile; prints: string }
@@ -26,7 +27,7 @@ interface Cell { x0: number; z0: number; x1: number; z1: number; low: (Path2D | 
 interface Tag { name: string; x: number; z: number; a: number; len: number; rank: number }
 
 export function mapServer(changed: () => void = () => {}) {
-  const cells = new Map<number, Cell>(); let file: MapFile | null = null, prints = '', asked = false, tags: Tag[] = [], water: Path2D, parks: Path2D, rail: Path2D
+  const cells = new Map<number, Cell>(); let file: MapFile | null = null, prints = '', asked = false, tags: Tag[] = [], water: Path2D, parks: Path2D, mrt: { col: string; p: Path2D }[] = []
   let mini: Ctx2D | null = null, ms = 168, md = 2, full: Ctx2D | null = null, fv: { w: number; h: number; dpr: number; x: number; z: number; s: number; on: boolean; pick: string; mark?: Place | null; pad: number } = { w: 0, h: 0, dpr: 1, x: 0, z: 0, s: .2, on: false, pick: '', pad: 0 }, frame = 0
   const pose = { x: 0, z: 0, h: 0, v: 0, up: false }, routes: (Path2D | null)[] = [null, null], dest = { x: 0, z: 0, on: false }; let pins: MapPin[] = [], zoom = .34
   const width = new Map<string, number>()
@@ -35,7 +36,9 @@ export function mapServer(changed: () => void = () => {}) {
   const grow = (c: Cell, x: number, z: number) => { if (x < c.x0) c.x0 = x; if (x > c.x1) c.x1 = x; if (z < c.z0) c.z0 = z; if (z > c.z1) c.z1 = z }
   const ring = (list: number[][], close: boolean) => { const p = new Path2D(); for (const r of list) { p.moveTo(r[0], r[1]); for (let i = 2; i < r.length; i += 2) p.lineTo(r[i], r[i + 1]); if (close) p.closePath() } return p }
   const load = (r: PackedRoads, f: MapFile) => {
-    file = f; water = ring(f.water, true); parks = ring(f.parks, true); rail = ring(f.metro, false); const best = new Map<string, Tag[]>()
+    file = f; water = ring(f.water, true); parks = ring(f.parks, true)
+    mrt = []; { const byCol = new Map<string, Path2D>(); for (const m of f.metro ?? []) { const col = typeof m === 'number' || Array.isArray(m) ? C.metro : m.c || C.metro; const p = typeof m === 'number' || Array.isArray(m) ? m : m.p; const q = ring([p as number[]], false); const g = byCol.get(col) ?? new Path2D(); g.addPath(q); byCol.set(col, g) } for (const [col, p] of byCol) mrt.push({ col, p }) }
+    const best = new Map<string, Tag[]>()
     for (let e = 0; e + 1 < r.off.length; e++) {
       const a = r.off[e], b = r.off[e + 1], m = a + ((b - a) >> 1), c = cellAt(r.xy[m * 2], r.xy[m * 2 + 1]), set = r.up[e] ? c.high : c.low, k = r.rank[e], p = set[k] ??= new Path2D(); let len = 0
       for (let i = a; i < b; i++) { const x = r.xy[i * 2], z = r.xy[i * 2 + 1]; if (i === a) p.moveTo(x, z); else { p.lineTo(x, z); len += Math.hypot(x - r.xy[i * 2 - 2], z - r.xy[i * 2 - 1]) } grow(c, x, z) }
@@ -58,7 +61,7 @@ export function mapServer(changed: () => void = () => {}) {
     if (s > .16) { c.fillStyle = C.house; for (const k of seen) if (k.house) c.fill(k.house) }
     const lay = (which: 'low' | 'high', casing: boolean) => { for (let r = 0; r < ROAD.length; r++) { const [col, m, min, from] = ROAD[r]; if (s < from) continue; const w = Math.max(m, min * px); c.strokeStyle = casing ? C.edge : col; c.lineWidth = casing ? w + 2.4 * px : w; for (const k of seen) { const p = k[which][r]; if (p) c.stroke(p) } } }
     lay('low', false); lay('high', true); lay('high', false)
-    c.strokeStyle = C.edge; c.lineWidth = 4.5 * px; c.stroke(rail); c.strokeStyle = C.metro; c.lineWidth = 2 * px; c.stroke(rail)
+    c.strokeStyle = C.edge; c.lineWidth = 4.5 * px; for (const q of mrt) c.stroke(q.p); for (const q of mrt) { c.strokeStyle = q.col; c.lineWidth = 2.2 * px; c.stroke(q.p) }
   }
   const way = (c: Ctx2D, s: number) => { for (const i of [1, 0]) { const p = routes[i]; if (!p) continue; const px = 1 / s; c.strokeStyle = C.black; c.lineWidth = 8 * px; c.stroke(p); c.strokeStyle = i && routes[0] ? C.ink : C.yellow; c.lineWidth = 4.5 * px; c.stroke(p) } }
   const arrow = (c: Ctx2D, k: number) => { c.beginPath(); c.moveTo(0, -11 * k); c.lineTo(8 * k, 9 * k); c.lineTo(0, 5 * k); c.lineTo(-8 * k, 9 * k); c.closePath(); c.lineJoin = 'round'; c.strokeStyle = C.black; c.lineWidth = 3.5 * k; c.stroke(); c.fillStyle = C.yellow; c.fill() }
