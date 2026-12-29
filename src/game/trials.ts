@@ -1,6 +1,6 @@
 // Time trials on real roads, with a ghost of the best run. Pure.
 import { MIYAPUR } from '../districts/active.ts'
-import { MIYAPUR_TRIALS } from '../districts/miyapur/routes.ts'
+import { MIYAPUR_TRIALS } from '../districts/legacy.ts'
 import { headingDir, toX, toZ } from '../core/geo.ts'
 import { Follow, join, type Route, type Spot, type Vehicle } from './route.ts'
 

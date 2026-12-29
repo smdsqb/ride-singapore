@@ -3,7 +3,7 @@
 // as the player comes near.
 import type { Ctx } from '../core/types'
 import { MIYAPUR } from '../districts/active.ts'
-import { reserveCurbs } from '../districts/miyapur/curbs.ts'
+import { reserveCurbs } from '../districts/legacy.ts'
 import { Atlas } from '../game/atlas'
 import { hash2 } from '../core/rng'
 import { SURF } from '../core/surfaces'

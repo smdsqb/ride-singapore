@@ -1,7 +1,7 @@
 // Flyovers, ramps, underpasses, the metro viaduct and foot bridges, built from decks.json. Pure data: runs in the worker and in tests.
 // Physics stands on the ribbon in src/core/ground.ts; everything here stays within a couple of centimetres of it.
 import { MIYAPUR } from '../districts/active.ts'
-import { PLATFORM } from '../districts/miyapur/transit.ts'
+import { PLATFORM } from '../districts/legacy.ts'
 import { landings, landingY, onLanding, type Deck } from '../core/ground.ts'
 import { SURF } from '../core/surfaces.ts'
 import { lanesOf, OV, type GroundMesh } from './build.ts'

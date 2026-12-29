@@ -238,7 +238,7 @@ const sys: System = {
     const rail = ctx.ground.decks.find(d => d.kind === 'metro'); if (rail && ctx.params.get('metro') !== '0') { M = new Metro(rail.pts); cab = L.byId.get('metro-cab') ?? -1; mid2 = L.byId.get('metro-mid') ?? -1; ['cab-r', 'cab-ra', 'cab-rb', 'cab-l', 'cab-la', 'cab-lb', 'mid-r', 'mid-ra', 'mid-rb'].forEach((n, k) => { openCar[k] = L.byId.get('metro-' + n) ?? cab }) }
     const lead = ctx.ground.decks.find(d=>d.name==='Miyapur depot lead')
     if (M && rail && lead) {
-      const {DepotTrain}=await import('../districts/miyapur/depot-train.ts')
+      const {DepotTrain}=await import('../districts/legacy.ts')
       yard=new DepotTrain(rail,lead)
     }
     sound = await import('../audio/api').then(m => m.audio, () => null)

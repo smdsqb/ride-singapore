@@ -1,6 +1,6 @@
 // Places traffic needs that the road graph does not carry. Positions are OpenStreetMap nodes (ODbL) in local metres, x east, z south.
 import { MIYAPUR } from '../districts/active.ts'
-import { TERMINAL, MIYAPUR_HORNS, MIYAPUR_SIGNALS, MIYAPUR_STOPS } from '../districts/miyapur/transit.ts'
+import { TERMINAL, MIYAPUR_HORNS, MIYAPUR_SIGNALS, MIYAPUR_STOPS } from '../districts/legacy.ts'
 /** highway=traffic_signals. Several lie on the approach, at the stop line, not on the crossing itself. */
 /** Horns a minute heard at the kerb at rush hour: docs/research/street/sound.md. x, z, metres round it, horns. */
 export const HORNS: readonly (readonly [number, number, number, number])[] = MIYAPUR ? MIYAPUR_HORNS : [[-183, -1470, 130, 36], [893, -350, 380, 32], [-618, -464, 110, 20], [-616, -170, 140, 15], [393, 476, 190, 6]]

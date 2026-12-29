@@ -1,6 +1,6 @@
 // Twelve small surprises beside real roads. The spot is an OpenStreetMap point (n node, or an outline node of a place); the thing itself is made up.
 import { MIYAPUR } from '../districts/active.ts'
-import { MIYAPUR_SECRETS } from '../districts/miyapur/routes.ts'
+import { MIYAPUR_SECRETS } from '../districts/legacy.ts'
 import { toX, toZ } from '../core/geo.ts'
 export interface SecretDef { id: string; name: string; hint: string; found: string; lat: number; lon: number; osm: string; /** metres from the road's edge */ off: number; deck?: boolean; x: number; z: number }
 const R: [id: string, name: string, hint: string, found: string, lat: number, lon: number, osm: string, off: number, deck?: 1][] = [

@@ -24,8 +24,8 @@ import { TopBar } from './topbar'
 
 let day: Day, hud: Hud, menu: Menu, full: FullMap, photo: Photo, nav: Nav, map: MapClient, touch: Touch | null = null, off = false, began = false, told = false, last = 0, tick5 = 0, goalV = -1, pinsV = -1, veil: HTMLElement
 let bar: TopBar
-let postcards: import('../districts/miyapur/postcards.ts').Postcards | undefined
-let cricket: import('../districts/miyapur/cricket/play.ts').Cricket | undefined
+let postcards: import('../districts/legacy.ts').Postcards | undefined
+let cricket: import('../districts/legacy.ts').Cricket | undefined
 const api = () => (window as any).__hyd
 /** Landmark folders name themselves (places.ts here says how): plain lists at once, the models' own names once the ride runs, when their modules have long been loaded by src/landmarks. */
 const LISTS = import.meta.glob<{ PLACES?: FolderPlace[] }>('../landmarks/*/places.ts', { eager: true }), MODELS = import.meta.glob<{ default?: { name: string; at: [number, number]; r: number } }>('../landmarks/*/index.ts'), folder = (p: string) => p.split('/')[2]
@@ -93,7 +93,7 @@ const sys: System = {
     bar = new TopBar(() => layer() === menu ? menu.close() : openMenu(ctx), menu, (on, l) => hold(ctx, on, l)); root.append(bar.root, bar.page.root)
     if (MIYAPUR) {
       const [{Postcards}, {Cricket}] = await Promise.all([
-        import('../districts/miyapur/postcards.ts'), import('../districts/miyapur/cricket/play.ts'),
+        import('../districts/legacy.ts'), import('../districts/legacy.ts'),
       ])
       const pause = (on:boolean,l:Layer|null) => hold(ctx,on,l)
       postcards = new Postcards(ctx,bar.root,pause)

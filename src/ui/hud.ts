@@ -1,7 +1,7 @@
 // What stays on screen while riding: minimap, street, speed, clock, and the short things that come and go (goal, prompt, lesson,
 // subtitles, arrival plate). Text is written only when it changes; slow things are looked up four times a second.
 import { MIYAPUR } from '../districts/active.ts'
-import { thumbTip } from '../districts/miyapur/lesson.ts'
+import { thumbTip } from '../districts/legacy.ts'
 import { LETGO, REACH, Stick, pedalsOf, steerOf, type Box, type Point } from './thumbs'
 import type { Ctx } from '../core/types'
 import { drawIcons, iconId } from '../game/icons'

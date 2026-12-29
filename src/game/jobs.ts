@@ -34,7 +34,9 @@ export const RULES: Record<JobKind, Rules> = {
 }
 const drop = (at: string, task: string): Stop => ({ at, how: 'drop', task }), pass = (at: string, task: string): Stop => ({ at, how: 'pass', task })
 const SALMA = 'Salma Aunty', YADI = 'Yadagiri', MARY = 'Sister Mary', PRIYA = 'Priya', FARHAN = 'Farhan', SHANKAR = 'Shankar', LAKSHMI = 'Lakshmi', KIRAN = 'Kiran', NARSI = 'Narsimha Uncle', REHANA = 'Professor Rehana', MALLESH = 'Mallesh', NIKHIL = 'Nikhil'
-/** Is `h` inside the service window `[a, b]`? The window may cross midnight (b past 24). */
+const ids = new Map(JOBS.map(x => [x.id, x]))
+export const job = (id: string) => ids.get(id)
+export const payFor = (j: Job, metres: number, quality: number, streak: number) => Math.round((j.pay[0] + j.pay[1] * metres / 1000 + j.pay[2] * quality) * (1 + Math.min(10, streak) * 0.05) / 5) * 5
 export const within = (h: number, w: readonly number[]) => { const t = (h % 24 - w[0] % 24 + 24) % 24; return t <= w[1] - w[0] }
 export const JOBS: readonly Job[] = [
   { id: 'kaya-merlion', kind: 'tiffin', who: SALMA, from: 'chinatown', to: [drop('merlion-park', 'Take the kaya toast to the Merlion photographers')], title: 'Breakfast at the Merlion', ask: 'The tour groups photograph the Merlion hungry. Kaya toast, soft boiled eggs, and kopi in a carrier. Cross the river before the foam dies.', done: 'They ate facing the lion. Perfect light, perfect toast.', fail: 'The kopi went cold. The lion kept smiling anyway.', say: 'hotFood', thanks: 'thanksHi', sorry: 'okHi', slack: 1.35, hours: [7.5, 10.5], pay: [45, 15, 40] },
