@@ -21,7 +21,7 @@ This is a fork of [Ride Hyderabad](https://github.com/Saimanish123/ride-hyderaba
 You need [Node.js](https://nodejs.org) 24, Git and about 1 GB of free disk space.
 
 ```sh
-git clone https://github.com/OWNER/ride-singapore.git
+git clone https://github.com/smdsqb/ride-singapore.git
 cd ride-singapore
 npm ci
 npm run dev
