@@ -41,8 +41,8 @@ const BASE: readonly AwardDef[] = [
   { id: 'rich', name: 'Biryani for the whole lane', text: 'Five thousand rupees earned. Everybody has already heard.', test: s => s.rupees >= 5000 },
 ]
 const LOCAL: AwardDef[] = [
-  { id:'rings', name:'A little space', text:'You brought Saturn and its rings to the school science fair.', test:s=>!!s.jobs['science-fair']?.n },
-  { id:'batch', name:'Class reunion', text:'A school photo, a bus lane and a group chat awake again.', test:s=>!!s.jobs['dav-reunion']?.n },
+  { id:'rings', name:'The morning loop', text:'You carried Grace round the bay at first light, and told her about the sun.', test:s=>!!s.jobs['sunrise-bay']?.n },
+  { id:'batch', name:'Cloth before the guests', text:'Siti’s rider found the mosque with the wedding cloth, and on time.', test:s=>!!s.jobs['escort-siti']?.n },
   { id:'lakes', name:'Three shores', text:'You found the bay, the river and the barrage.', test:s=>['marina-bay','merlion-park','marina-barrage'].every(id=>s.places.includes(id)) },
   { id:'placesAll', name:'Island regular', text:'Every place on the map. The hawkers ask if you have eaten.', test:s=>s.places.length>=PLACES.length },
   { id:'dist100', name:'A hundred local kilometres', text:'A hundred kilometres, all around the bay.', test:s=>s.metres>=100000 },

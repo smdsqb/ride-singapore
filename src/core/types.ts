@@ -23,6 +23,7 @@ export interface Player {
   vx: number; vy: number; vz: number
 }
 export interface Ctx {
+  /** Move the player to a place on the map: the lifts ride on it. */ teleport?: (o: { lat: number; lon: number; heading?: number; y?: number }) => Promise<void>
   renderer: WebGPURenderer; scene: Scene; camera: PerspectiveCamera
   quality: Quality; bus: Bus; input: Input; assets: Assets; env: Env
   ground: Ground; solids: Solids; roads: RoadGraph; movers: Movers; mats: Mats; player: Player

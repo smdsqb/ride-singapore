@@ -5,8 +5,8 @@
 // the page needs no more memory at its peak. No three.js, no DOM: tests/ahead.test.ts asks it.
 
 /** The order in which a phone starts: what works long and downloads little first, meanwhile the large files arrive. What a system needs (`after`) still goes before it. */
-export const ORDER = ['ground', 'sky', 'landmarks', 'build', 'towers', 'water', 'props', 'traffic', 'bike', 'people', 'veg', 'audio', 'blast', 'game', 'ui']
-const CARS = 'auto auto_cargo bicycle bike_classic bike_commuter bus_city bus_staff hatch_micro hatch_modern mini_truck mpv scooter sedan_city sedan_mid suv_box suv_ladder suv_soft tanker truck'.split(' ')
+export const ORDER = ['ground', 'sky', 'landmarks', 'build', 'towers', 'water', 'props', 'traffic', 'bike', 'people', 'veg', 'audio', 'blast', 'lifts', 'game', 'ui']
+const CARS = 'bicycle bike_classic bike_commuter bus_city bus_staff hatch_micro hatch_modern mini_truck mpv scooter sedan_city sedan_mid suv_box suv_ladder suv_soft tanker truck'.split(' ')
 /** What the plants' worker reads besides its small list; `half`: Quality.small. */
 export const VEG = (half: boolean) => ['models.bin.gz', ...['leaf', 'imp'].flatMap(n => ['col', 'cut', 'dat'].map(k => `${n}-${k}${half ? '.s' : ''}.webp`))].map(f => 'assets/veg/' + f)
 /** Files of about 60 KB and more under public/, by the system that asks first. Only those that are read through Assets: a worker or a font that fetches for itself would load them a second time. */

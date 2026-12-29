@@ -15,7 +15,7 @@ PLACES = [
     ('gardens-by-the-bay', 'Gardens by the Bay', '滨海湾花园', 'park', 103.8637, 1.2816, 260, 'gardens supertrees conservatory cloud forest 花园'),
     ('merlion-park', 'Merlion Park', '鱼尾狮公园', 'park', 103.8544, 1.2868, 60, 'merlion lion fountain 鱼尾狮'),
     ('artscience-museum', 'ArtScience Museum', '艺术科学博物馆', 'museum', 103.8597, 1.2838, 60, 'museum lotus artscience 博物馆'),
-    ('marina-bay', 'Marina Bay', '滨海湾', 'lake', 103.8580, 1.2790, 0, 'bay water reservoir 滨海湾'),
+    ('marina-bay', 'Marina Bay waterfront', '滨海湾', 'lake', 103.8553, 1.2870, 0, 'bay water promenade 滨海湾'),
     ('raffles-place', 'Raffles Place', '莱佛士坊', 'office', 103.8510, 1.2845, 120, 'cbd financial raffles mrt 莱佛士坊'),
     ('clarke-quay', 'Clarke Quay', '克拉码头', 'nightlife', 103.8460, 1.2890, 100, 'riverside bars clarke quay mrt 克拉码头'),
     ('chinatown', 'Chinatown', '牛车水', 'district', 103.8460, 1.2820, 180, 'chinatown shophouses hawker 牛车水'),

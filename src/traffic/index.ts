@@ -239,7 +239,7 @@ const sys: System = {
     const lead = ctx.ground.decks.find(d=>d.name==='Miyapur depot lead')
     if (M && rail && lead) {
       const {DepotTrain}=await import('../districts/legacy.ts')
-      yard=new DepotTrain(rail,lead)
+      yard=new DepotTrain(rail,lead) as unknown as Metro
     }
     sound = await import('../audio/api').then(m => m.audio, () => null)
     see = ctx.params.get('glass') !== '0'

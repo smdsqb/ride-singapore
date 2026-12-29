@@ -14,11 +14,11 @@ import { graph } from './game-graph.ts'
 import { rideAlong, seconds } from './game-rider.ts'
 const g = graph()!, r = g ? new Router(g) : null, skip = !r
 const legsOf = (t: (typeof TRIALS)[0]) => { const q = r!.chain(viaSpots(t), 'scooter', VIA); assert.ok(q, t.id + ' has a gap'); return q }
-test('trials: gates in order, sensible length, no doubled ground', { skip }, t => {
+test('trials: gates in order, sensible length, no doubled ground', { skip: skip || !TRIALS.length }, t => {
   for (const d of TRIALS) { const c = course(d, legsOf(d)); t.diagnostic(`${d.id}: ${c.route.len.toFixed(0)} m, ${c.gates.length} gates, scooter ${JSON.stringify(medals(c.route, 'scooter'))}, cycle ${JSON.stringify(medals(c.route, 'cycle'))}`); assert.ok(c.route.len > 900 && c.route.len < 6500, `${d.id}: ${c.route.len}`); for (let i = 1; i < c.gates.length; i++) assert.ok(c.gates[i].at > c.gates[i - 1].at + 60, `${d.id} gate ${i}`)
     const R = c.route; for (let i = 2; i + 2 < R.n; i++) { const a = Math.atan2(R.x[i] - R.x[i - 1], R.z[i] - R.z[i - 1]), b = Math.atan2(R.x[i + 1] - R.x[i], R.z[i + 1] - R.z[i]); assert.ok(1 - Math.cos(a - b) < 1.9, `${d.id} turns on the spot at ${R.cum[i].toFixed(0)} m`) } }
 })
-test('trials: a brisk rider gets bronze, a fast one silver, and all gates count', { skip }, () => {
+test('trials: a brisk rider gets bronze, a fast one silver, and all gates count', { skip: skip || !TRIALS.length }, () => {
   for (const d of TRIALS) for (const veh of ['cycle', 'scooter', 'bullet'] as Vehicle[]) {
     const c = course(d, legsOf(d)), m = medals(c.route, veh), run = new TrialRun(c, veh, null); run.count = 0; const go = (pace: number, side: number) => seconds(g, c.route, veh, { red: 0, pace, side, stopAt: false }); assert.ok(go(1.15, 0.35) < m.bronze, `${d.id}/${veh} bronze ${m.bronze} but brisk is ${go(1.15, 0.35)}`); assert.ok(go(1.5, 0.5) < m.silver, `${d.id}/${veh} silver ${m.silver} but fast is ${go(1.5, 0.5)}`); assert.ok(m.gold < m.silver && m.silver < m.bronze)
     let last = ''; for (const p of rideAlong(g, c.route, veh, { red: 0, stopAt: false })) { const e = run.update(1 / 30, p); if (e) last = e; if (run.phase === 'done') break } assert.equal(last, 'finish', `${d.id}/${veh} stopped at gate ${run.i} of ${c.gates.length}`); assert.equal(run.splits.length, c.gates.length)
@@ -53,8 +53,8 @@ test('awards: names are unique, each can be earned, none comes for free', () => 
   const s = fresh(); s.places = PLACES.map(p => p.id); s.secrets = SECRETS.map(q => q.id); s.metres = 2e5; s.near = 99; s.falls = 2; s.rupees = 9000; s.bestStreak = 20; for (const t of TRIALS) s.trials[t.id + '/cycle'] = { t: 99, splits: [], ghost: '' }
   return import('../src/game/jobs.ts').then(({ JOBS }) => { for (const j of JOBS) s.jobs[j.id] = { n: 5, best: 0 }; const got: string[] = []; for (const ride of [{ ...idle, metres: 6000, clean: 6000, still: 70 }, { ...idle, onBridge: true, hour: 6.2 }, { ...idle, hour: 3.2, speed: 6 }]) for (let a = earned(s, ride); a; a = earned(s, ride)) { s.awards.push(a.id); got.push(a.id) } assert.equal(got.length, AWARDS.length, AWARDS.filter(a => !got.includes(a.id)).map(a => a.id).join()) })
 })
-test('first ride: about a kilometre past Inorbit, every lesson, ends on the bridge', { skip }, t => {
-  const start = { x: toX(BEGIN.lon), z: toZ(BEGIN.lat) }, q = r!.find(start, END, 'scooter', BEGIN.heading); assert.ok(q); t.diagnostic(`${q.len.toFixed(0)} m to mid-bridge`); assert.ok(q.len > 700 && q.len < 1200, String(q.len))
+test('first ride: down to the water, every lesson, ends at the Merlion', { skip }, t => {
+  const start = { x: toX(BEGIN.lon), z: toZ(BEGIN.lat) }, q = r!.find(start, END, 'scooter', BEGIN.heading); assert.ok(q); t.diagnostic(`${q.len.toFixed(0)} m to mid-bridge`); assert.ok(q.len > 700 && q.len < 2400, String(q.len))
   for (const [veh, max] of [['scooter', 130], ['cycle', 260]] as [Vehicle, number][]) { const f = new FirstRide(), seen = ['go']; let T = 0, end = ''; for (const p of rideAlong(g, q, veh)) { T += 1 / 30; const s = f.view.teach, e = f.update(1 / 30, p, { throttle: 1, steer: s === 'steer' ? Math.sign(Math.sin(T * 4)) : 0, brake: s === 'brake' ? 0.5 : 0, horn: s === 'horn' }); if (e === 'next') seen.push(f.view.teach); if (e === 'end' || e === 'away') { end = e; break } } t.diagnostic(`${veh}: ${T.toFixed(0)} s`); assert.equal(end, 'end'); assert.deepEqual(seen, ['go', 'steer', 'brake', 'horn', 'ride']); assert.ok(T < max, `${veh} took ${T}`) }
 })
 test('first ride lets go of someone who rides off elsewhere', () => { const f = new FirstRide(); let e = ''; for (let i = 0; i < 6000 && !e; i++) { const k = f.update(1 / 30, { x: toX(BEGIN.lon) - i * 0.3, z: toZ(BEGIN.lat), speed: 9 }, { throttle: 1, brake: 0, steer: 0, horn: false }); if (k === 'away') e = k } assert.equal(e, 'away') })

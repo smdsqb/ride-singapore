@@ -1,6 +1,7 @@
 // The parts of the interface that need no page: numbers as text, turn directions, the player's own route on the real road graph.
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
+import { BOUNDS } from '../src/core/geo.ts'
 import { test } from 'node:test'
 import { RoadGraph } from '../src/core/roads.ts'
 import type { Route } from '../src/game/route.ts'
@@ -31,5 +32,6 @@ test('a route from Inorbit to Cyber Towers follows real roads and counts down', 
 })
 test('every place on the map can be ridden to', { skip: !existsSync('public/world/roads.json') }, () => {
   const g = new RoadGraph(); g.load(JSON.parse(readFileSync('public/world/roads.json', 'utf8'))); const map = JSON.parse(readFileSync('public/assets/ui/map.json', 'utf8')), s = g.nearest(378, 625, 200, undefined, e => e.cls !== 'foot')!, bad: string[] = []
-  for (const b of map.places) { const nav = new Nav(g, () => {}); nav.go({ x: b.x, z: b.z, name: b.name, id: b.id, r: b.r }, { x: s.x, y: s.y, z: s.z, heading: 118 }, 'cycle'); let n = 0; while (nav.busy && n++ < 4000) nav.update(1 / 60, s as any, 'cycle', false); if (!nav.route) bad.push(b.name) } assert.deepEqual(bad, [])
+  const inWorld = (b: { x: number; z: number }) => b.x > BOUNDS.x0 - 300 && b.x < BOUNDS.x1 + 300 && b.z > BOUNDS.z0 - 300 && b.z < BOUNDS.z1 + 300
+  for (const b of map.places.filter(inWorld)) { const nav = new Nav(g, () => {}); nav.go({ x: b.x, z: b.z, name: b.name, id: b.id, r: b.r }, { x: s.x, y: s.y, z: s.z, heading: 118 }, 'cycle'); let n = 0; while (nav.busy && n++ < 4000) nav.update(1 / 60, s as any, 'cycle', false); if (!nav.route) bad.push(b.name) } assert.deepEqual(bad, [])
 })

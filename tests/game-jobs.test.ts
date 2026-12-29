@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { JOBS, RULES, within } from '../src/game/jobs.ts'
+import { JOBS, type JobKind, RULES, within } from '../src/game/jobs.ts'
 import { LINES } from '../src/game/lines.ts'
 import { Router, rideTime, type Route, type Vehicle } from '../src/game/route.ts'
 import { Atlas } from '../src/game/atlas.ts'
@@ -9,6 +9,7 @@ import { Motion } from '../src/game/motion.ts'
 import { graph, source } from './game-graph.ts'
 import { rideAlong, seconds } from './game-rider.ts'
 const g = graph()!, r = g ? new Router(g) : null, atlas = r ? new Atlas(r) : null, skip = !r, VEH: Vehicle[] = ['cycle', 'scooter', 'bullet']
+const byKind = (k: JobKind) => JOBS.find(j => j.kind === k)!.id
 const legsOf = (id: string, veh: Vehicle) => { const j = JOBS.find(k => k.id === id)!, q = r!.chain([atlas!.get(j.from), ...j.to.map(s => atlas!.get(s.at))], veh); assert.ok(q, id + ': no way'); return q }
 test('at least ten kinds of job, with variations, all wired up', () => {
   const kinds = new Set(JOBS.map(j => j.kind)); assert.ok(kinds.size >= 10, String(kinds.size)); assert.equal(kinds.size, Object.keys(RULES).length); assert.equal(new Set(JOBS.map(j => j.id)).size, JOBS.length)
@@ -35,14 +36,14 @@ const play = (id: string, veh: Vehicle, how: { pace?: number; side?: number; sha
 test('every job runs from start to thank-you, gently, with the load intact', { skip }, () => {
   for (const j of JOBS) { const { run, log } = play(j.id, 'scooter'); assert.equal(run.phase, 'done', `${j.id} ended ${run.phase} ${run.reason} at stop ${run.i + 1}, load ${run.load.toFixed(2)}`); assert.equal(log.filter(e => e === 'stop').length, j.to.length - 1, j.id); assert.equal(log.at(-1), 'done'); if (run.rules.spill) assert.ok(run.load > 0.8, `${j.id}: only ${run.load.toFixed(2)} left after a gentle ride`); assert.ok(run.pay(0) >= 40 && run.pay(0) < 400, `${j.id}: ${run.pay(0)} rupees`) }
 })
-test('heat falls to the limit exactly when time is up', { skip }, () => { const { run } = play('tiffin-tworks', 'scooter'); assert.ok(run.heat > 50); run.t = run.limit; assert.ok(Math.abs(run.heat - 50) < 0.01); run.t = 0; assert.ok(Math.abs(run.heat - 72) < 0.01) })
+test('heat falls to the limit exactly when time is up', { skip }, () => { const { run } = play(byKind('tiffin'), 'scooter'); assert.ok(run.heat > 50); run.t = run.limit; assert.ok(Math.abs(run.heat - 50) < 0.01); run.t = 0; assert.ok(Math.abs(run.heat - 72) < 0.01) })
 test('hard braking spills the chai, a fall loses much of it', { skip }, () => {
-  const hard = play('chai-knowledge', 'scooter', { shake: (t, p) => { if (t % 6 > 5) p.speed = Math.max(0, p.speed - 8 * (t % 6 - 5)) } }); assert.equal(hard.run.phase, 'fail'); assert.equal(hard.run.reason, 'spill')
-  const { run } = play('chai-knowledge', 'scooter'), m = new Motion(), p = { x: 0, y: 0, z: 0, heading: 0, speed: 5, lean: 0, mode: 'ride', vy: 0 }; run.phase = 'ride'; run.load = 1; m.update(p, 0.016); p.mode = 'crash'; m.update(p, 0.016); run.update(0.016, p, m); assert.ok(run.load < 0.7 && run.load > 0.5)
+  const hard = play(byKind('chai'), 'scooter', { shake: (t, p) => { if (t % 6 > 5) p.speed = Math.max(0, p.speed - 8 * (t % 6 - 5)) } }); assert.equal(hard.run.phase, 'fail'); assert.equal(hard.run.reason, 'spill')
+  const { run } = play(byKind('chai'), 'scooter'), m = new Motion(), p = { x: 0, y: 0, z: 0, heading: 0, speed: 5, lean: 0, mode: 'ride', vy: 0 }; run.phase = 'ride'; run.load = 1; m.update(p, 0.016); p.mode = 'crash'; m.update(p, 0.016); run.update(0.016, p, m); assert.ok(run.load < 0.7 && run.load > 0.5)
 })
-test('dawdling ends a timed job kindly, and never one without a clock', { skip }, () => { const slow = play('metro-priya', 'scooter', { pace: 0.3 }); assert.equal(slow.run.phase, 'fail'); assert.equal(slow.run.reason, 'time'); assert.equal(play('sunrise-lake', 'scooter', { pace: 0.4 }).run.phase, 'done') })
+test('dawdling ends a timed job kindly, and never one without a clock', { skip }, () => { const slow = play(byKind('metro'), 'scooter', { pace: 0.3 }); assert.equal(slow.run.phase, 'fail'); assert.equal(slow.run.reason, 'time'); assert.equal(play(byKind('sunrise'), 'scooter', { pace: 0.4 }).run.phase, 'done') })
 test('the lost auto keeps up at a sane speed and stays on the tracks', { skip }, () => {
-  const leg = legsOf('escort-hitex', 'scooter')[0], tail = new Tail(); tail.start(leg.x[0], 0, leg.z[0], 0); let far = 0, off = 0; for (const p of rideAlong(g, leg, 'scooter')) { tail.update(1 / 30, p); far = Math.max(far, tail.gap); let d = 1e9; for (let i = 0; i + 1 < leg.n; i++) { const dx = leg.x[i + 1] - leg.x[i], dz = leg.z[i + 1] - leg.z[i], t = Math.max(0, Math.min(1, ((tail.x - leg.x[i]) * dx + (tail.z - leg.z[i]) * dz) / (dx * dx + dz * dz || 1))); d = Math.min(d, Math.hypot(tail.x - leg.x[i] - dx * t, tail.z - leg.z[i] - dz * t)) } off = Math.max(off, d) }
+  const leg = legsOf(byKind('escort'), 'scooter')[0], tail = new Tail(); tail.start(leg.x[0], 0, leg.z[0], 0); let far = 0, off = 0; for (const p of rideAlong(g, leg, 'scooter')) { tail.update(1 / 30, p); far = Math.max(far, tail.gap); let d = 1e9; for (let i = 0; i + 1 < leg.n; i++) { const dx = leg.x[i + 1] - leg.x[i], dz = leg.z[i + 1] - leg.z[i], t = Math.max(0, Math.min(1, ((tail.x - leg.x[i]) * dx + (tail.z - leg.z[i]) * dz) / (dx * dx + dz * dz || 1))); d = Math.min(d, Math.hypot(tail.x - leg.x[i] - dx * t, tail.z - leg.z[i] - dz * t)) } off = Math.max(off, d) }
   assert.ok(far < 60, `gap grew to ${far.toFixed(0)} m`); assert.ok(off < 2.5, `left the track by ${off.toFixed(1)} m`); assert.equal(tail.astray, 0)
 })
 test('hours may run past midnight', () => { assert.ok(within(23, [22, 28]) && within(3, [22, 28]) && !within(12, [22, 28]) && within(12, [11.5, 14])) })

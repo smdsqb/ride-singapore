@@ -4,17 +4,16 @@ import { MIYAPUR_SECRETS } from '../districts/legacy.ts'
 import { toX, toZ } from '../core/geo.ts'
 export interface SecretDef { id: string; name: string; hint: string; found: string; lat: number; lon: number; osm: string; /** metres from the road's edge */ off: number; deck?: boolean; x: number; z: number }
 const R: [id: string, name: string, hint: string, found: string, lat: number, lon: number, osm: string, off: number, deck?: 1][] = [
-  ['tiffin', 'A biryani tiffin on a boulder', 'Somebody had lunch with a view of the lake, and left the best part on a rock near the jetty road.', 'Still warm. Whoever forgot it is having a very bad day.', 17.4328418, 78.3887185, 'n6986365810', 1.6],
-  ['kite', 'A kite that lost its string', 'It flew from Jubilee Hills and gave up half way over the water. Walk your eyes along the railing.', 'Red paper, one bent stick, still proud.', 17.43177, 78.38994, 'w852586032', -0.9, 1],
-  ['ball', 'A tennis ball wrapped in tape', 'The match in the Telecom Nagar park stopped for lack of a ball. It rolled further than they looked.', 'Red tape on one half, so it swings. The bowler was serious.', 17.434478, 78.366123, 'w122805508', 1.4],
-  ['cassette', 'A cassette of old songs', 'Behind the big terracotta hall somebody still rewinds with a pencil.', 'Side A: love songs. Side B: the same love songs, louder.', 17.4511234, 78.3796392, 'n1242172628', 1.4],
-  ['keyboard', 'One key from a keyboard', 'The oldest round tower of the new city. A programmer threw something out in 1998, or yesterday.', 'It is the Escape key. Somebody made it out.', 17.4502651, 78.3796629, 'n354353668', 1.3],
-  ['bangles', 'A box of lac bangles', 'The crafts village sells them by the dozen. Look where the visitors get back on their bikes.', 'Twelve, and every one a different green.', 17.452572, 78.3798338, 'n321703208', 1.4],
-  ['bus', 'A tin bus with two floors', 'Wait where the buses for HITEX wait, and look down, not up.', 'It runs on time. It is the only one that does.', 17.455136, 78.378188, 'n13308087733', 1.3],
-  ['boat', 'A paper boat', 'It was made from an exam paper and it was meant to cross Timmidikunta.', 'Seven out of ten in maths, ten out of ten in boats.', 17.4579391, 78.3814128, 'n6911662517', 1.2],
-  ['robot', 'A very small robot', 'It escaped from the place where people make things. It got as far as the kerb.', 'It waves. It has nowhere to be.', 17.4359247, 78.3778905, 'n12956243300', 1.2],
-  ['feather', 'A blue feather', 'The state bird does not queue for a ticket at the Botanical Garden. It leaves by the front.', 'Palapitta blue. Seeing one is said to bring luck, so a feather should be worth half.', 17.4533846, 78.3634832, 'n320412062', 1.4],
-  ['diya', 'A clay lamp that is still lit', 'Near the temple of Mahankali in Madhapur the evening leaves one light on.', 'No wind has found it yet. Leave it burning.', 17.440869, 78.388612, 'n7025820927', 1.2],
-  ['chappal', 'One left chappal', 'Every bus stop keeps one. This one is at Khajaguda X Roads, and it has been there longer than the signal.', 'The right one is in Warangal, probably dancing.', 17.422995, 78.381276, 'n2166591638', 1.4],
+  ['kite', 'A kite that lost its string', 'It came down on the open lawn and gave up half way to the strait. Walk your eyes along the grass.', 'Red paper, one bent stick, still proud.', 1.29810, 103.87250, 'w162525600', -0.9],
+  ['sing', 'A songbook left on a bench', 'The pages are full of old songs, the kind the radio played before television. Someone wrote their name in it, then crossed it out.', 'The pencil was a pawn-shop pencil. Still sharp.', 1.28700, 103.85490, 'w164881352', -0.9],
+  ['coin', 'A coin from the river trade', 'A Straits dollar, more than a century old, pressed into a crack in the steel of the bridge.', 'The ship on it still sails.', 1.28755, 103.85260, 'w29377116', -0.6],
+  ['well', 'A well of Bullock Cart Water', 'Chinatown drank from it for a hundred years. The well is capped, the sign remembers.', 'The cover rings when you knock, politely.', 1.28210, 103.84620, 'n410467863', -0.7],
+  ['boot', 'One boot on the hill', 'Left behind by a re-enactor, maybe. Or by the surrender itself, less maybe. It is the left one.', 'The right one has never been found.', 1.29355, 103.84610, 'n6452422810', -0.8],
+  ['bottle', 'A message in a green bottle', 'The cork is wax. The paper inside has been brave about the water so far.', 'It starts: to whoever finds this by the quay.', 1.28870, 103.84630, 'w149965088', -0.7],
+  ['orchid', 'One metal orchid', 'Not the national flower, but made by someone who loved it enough to cut steel.', 'A brooch pin, filed smooth, worth nothing.', 1.28770, 103.85200, 'n4759240362', -0.5],
+  ['otter', 'A family of otters, carved', 'Ten of them, chasing each other along a ledge under the promenade rail, carved by hand.', 'The tenth is only half finished.', 1.28650, 103.85530, 'w43343549', -0.5],
+  ['stamp', 'A stamp sheet from the glam', 'One sheet of rubber stamps, inked and stamped and inked again, tucked behind a shutter.', 'The best one is the mosque with the gold dome.', 1.30180, 103.85930, 'w155990076', -0.6],
+  ['reed', 'A reed whistle from the gardens', 'Cut from the wetland, tuned to one clear note. It still works, once you find the breath for it.', 'One note, and the whole bay for an audience.', 1.28140, 103.86380, 'w162525600', -0.8],
 ]
+
 export const SECRETS: readonly SecretDef[] = MIYAPUR ? MIYAPUR_SECRETS : R.map(([id, name, hint, found, lat, lon, osm, off, deck]) => ({ id, name, hint, found, lat, lon, osm, off, deck: !!deck, x: toX(lon), z: toZ(lat) }))

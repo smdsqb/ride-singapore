@@ -8,4 +8,10 @@ export const SIGNALS: readonly (readonly [number, number])[] = MIYAPUR ? MIYAPUR
 /** highway=bus_stop. */
 export const BUS_STOPS: readonly (readonly [number, number])[] = MIYAPUR ? MIYAPUR_STOPS : [[-2073.8, -1032.2], [899.3, -344.6], [882.6, -328.1], [-303.4, -1402.7], [-93.6, -1407.0], [142.5, 409.7], [116.7, 437.2], [-638.9, -378.4], [-1811.7, -2369.4], [-2066.4, -166.3], [-1208.6, -2182.3], [1493.1, -110.9], [-2148.1, -372.8], [-541.8, -1023.2], [-1985.8, -62.4], [-2127.4, -111.1], [-808.5, 1093.0], [-183.1, 1660.6], [-1585.8, 321.0], [-836.6, 1108.1], [-1645.9, 315.9], [-1360.8, 608.2], [-1228.3, 669.9], [-1660.8, -2263.0], [-2046.5, -1563.0], [-587.5, -2003.0], [1373.3, -170.4], [-471.0, 638.8], [-2081.3, -208.7], [247.1, -914.0], [216.9, -904.6], [-1669.0, -2302.9], [-1498.9, 398.8], [-1124.8, 792.9], [-594.6, -512.0], [25.3, 1742.7], [-577.3, -906.3], [129.7, -1049.3], [785.6, -347.9], [677.7, -349.3], [-511.1, -1896.4], [-164.3, -1556.2], [-195.8, 1751.9], [-1665.1, 2229.6], [-1669.0, 2194.1], [-286.7, -1569.6], [213.4, -2432.8]]
 /** railway=station on the Blue Line, in the order trains from Raidurg reach them. */
-export const STATIONS: readonly { name: string; x: number; z: number }[] = MIYAPUR ? [TERMINAL] : [{ name: 'Raidurg', x: -617.8, z: -464.3 }, { name: 'HITEC City', x: 20.9, z: -1210.7 }, { name: 'Durgam Cheruvu', x: 488, z: -537.7 }, { name: 'Madhapur', x: 1843.4, z: 69.3 }] // middle of the platforms, from src/landmarks/metro-stations
+export const STATIONS: readonly { name: string; x: number; z: number }[] = [
+  { name: 'Raffles Place', x: 200, z: -167 }, { name: 'City Hall', x: 155, z: -780 }, { name: 'Marina Bay', x: 60, z: 1120 },
+  { name: 'Bayfront', x: 665, z: 285 }, { name: 'Downtown', x: 335, z: 550 }, { name: 'Chinatown', x: -940, z: 445 },
+  { name: 'Clarke Quay', x: -770, z: 330 }, { name: 'Dhoby Ghaut', x: -765, z: -770 }, { name: 'Esplanade', x: 280, z: -610 },
+  { name: 'Promenade', x: 780, z: -730 }, { name: 'Nicoll Highway', x: 1680, z: -1550 }, { name: 'Marina South Pier', x: 65, z: 1550 },
+  { name: 'Gardens by the Bay', x: 2070, z: 665 }, { name: 'Tanjong Pagar', x: -1010, z: 990 }, { name: 'Outram Park', x: -1545, z: 605 },
+] // middle of each platform, from the map data
