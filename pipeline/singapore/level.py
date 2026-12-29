@@ -81,9 +81,13 @@ def hydro(ways, raw_water=(), crossers=frozenset()):
 
     Shore roads keep the bay out of their lanes, but ways that cross water on
     a bridge do not carve a causeway through it: the deck rides above."""
-    x, z = np.meshgrid(TX0 + STEP * np.arange(NX), TZ0 + STEP * np.arange(NZ))
     from .terrain import sheet
-    h = sheet()
+    h = sheet().astype(np.float32)
+    x, z = np.meshgrid(TX0 + STEP * np.arange(NX), TZ0 + STEP * np.arange(NZ))
+    x = x.astype(np.float32); z = z.astype(np.float32)
+    import resource
+    rss = lambda: resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024
+    print(f'    hydro: grid up, RSS {rss()} MB', flush=True)
     wb = unary_union([box(*p.bounds).buffer(120) for _, p in raw_water]) if raw_water else None
     road_banks = []
     for way in ways:
@@ -92,36 +96,78 @@ def hydro(ways, raw_water=(), crossers=frozenset()):
             p = way_xz(way)
             if wb is not None and not LineString(p).intersects(wb): continue    # only banks that touch a shore matter
             road_banks.append(LineString(p).buffer(.5 * info['w'] + 2.4, quad_segs=3))
+    if road_banks:
+        wu = unary_union([q for _, q in raw_water])
+        shapely.prepare(wu)
+        road_banks = [b for b in road_banks if b.intersects(wu)]
     banks = shapely.STRtree(road_banks) if road_banks else None
+    del wu
     water, basins = [], []
     for name, p in water_polys():
         near = banks.query(p, predicate='intersects')
         if len(near):
             p = max(shapely.get_parts(p.difference(shapely.union_all(banks.geometries[near]))), key=lambda q: q.area)
-        x0, z0, x1, z1 = p.bounds
-        m = (x > x0 - 65) & (x < x1 + 65) & (z > z0 - 65) & (z < z1 + 65)
-        inside = shapely.contains_xy(p, x[m], z[m])
-        if not np.any(inside):
+        bx0, bz0, bx1, bz1 = p.bounds
+        # the carve works row-block by row-block inside the body's bounds:
+        # the bay alone spans a few million cells, and a full-grid copy of
+        # every intermediate would not fit beside the graph
+        r_lo = max(0, int((bz0 - 65 - TZ0) / STEP) - 1); r_hi = min(NZ, int((bz1 + 65 - TZ0) / STEP) + 2)
+        touched = False; inside_any = np.empty(0, bool); d_any = np.empty(0); mrows = np.empty(0, np.int64)
+        bay = is_bay(name); y = SEA_Y if bay else None
+        chunks = []
+        for rr in range(r_lo, r_hi, 512):
+            r2 = min(r_hi, rr + 512)
+            mx = (x[rr:r2] > bx0 - 65) & (x[rr:r2] < bx1 + 65)
+            mz = (z[rr:r2] > bz0 - 65) & (z[rr:r2] < bz1 + 65)
+            m = mx & mz
+            if not m.any(): continue
+            xs = x[rr:r2][m]; zs = z[rr:r2][m]
+            ins = shapely.contains_xy(p, xs, zs)
+            if not ins.any() and not touched: continue
+            dd = shapely.distance(shapely.points(xs, zs), p.boundary)
+            ins = ins if ins.any() else np.zeros(dd.shape, bool)
+            dd[ins] *= -1
+            chunks.append((rr, r2, np.flatnonzero(m), ins, dd))
+            touched = touched or bool(ins.any())
+        if not touched:
             continue
-        d = shapely.distance(shapely.points(x[m], z[m]), p.boundary)
-        d[inside] *= -1
-        bay = is_bay(name)
-        if bay:
-            y = SEA_Y
-            bed = np.clip(.05 * d - 2.2, -4.5, .4)          # the bay is a shallow impounded reservoir
-        else:
-            y = round(float(np.percentile(h[m][inside & (d < 60)], 10)) + .3, 2)
+        if not bay:
+            pool = np.concatenate([dd[(ins) & (dd < 60)] for _, _, _, ins, dd in chunks]) if any(c[3].any() for c in chunks) else np.array([0.])
+            y = round(float(np.percentile(np.abs(pool), 10)) + .3, 2) if pool.size else SEA_Y + .2
             if y < SEA_Y + .2: y = SEA_Y + .2
-            bed = np.clip(.135 * d, -2.2, .44)
-        t = smooth((d - 3) / 60)
-        h[m] = (y + bed) * (1 - t) + np.maximum(y + .25, h[m]) * t
         water.append(dict(poly=p, name=name, osm=0, y=y, bay=bay))
-        basins.append((len(water) - 1, m, d))
-    # Isolated terrain steps without flattening the climb to Fort Canning.
-    for _ in range(10):
-        steep = np.hypot(*np.gradient(h)) / STEP
-        h = h + smooth((steep - .085) / .045) * (gaussian_filter(h, 1.4) - h)
-    h = np.rint(h * 100).astype('<i2')
+        for rr, r2, flat, ins, dd in chunks:
+            m = np.zeros((r2 - rr, NX), bool); m.reshape(-1)[flat] = True
+            bay = bay
+            if bay:
+                bed = np.clip(.05 * dd - 2.2, -4.5, .4)
+            else:
+                bed = np.clip(.135 * dd, -2.2, .44)
+            t = smooth((dd - 3) / 60)
+            sub = h[rr:r2][m]
+            h[rr:r2][m] = ((y + bed) * (1 - t) + np.maximum(y + .25, sub) * t).astype(np.float32)
+        basins.append((len(water) - 1, None, None))
+    # Isolated terrain steps without flattening the climb to the hill. The
+    # grid is half a gigabyte a copy, so the smoother works in row blocks
+    # with a halo for the gradient and the gaussian.
+    HALO = 16
+    for it in range(10):
+        t = np.empty_like(h)
+        for r0 in range(0, NZ, 1024):
+            r1 = min(NZ, r0 + 1024)
+            a, b = max(0, r0 - HALO), min(NZ, r1 + HALO)
+            blk = h[a:b]
+            gy, gx2 = np.gradient(blk, STEP, axis=0), np.gradient(blk, STEP, axis=1)
+            steep = np.hypot(gy[a > 0 and 1 or 0: 0 or None] if False else gy, gx2) / STEP
+            t_blk = smooth((steep - .085) / .045).astype(np.float32)
+            g = gaussian_filter(blk, 1.4) - blk
+            t[r0:r1] = (t_blk * g)[r0 - a: r1 - a]
+            del gy, gx2, steep, t_blk, g
+        h += t
+        if it == 4: print(f'    hydro: smoothing half done, RSS {rss()} MB', flush=True)
+        del t
+    h = np.rint(h.astype(np.float64) * 100).astype('<i2')
+    print(f'    hydro: grid done, RSS {rss()} MB', flush=True)
     return h, water, basins
 
 

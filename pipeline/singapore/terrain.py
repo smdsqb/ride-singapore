@@ -100,13 +100,17 @@ def sheet():
         print(f'    sheet band {b + 1}/{bands}: {m_} posts', flush=True)
     hb = sheet_b / np.maximum(weight, 1e-6)
     print(f'    sheet fit: posts {nz * nx / ((S / SB) ** 2):.0f} equiv, p50 {np.median(zb - hb):.1f} p95 {np.percentile(zb - hb, 95):.1f} m (raw minus ground at posts)', flush=True)
-    gx, gz = np.meshgrid(TX0 + np.arange(NX) * STEP, TZ0 + np.arange(NZ) * STEP)
-    lo = map_coordinates(hb, [(gz - TZ0 + M) / SB, (gx - TX0 + M) / SB], order=1, mode='nearest')
-    hi = map_coordinates(z, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=1, mode='nearest')
-    built4 = map_coordinates(built, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=1, mode='nearest')
-    # the raw DEM carries the short wavelength; the sheet carries the bare earth
-    detail = hi - lo
-    return lo + detail * np.clip(1 - 1.4 * built4, .15, 1)
+    # compose in row blocks: five full-grid float64 arrays would not fit
+    out = np.empty((NZ, NX), np.float32)
+    CH = 256
+    for r0 in range(0, NZ, CH):
+        r1 = min(NZ, r0 + CH)
+        gz, gx = np.meshgrid(TZ0 + np.arange(r0, r1) * STEP, TX0 + np.arange(NX) * STEP, indexing='ij')
+        lo = map_coordinates(hb, [(gz - TZ0 + M) / SB, (gx - TX0 + M) / SB], order=1, mode='nearest')
+        hi = map_coordinates(z, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=1, mode='nearest')
+        b4 = map_coordinates(built, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=1, mode='nearest')
+        out[r0:r1] = (lo + (hi - lo) * np.clip(1 - 1.4 * b4, .15, 1)).astype(np.float32)
+    return out
 
 
 def sl_spsolve(Qb, Wd, b, shape):
