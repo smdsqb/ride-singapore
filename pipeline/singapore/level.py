@@ -84,12 +84,15 @@ def hydro(ways, raw_water=(), crossers=frozenset()):
     x, z = np.meshgrid(TX0 + STEP * np.arange(NX), TZ0 + STEP * np.arange(NZ))
     from .terrain import sheet
     h = sheet()
+    wb = unary_union([box(*p.bounds).buffer(120) for _, p in raw_water]) if raw_water else None
     road_banks = []
     for way in ways:
         info = way_info(way)
         if info and info['cls'] != 'foot' and info['ways'][0] not in crossers:
-            road_banks.append(LineString(way_xz(way)).buffer(.5 * info['w'] + 2.4, quad_segs=3))
-    banks = shapely.STRtree(road_banks)
+            p = way_xz(way)
+            if wb is not None and not LineString(p).intersects(wb): continue    # only banks that touch a shore matter
+            road_banks.append(LineString(p).buffer(.5 * info['w'] + 2.4, quad_segs=3))
+    banks = shapely.STRtree(road_banks) if road_banks else None
     water, basins = [], []
     for name, p in water_polys():
         near = banks.query(p, predicate='intersects')
@@ -151,13 +154,33 @@ def way_info(w):
                 brname=t.get('bridge:name') or (t.get('bridge') and name or ''), foot=hw == 'foot')
 
 
+def compact_ways(ways):
+    """The raw extract holds every point as a dict: ten times the district's
+    ways means the dicts alone pass a gigabyte. Each way becomes one small
+    dict with its geometry as [lon, lat] pairs; the rest is freed as we go."""
+    for i, w in enumerate(ways):
+        g = w.get('geometry')
+        w2 = {'id': w.get('id'), 'type': w.get('type'), 'tags': w.get('tags') or {},
+              'geometry': [[p['lon'], p['lat']] for p in g] if g else None}
+        ways[i] = w2
+    return ways
+
+
 def roads(ways):
     nodes = load_osm('nodes')
     coords = lambda e: tuple(float(i) for i in ll2xz(e['lat'], e['lon']))
     signals = [coords(w) for w in nodes if w['tags'].get('highway') == 'traffic_signals']
     crossings = [coords(w) for w in nodes if w['tags'].get('highway') == 'crossing']
-    lines, shared = [], Counter()
+    # The island has ten times the ways of the first district: every vertex
+    # lives as one int64 key and one float64 pair, never as tuples of tuples.
+    lines, shared = [], {}
+    seen_ways = 0
     for w in ways:
+        seen_ways += 1
+        if seen_ways % 40000 == 0:
+            import ctypes; ctypes.CDLL('libc.so.6').malloc_trim(0)
+            import resource
+            print(f'    roads: {seen_ways} ways, {len(lines)} lines, {len(shared)} shared vertices, RSS {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB', flush=True)
         info = way_info(w)
         if not info: continue
         p = way_xz(w)
@@ -168,27 +191,30 @@ def roads(ways):
         for piece in shapely.get_parts(clipped):
             if piece.length < .5: continue
             path = shapely.remove_repeated_points(piece, tolerance=.05)
-            xy = [tuple(q) for q in np.round(np.asarray(path.coords), 3)]
-            lines.append((xy, info))
-            shared.update(xy)
+            a = np.round(np.asarray(path.coords), 3)
+            keys = np.ascontiguousarray(a).view([('x', '<i8'), ('z', '<i8')]).ravel()
+            keys = keys['x'] * 67108864 + keys['z']
+            lines.append((a, keys, info))
+            for k in keys.tolist():
+                shared[k] = shared.get(k, 0) + 1
     vertices, graph, edges, seen = {}, [], [], set()
-    def node(xz):
-        if xz not in vertices:
-            vertices[xz] = len(graph)
-            x, z = map(float, xz)
+    def node(k, xz):
+        if k not in vertices:
+            vertices[k] = len(graph)
+            x, z = float(xz[0]), float(xz[1])
             flag = 0 if PX0 < x < PX1 and PZ0 < z < PZ1 else 8
             graph.append([x, z, flag])
-        return vertices[xz]
+        return vertices[k]
     degrees = Counter()
-    for path, info in lines:
+    for path, keys, info in lines:
         if len(path) < 2: continue
-        cuts = [0] + [i for i in range(1, len(path) - 1) if shared[path[i]] > 1] + [len(path) - 1]
-        cuts += [(a + b) // 2 for a, b in zip(cuts, cuts[1:]) if path[a] == path[b] and b - a > 1]
+        cuts = [0] + [i for i in range(1, len(path) - 1) if shared[keys[i]] > 1] + [len(path) - 1]
+        cuts += [(a + b) // 2 for a, b in zip(cuts, cuts[1:]) if keys[a] == keys[b] and b - a > 1]
         cuts.sort()
         for i, j in zip(cuts, cuts[1:]):
-            p = np.array(path[i:j + 1])
+            p = path[i:j + 1]
             if np.hypot(*(p[-1] - p[0])) < .25: continue
-            a, b = node(path[i]), node(path[j])
+            a, b = node(keys[i], path[i]), node(keys[j], path[j])
             key = (min(a, b), max(a, b), round(cum(p)[-1], 1))
             if key in seen: continue
             seen.add(key)
@@ -196,6 +222,7 @@ def roads(ways):
             edges.append(dict(**info, p=p, a=a, b=b))
             degrees.update((a, b))
             if info['rab']: graph[a][2] |= 2; graph[b][2] |= 2
+    lines.clear(); shared.clear()
     for i, v in enumerate(graph):
         if degrees[i] == 1: v[2] |= 4
     for x, z in signals:
@@ -281,6 +308,8 @@ def rail(ways, g):
 def main():
     clock = Clock()
     ways = load_osm('roads')
+    compact_ways(ways)
+    import gc; gc.collect()
     network = roads(ways)
     raw_water = water_polys()
     uw = unary_union([p.buffer(4) for _, p in raw_water]) if raw_water else None
@@ -289,7 +318,13 @@ def main():
         for e in network['edges']:
             if e['bridge'] or e['cls'] == 'foot': continue
             if LineString(e['p']).intersects(uw): crossers.update(e['ways'])
-    h, water, basins = hydro(ways, raw_water, frozenset(crossers))
+    # the graph is built: only the ways near a shore still matter, and the
+    # rest of the raw extract can go before the heaviest stage runs
+    wb = unary_union([box(*p.bounds).buffer(150) for _, p in raw_water]) if raw_water else None
+    ways_near = [w for w in ways if wb is not None and LineString(way_xz(w)).intersects(wb)] if raw_water else ways
+    ways.clear()
+    import gc; gc.collect()
+    h, water, basins = hydro(ways_near, raw_water, frozenset(crossers))
     g = Grid(h / 100)
     clock(f'{len(water)} water bodies, relief {h.min()/100} to {h.max()/100} m')
     edges = network['edges']

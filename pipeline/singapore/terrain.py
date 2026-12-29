@@ -30,7 +30,10 @@ def raw_dem():
 
 
 def sheet():
-    """The 4 m bare-earth grid as float metres."""
+    """The 4 m bare-earth grid. The island is sixty times the first district,
+    so the least-squares sheet is solved at 64 m in overlapping column bands
+    (each the size of the original city's solve, blended across its overlap)
+    and the raw 30 m DEM carries the detail between posts."""
     X, Z, z = raw_dem(); nz, nx = z.shape
     T = lambda p: [((a - TX0 + M) / S * 4 + 2, (b - TZ0 + M) / S * 4 + 2) for a, b in p]
     I = Image.new('L', (nx * 4, nz * 4)); D = ImageDraw.Draw(I)
@@ -46,30 +49,70 @@ def sheet():
     for e in load_osm('land'):
         t = e.get('tags', {})
         if t.get('natural') != 'water': continue
-        if e['type'] == 'way':
-            polys = [e]
-        else:
-            polys = [m for m in e.get('members', []) if m.get('role') != 'inner' and 'geometry' in m]
+        polys = [e] if e['type'] == 'way' else [m for m in e.get('members', []) if m.get('role') != 'inner' and 'geometry' in m]
         for q in polys:
             pts = way_xz(q)
             if len(pts) > 2: D.polygon([((a - TX0 + M) / S, (b - TZ0 + M) / S) for a, b in pts], fill=1)
     wat = np.asarray(wat) > 0
     w0 = np.clip(1 - 1.6 * built, .03, 1) * np.where(wat, .2, 1)
-    n = nx * nz
+
+    SB = 64.0                       # solver spacing: the island in six city-sized bands
+    bx = int((TX1 - TX0 + 2 * M) / SB) + 1
+    bz = int((TZ1 - TZ0 + 2 * M) / SB) + 1
+    Xb, Zb = np.meshgrid(TX0 - M + np.arange(bx) * SB, TZ0 - M + np.arange(bz) * SB)
+    lat, lon = xz2ll(Xb, Zb)
+    d = np.load(f'{RAW}/dem_cop30.npz'); zd = d['z'].astype(float)
+    rb, cb = (lat - d['lat0']) / d['dlat'], (lon - d['lon0']) / d['dlon']
+    zb = map_coordinates(zd, [rb, cb], order=1, mode='nearest') - Y0_ASL
+    pad_r, pad_c = (-nz) % 4, (-nx) % 4
+    w0p = np.pad(w0, ((0, pad_r), (0, pad_c)), mode='edge')
+    bwb = w0p[::4, ::4][:bz, :bx]      # the 64 m lattice sits on every fourth 16 m post
+
+    n0, n1 = bx, bz
     I1 = lambda m_: sp.identity(m_, format='csr')
     d2 = lambda m_: sp.diags([1., -2., 1.], [0, 1, 2], shape=(m_ - 2, m_))
     d1 = lambda m_: sp.diags([-1., 1.], [0, 1], shape=(m_ - 1, m_))
-    dens = np.clip(gaussian_filter(built, 3.0) / .22, 0, 1); ell = 13 + 27 * dens * dens * (3 - 2 * dens); q = (ell / S) ** 2
-    A = [sp.kron(I1(nz), d2(nx)), sp.kron(d2(nz), I1(nx)), math.sqrt(2) * sp.kron(d1(nz), d1(nx))]
-    Wt = [q[:, 1:-1], q[1:-1], (q[1:, 1:] + q[:-1, :-1]) / 2]
-    L = sp.vstack([sp.diags(w.ravel()) @ a for w, a in zip(Wt, A)]).tocsr(); Q = (L.T @ L).tocsc()
-    h = z.copy()
-    for it in range(9):
-        r = z - h; w = w0 * np.where(r > 0, 1 / (1 + (r / 1.2) ** 2) * .5 + .05, 1.0)
-        h = sl.spsolve((sp.diags(w.ravel()) + Q).tocsc(), (w * z).ravel()).reshape(nz, nx)
-    print(f'    sheet fit: raw minus ground p50 {np.median(z - h):.1f} p95 {np.percentile(z - h, 95):.1f} m')
+    nb = n0 * n1
+    A = [sp.kron(I1(n1), d2(n0)), sp.kron(d2(n1), I1(n0)), math.sqrt(2) * sp.kron(d1(n1), d1(n0))]
+    L = sp.vstack(A).tocsr(); Q = (L.T @ L).tocsc()
+
+    bands, ov = 6, 60
+    step = (n0 - ov) // (bands - 1) if bands > 1 else n0
+    sheet_b = np.zeros((n1, n0), np.float32); weight = np.zeros((n1, n0), np.float32)
+    for b in range(bands):
+        c0 = min(b * step, n0 - step - ov) if b < bands - 1 else max(0, n0 - step - ov)
+        c1 = min(n0, c0 + step + ov)
+        sl = slice(c0, c1)
+        zz = zb[:, sl].copy(); ww = bwb[:, sl].copy()
+        m_ = zz.size
+        idx = (np.arange(n1)[:, None] * n0 + np.arange(c0, c1)[None, :]).ravel()
+        Qb = Q.tocsr()[idx][:, idx].tocsc()
+        hh = zz.copy()
+        for it in range(8):
+            r = zz - hh; w = ww * np.where(r > 0, 1 / (1 + (r / 1.2) ** 2) * .5 + .05, 1.0)
+            hh = sl_spsolve(Qb, sp.diags(w.ravel()), (w.ravel() * zz.ravel()), (n1, c1 - c0))
+        # blend: cosine window over the overlap on each side
+        wx = np.ones(c1 - c0)
+        if b > 0: wx[:ov] = np.linspace(0, 1, ov)
+        if b < bands - 1: wx[-ov:] = np.linspace(1, 0, ov)
+        sheet_b[:, sl] += (hh.reshape(n1, c1 - c0) * wx[None, :]).astype(np.float32)
+        weight[:, sl] += wx[None, :]
+        print(f'    sheet band {b + 1}/{bands}: {m_} posts', flush=True)
+    hb = sheet_b / np.maximum(weight, 1e-6)
+    print(f'    sheet fit: posts {nz * nx / ((S / SB) ** 2):.0f} equiv, p50 {np.median(zb - hb):.1f} p95 {np.percentile(zb - hb, 95):.1f} m (raw minus ground at posts)', flush=True)
     gx, gz = np.meshgrid(TX0 + np.arange(NX) * STEP, TZ0 + np.arange(NZ) * STEP)
-    return map_coordinates(h, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=3)
+    lo = map_coordinates(hb, [(gz - TZ0 + M) / SB, (gx - TX0 + M) / SB], order=1, mode='nearest')
+    hi = map_coordinates(z, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=1, mode='nearest')
+    built4 = map_coordinates(built, [(gz - TZ0 + M) / S, (gx - TX0 + M) / S], order=1, mode='nearest')
+    # the raw DEM carries the short wavelength; the sheet carries the bare earth
+    detail = hi - lo
+    return lo + detail * np.clip(1 - 1.4 * built4, .15, 1)
+
+
+def sl_spsolve(Qb, Wd, b, shape):
+    import scipy.sparse.linalg as sl
+    A = (Wd + Qb).tocsc()
+    return np.asarray(sl.spsolve(A, b)).reshape(shape)
 
 
 def main():

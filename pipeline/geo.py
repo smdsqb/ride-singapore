@@ -36,7 +36,11 @@ def heading(dx, dz): return math.degrees(math.atan2(dx, -dz)) % 360
 def load_osm(name):
     with open(f'{RAW}/osm_{name}.json') as f: return json.load(f)['elements']
 
-def way_xz(e): return np.array([((p['lon'] - LON0) * MX, -(p['lat'] - LAT0) * MZ) for p in e['geometry']])
+def way_xz(e):
+    geom = e['geometry']
+    p0 = geom[0]
+    if isinstance(p0, dict): return np.array([((p['lon'] - LON0) * MX, -(p['lat'] - LAT0) * MZ) for p in geom])
+    return np.array([((p[0] - LON0) * MX, -(p[1] - LAT0) * MZ) for p in geom])
 
 class Grid:
     """Regular height grid, z outer, sampled bilinearly exactly as the game does."""
