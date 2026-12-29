@@ -1,0 +1,235 @@
+[
+{
+"ll": "17.437535,78.374905,42.8",
+"alt": 1.9,
+"pitch": 3.3,
+"fov": 42.2,
+"out": "shots/ikea/v431.png",
+"hour": 9.7
+},
+{
+"ll": "17.437820,78.375220,44.8",
+"alt": 1.6,
+"pitch": 2.1,
+"fov": 42.2,
+"out": "shots/ikea/v433.png",
+"hour": 9.7
+},
+{
+"ll": "17.437932,78.375377,44.9",
+"alt": 1.6,
+"pitch": 1.4,
+"fov": 42.2,
+"out": "shots/ikea/v435.png",
+"hour": 9.7
+},
+{
+"ll": "17.438259,78.375782,45.8",
+"alt": 1.3,
+"pitch": 0.8,
+"fov": 42.2,
+"out": "shots/ikea/v437.png",
+"hour": 9.7
+},
+{
+"ll": "17.438659,78.376167,39.69",
+"alt": 0.39,
+"pitch": 3.83,
+"out": "shots/ikea/p440.png",
+"hour": 9.7,
+"fov": 40.4
+},
+{
+"ll": "17.438554,78.376002,318",
+"alt": 1.7,
+"pitch": -6,
+"out": "shots/ikea/c2_fence.png",
+"hour": 10,
+"fov": 60
+},
+{
+"ll": "17.438866,78.376419,318",
+"alt": 1.7,
+"pitch": 3,
+"out": "shots/ikea/c10_hedge.png",
+"hour": 10,
+"fov": 60
+},
+{
+"ll": "17.438039,78.375321,340",
+"alt": 1.7,
+"pitch": 8,
+"out": "shots/ikea/docks.png",
+"hour": 10,
+"fov": 70
+},
+{
+"ll": "17.438794,78.376132,300",
+"alt": 1.7,
+"pitch": 2,
+"out": "shots/ikea/entrance.png",
+"hour": 10,
+"fov": 65
+},
+{
+"ll": "17.438612,78.374859,60",
+"alt": 1.7,
+"pitch": 0,
+"out": "shots/ikea/park.png",
+"hour": 16.4,
+"fov": 70
+},
+{
+"ll": "17.438257,78.375705,39.03",
+"alt": 0.19,
+"pitch": 4.0,
+"out": "shots/ikea/p437_n.png",
+"hour": 20,
+"fov": 40.4
+},
+{
+"ll": "17.438794,78.376132,300",
+"alt": 1.7,
+"pitch": 2,
+"out": "shots/ikea/entrance_n.png",
+"hour": 20,
+"fov": 65
+},
+{
+"ll": "17.437743,78.375218,318",
+"alt": 1.7,
+"pitch": 2,
+"out": "shots/ikea/c10_gate_n.png",
+"hour": 20,
+"fov": 60
+},
+{
+"ll": "17.439551,78.377165,246.3",
+"alt": 1.4,
+"pitch": 6.7,
+"out": "shots/ikea/n_fly.png",
+"hour": 20,
+"fov": 56.8,
+"y": 42.6
+},
+{
+"ll": "17.439772,78.376482,262",
+"alt": 1.7,
+"pitch": 6,
+"out": "shots/ikea/c50_ne.png",
+"hour": 10,
+"fov": 60
+},
+{
+"ll": "17.438291,78.376035,318",
+"alt": 1.7,
+"pitch": 5,
+"out": "shots/ikea/c50_front.png",
+"hour": 10,
+"fov": 60
+},
+{
+"ll": "17.438324,78.375414,330",
+"alt": 1.7,
+"pitch": 4,
+"out": "shots/ikea/c2_corner.png",
+"hour": 10,
+"fov": 60
+},
+{
+"ll": "17.438647,78.374167,45",
+"alt": 1.7,
+"pitch": 3,
+"out": "shots/ikea/mouth.png",
+"hour": 16.4,
+"fov": 60
+},
+{
+"ll": "17.438752,78.376020,318",
+"alt": 1.7,
+"pitch": 16,
+"out": "shots/ikea/c10_letters.png",
+"hour": 10,
+"fov": 60
+},
+{
+"ll": "17.439518,78.377586,255",
+"alt": 1.7,
+"pitch": 5,
+"out": "shots/ikea/junction.png",
+"hour": 16.4,
+"fov": 55
+},
+{
+"ll": "17.4377885,78.3744406,8.0",
+"alt": 1.6,
+"pitch": 7,
+"fov": 62,
+"hour": 16,
+"out": "shots/ikea/w_far.png"
+},
+{
+"ll": "17.4383889,78.3744600,75.0",
+"alt": 1.6,
+"pitch": 6,
+"fov": 65,
+"hour": 16,
+"out": "shots/ikea/w_bays.png"
+},
+{
+"ll": "17.4380196,78.3749332,345.0",
+"alt": 1.6,
+"pitch": 12,
+"fov": 62,
+"hour": 16,
+"out": "shots/ikea/w_tower.png"
+},
+{
+"ll": "17.4390892,78.3763116,300.0",
+"alt": 1.6,
+"pitch": 5,
+"fov": 70,
+"hour": 10,
+"out": "shots/ikea/court.png"
+},
+{
+"ll": "17.4391483,78.3761548,20.0",
+"alt": 1.6,
+"pitch": 5,
+"fov": 75,
+"hour": 10,
+"out": "shots/ikea/court_in.png"
+},
+{
+"ll": "17.4384790,78.3747050,235.0",
+"alt": 1.6,
+"pitch": 2,
+"fov": 70,
+"hour": 10,
+"out": "shots/ikea/in_west.png"
+},
+{
+"ll": "17.4377885,78.3744406,8.0",
+"alt": 1.6,
+"pitch": 7,
+"fov": 62,
+"hour": 20,
+"out": "shots/ikea/w_far_n.png"
+},
+{
+"ll": "17.4390892,78.3763116,300.0",
+"alt": 1.6,
+"pitch": 5,
+"fov": 70,
+"hour": 20,
+"out": "shots/ikea/court_n.png"
+},
+{
+"ll": "17.437547,78.374991,37.9",
+"alt": 1.75,
+"pitch": 4.5,
+"fov": 42.1,
+"hour": 9.7,
+"out": "shots/ikea/p431.png"
+}
+]

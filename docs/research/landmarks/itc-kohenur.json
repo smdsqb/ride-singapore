@@ -1,0 +1,458 @@
+{
+ "id": "itc-kohenur",
+ "iouGate": 0.9,
+ "solidAbove": 12,
+ "solidAboveWhy": "pool terrace, glass storey beside it, gate canopies, compound walls and cabins stand outside the building outlines and are lower than 12 m over the base",
+ "yNote": "roofY, deck and floor heights are world y, metres over 560 m above sea; the main road at the gate is y 29.3",
+ "parts": [
+  {
+   "name": "hotel slab",
+   "osm": "way/499025233",
+   "ring": [
+    [
+     145.4,
+     686.8
+    ],
+    [
+     145.5,
+     687.1
+    ],
+    [
+     145.6,
+     687.5
+    ],
+    [
+     155.6,
+     705.1
+    ],
+    [
+     155.8,
+     705.4
+    ],
+    [
+     156.2,
+     705.7
+    ],
+    [
+     156.6,
+     705.8
+    ],
+    [
+     157,
+     705.7
+    ],
+    [
+     157.4,
+     705.6
+    ],
+    [
+     157.7,
+     705.3
+    ],
+    [
+     189.3,
+     665.8
+    ],
+    [
+     190.5,
+     664.7
+    ],
+    [
+     191.8,
+     663.7
+    ],
+    [
+     193.4,
+     663.1
+    ],
+    [
+     195,
+     662.9
+    ],
+    [
+     234.3,
+     660.1
+    ],
+    [
+     236.9,
+     659.6
+    ],
+    [
+     239.3,
+     658.6
+    ],
+    [
+     241.5,
+     657.2
+    ],
+    [
+     243.4,
+     655.3
+    ],
+    [
+     277.9,
+     611
+    ],
+    [
+     278,
+     610.7
+    ],
+    [
+     278.1,
+     610.4
+    ],
+    [
+     278,
+     610.1
+    ],
+    [
+     277.9,
+     609.8
+    ],
+    [
+     277.6,
+     609.6
+    ],
+    [
+     277.3,
+     609.4
+    ],
+    [
+     266.2,
+     606.5
+    ],
+    [
+     265.3,
+     606.4
+    ],
+    [
+     264.4,
+     606.5
+    ],
+    [
+     263.7,
+     606.9
+    ],
+    [
+     263,
+     607.6
+    ],
+    [
+     240.5,
+     637.3
+    ],
+    [
+     239.6,
+     638.3
+    ],
+    [
+     238.5,
+     639
+    ],
+    [
+     237.2,
+     639.5
+    ],
+    [
+     235.9,
+     639.7
+    ],
+    [
+     181.3,
+     641.3
+    ],
+    [
+     180.8,
+     641.3
+    ],
+    [
+     180.3,
+     641.5
+    ],
+    [
+     179.9,
+     641.8
+    ],
+    [
+     179.5,
+     642.2
+    ],
+    [
+     145.7,
+     686.1
+    ],
+    [
+     145.5,
+     686.4
+    ]
+   ],
+   "ringWhy": "the map shows the ground floor only. The slab above overhangs it on the north side by 1 to 3.5 m, and both end walls lean outwards by 5.6 m (west) and 6.2 m (east) between underside and roof: seen in the photo of 14 October 2018 and in two aerial views, solved with the same cameras that put RMZ Spire Tower 100 at 96.6 m, where its dossier has 92 to 97",
+   "height": 58.0,
+   "roofY": 87.3,
+   "floors": 13,
+   "floorPitch": 3.53,
+   "evidence": {
+    "height": "estimated",
+    "floors": "measured",
+    "floorPitch": "estimated"
+   },
+   "source": "OpenStreetMap building:levels 13; three aerial views of 2026 (data/raw/apple 05, 06, 31; looked at, facts only) and the photo of 14 October 2018, cameras solved: roof edge y 87.3 +-2; the 52.4 m of the survey came from a raster under a wrongly placed outline"
+  },
+  {
+   "name": "green podium",
+   "osm": "way/761604458",
+   "height": 18.2,
+   "roofY": 47.5,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "estimated"
+   },
+   "source": "three aerial views of 2026 (data/raw/apple 05, 06, 31; looked at, facts only) and the photo of 14 October 2018, cameras solved: rim of the planted roof between y 46.4 and 49.5, mean 47.6"
+  },
+  {
+   "name": "pavilion A",
+   "osm": "way/759754734",
+   "ring": [
+    [
+     182.9,
+     691.1
+    ],
+    [
+     185.1,
+     699.4
+    ],
+    [
+     186.3,
+     700.7
+    ],
+    [
+     188.0,
+     700.1
+    ],
+    [
+     196.4,
+     688.1
+    ],
+    [
+     193.8,
+     682.5
+    ],
+    [
+     189.6,
+     682.9
+    ]
+   ],
+   "ringWhy": "triangulated from aerial views 05 and 31, rays 0.1 to 2 m apart; the mapped way draws the garden building as one outline together with the storey under the slab",
+   "height": 12.3,
+   "roofY": 40.75,
+   "floors": 2,
+   "evidence": {
+    "height": "estimated",
+    "floors": "estimated"
+   },
+   "source": "aerial views 05 and 31 of 2026 (looked at, facts only): roof edges between y 38.4 and 41.7, mean 40.5"
+  },
+  {
+   "name": "pavilion C",
+   "osm": "way/759754734",
+   "ring": [
+    [
+     196.6,
+     684.1
+    ],
+    [
+     197.9,
+     684.2
+    ],
+    [
+     207.2,
+     673.5
+    ],
+    [
+     207.5,
+     670.7
+    ],
+    [
+     205.1,
+     666.4
+    ],
+    [
+     200.4,
+     666.0
+    ],
+    [
+     194.6,
+     672.7
+    ],
+    [
+     194.1,
+     678.9
+    ]
+   ],
+   "ringWhy": "triangulated from aerial views 05 and 31, rays 0.1 to 2 m apart; the mapped way draws the garden building as one outline together with the storey under the slab",
+   "height": 12.3,
+   "roofY": 40.75,
+   "floors": 2,
+   "evidence": {
+    "height": "estimated",
+    "floors": "estimated"
+   },
+   "source": "aerial views 05 and 31 of 2026 (looked at, facts only): roof edges between y 38.4 and 41.7, mean 40.5"
+  },
+  {
+   "name": "pavilion B",
+   "osm": "way/759754734",
+   "ring": [
+    [
+     174.0,
+     689.6
+    ],
+    [
+     176.2,
+     691.1
+    ],
+    [
+     190.0,
+     680.1
+    ],
+    [
+     190.2,
+     678.1
+    ],
+    [
+     185.9,
+     674.9
+    ],
+    [
+     183.5,
+     674.7
+    ],
+    [
+     174.2,
+     685.0
+    ]
+   ],
+   "ringWhy": "triangulated from aerial views 05 and 31, rays 0.1 to 2 m apart; the mapped way draws the garden building as one outline together with the storey under the slab",
+   "height": 12.3,
+   "roofY": 40.75,
+   "floors": 2,
+   "evidence": {
+    "height": "estimated",
+    "floors": "estimated"
+   },
+   "source": "aerial views 05 and 31 of 2026 (looked at, facts only): roof edges between y 38.4 and 41.7, mean 40.5"
+  }
+ ],
+ "facts": [
+  {
+   "what": "boxes on the south-east face of the E arm",
+   "value": "six columns 6.05 m wide, storeys 1 to 9 read one by one: BwBrrB, BBwBrr, BwBwBr, BBwBwB, DwBrrB, 0BBwBr, BBrrBr, BBrrXX, BwBw00 (B box, w window, r ribbon, D and XX double height)",
+   "evidence": "counted",
+   "source": "aerial view 05 of 2026, rectified"
+  },
+  {
+   "what": "slits in the north-east end wall",
+   "value": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+   ],
+   "evidence": "counted",
+   "source": "photo of 14 October 2018"
+  },
+  {
+   "what": "letters ITC KOHENUR on the parapet",
+   "value": 2.2,
+   "unit": "m high",
+   "evidence": "estimated",
+   "source": "three aerial views of 2026 (data/raw/apple 05, 06, 31; looked at, facts only) and the photo of 14 October 2018, cameras solved"
+  },
+  {
+   "what": "glass drum of the podium: foot and top of the glass, three dark window bands between teal ones",
+   "value": [
+    30.2,
+    40.2
+   ],
+   "unit": "world y",
+   "evidence": "estimated",
+   "source": "triangulated from aerial views 05 and 31, +-1 m"
+  },
+  {
+   "what": "boxes with balconies seen one by one in aerial view 31: SE face of the E arm",
+   "value": 25,
+   "evidence": "counted",
+   "source": "aerial view 31, same places as in view 05"
+  },
+  {
+   "what": "pool terrace: floor, top of its parapet",
+   "value": [
+    33,
+    34.2
+   ],
+   "unit": "world y",
+   "evidence": "estimated",
+   "source": "triangulated from aerial views 05 and 31, +-1 m"
+  },
+  {
+   "what": "pool",
+   "value": [
+    27,
+    5
+   ],
+   "unit": "m long, wide",
+   "evidence": "estimated",
+   "source": "aerial view 31; its north-east end is hidden"
+  },
+  {
+   "what": "canopy over the drive in",
+   "value": "from a low tip at (282,579.5) y 33 up to (297.5,590) y 37, 4.6 m wide",
+   "evidence": "estimated",
+   "source": "three aerial views of 2026 (data/raw/apple 05, 06, 31; looked at, facts only) and the photo of 14 October 2018, cameras solved; tip on the map: way/761604459"
+  },
+  {
+   "what": "name slab",
+   "value": [
+    2.1,
+    2.2
+   ],
+   "unit": "m wide, high",
+   "evidence": "estimated",
+   "source": "KartaView frames of April and October 2026, see docs/research/corridor-knowledge.md"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/knowledge-city/ITC_Kohenur_Hyderabad_India.jpg",
+   "ll": "17.433225,78.385681,192.5",
+   "alt": 1.7,
+   "fov": 50.9,
+   "pitch": 9.6,
+   "note": "solved"
+  },
+  {
+   "photo": "kartaview/kv3277305_0130",
+   "ll": "17.432109,78.386917,287",
+   "alt": 1.8,
+   "fov": 60,
+   "pitch": 6,
+   "note": "position from the frame, heading estimated"
+  }
+ ],
+ "unknown": [
+  "north-east end of the pool",
+  "ground under the garden storey of the W arm",
+  "back of the W arm: which bay has a box",
+  "foot of the podium on the north side",
+  "what is behind the drum",
+  "two more black totems by the road",
+  "night lighting"
+ ]
+}

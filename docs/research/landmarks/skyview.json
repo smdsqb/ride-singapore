@@ -1,0 +1,518 @@
+{
+ "id": "skyview",
+ "osm": [
+  "way/793742591",
+  "way/793742592"
+ ],
+ "iouGate": false,
+ "iouGate_reason": "OSM shows tower 20 about 14 m too far W; its corrected outline stands in `local`",
+ "parts": [
+  {
+   "name": "Skyview 10 (N)",
+   "osm": "way/793742591",
+   "height": 98,
+   "roofY": 106,
+   "floors": 22,
+   "bays": {
+    "voids_W": 5,
+    "east_window_pitch_m": 3.65
+   },
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together (106.8) and Commons photo 2020-08-08, camera solved (105.9), +-3 m; raster 100",
+   "floors_evidence": "measured",
+   "floors_source": "published 22; storey 3.95 m measured on air picture 20"
+  },
+  {
+   "name": "Skyview 20 (S)",
+   "height": 98,
+   "roofY": 106,
+   "floors": 22,
+   "bays": {
+    "voids_W": 5
+   },
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together (105.0), +-3 m; plan from the height raster, +-5 m",
+   "floors_evidence": "measured",
+   "floors_source": "published 22",
+   "osm": "way/793742592",
+   "ring": [
+    [
+     -792.5,
+     859.3
+    ],
+    [
+     -745.7,
+     852.9
+    ],
+    [
+     -766.4,
+     703.0
+    ],
+    [
+     -813.2,
+     709.3
+    ]
+   ],
+   "ringWhy": "The height raster and a camera solve of air picture 20 (17 points, residuals under 4 px) both put this tower east and a little south of its mapped place: 14 m east and 4 m south is used here. The picture would move it a further 5 m east and 5 m south, which is not done because the ground was baked for this ring"
+  }
+ ],
+ "facts": [
+  {
+   "what": "storey height",
+   "value": 3.95,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "air picture 20 straightened to a plan: 22 storeys between y 19.1 and 106; a frontal photograph gives 3.86. Differs from the older 4.25 out of five road frames solved together"
+  },
+  {
+   "what": "tower size",
+   "value": [
+    151.3,
+    47.2
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OSM; photos give 150 to 151 m"
+  },
+  {
+   "what": "terracotta foot",
+   "value": 19.1,
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "air picture 20, camera solved: 18.2 +-0.7; 19.1 is where the straightened grid of 22 storeys begins. The older 13 is probably the terrace"
+  },
+  {
+   "what": "slot width",
+   "value": 2.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "slot height",
+   "value": 4,
+   "unit": "storeys",
+   "evidence": "counted",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "void width",
+   "value": 8.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "void position from the N corner",
+   "value": [
+    69,
+    77
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "void storeys",
+   "value": [
+    4,
+    8,
+    12,
+    16,
+    20
+   ],
+   "unit": "first storey",
+   "evidence": "counted",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "tower 20 light slots, m from N corner and first storey",
+   "value": [
+    [
+     1,
+     8
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     18,
+     4
+    ],
+    [
+     22,
+     8
+    ],
+    [
+     22,
+     16
+    ],
+    [
+     56,
+     14
+    ],
+    [
+     59,
+     8
+    ],
+    [
+     86,
+     4
+    ],
+    [
+     90,
+     10
+    ],
+    [
+     95,
+     4
+    ],
+    [
+     95,
+     12
+    ],
+    [
+     139,
+     8
+    ],
+    [
+     144,
+     4
+    ]
+   ],
+   "unit": "m, storey",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "tower 20 dark slots",
+   "value": [
+    [
+     28,
+     6
+    ],
+    [
+     28,
+     14
+    ],
+    [
+     32,
+     10
+    ],
+    [
+     36,
+     4
+    ],
+    [
+     38,
+     16
+    ],
+    [
+     41,
+     8
+    ],
+    [
+     45,
+     4
+    ],
+    [
+     45,
+     12
+    ],
+    [
+     49,
+     10
+    ],
+    [
+     50,
+     16
+    ],
+    [
+     100,
+     8
+    ],
+    [
+     112,
+     10
+    ],
+    [
+     119,
+     8
+    ],
+    [
+     124,
+     4
+    ],
+    [
+     129,
+     10
+    ]
+   ],
+   "unit": "m, storey",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "tower 10 light slots",
+   "value": [
+    [
+     61,
+     8
+    ],
+    [
+     88,
+     4
+    ],
+    [
+     88,
+     16
+    ],
+    [
+     93,
+     10
+    ],
+    [
+     98,
+     4
+    ],
+    [
+     135,
+     14
+    ],
+    [
+     139,
+     8
+    ],
+    [
+     144,
+     4
+    ],
+    [
+     144,
+     14
+    ]
+   ],
+   "unit": "m, storey",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "tower 10 dark slots",
+   "value": [
+    [
+     39,
+     16
+    ],
+    [
+     51,
+     16
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     101,
+     8
+    ],
+    [
+     106,
+     14
+    ],
+    [
+     112,
+     10
+    ],
+    [
+     116,
+     16
+    ],
+    [
+     120,
+     8
+    ],
+    [
+     124,
+     12
+    ],
+    [
+     125,
+     4
+    ],
+    [
+     129,
+     10
+    ],
+    [
+     129,
+     16
+    ]
+   ],
+   "unit": "m, storey",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames of 2022-01-24 solved together"
+  },
+  {
+   "what": "E window pitch",
+   "value": 3.65,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Commons photo 2020-08-08, camera solved"
+  },
+  {
+   "what": "E glass strip at the N end",
+   "value": 11.7,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Commons photo 2020-08-08, camera solved"
+  },
+  {
+   "what": "S end louvre core",
+   "value": [
+    17.5,
+    31
+   ],
+   "unit": "m from the W corner",
+   "evidence": "measured",
+   "source": "air picture 20, S end of tower 20. The older 21.5 to 39 came out of five KartaView frames solved together"
+  },
+  {
+   "what": "N end louvre core",
+   "value": [
+    18,
+    35
+   ],
+   "unit": "m from the W corner",
+   "evidence": "measured",
+   "source": "Commons photo 2020-08-08, camera solved"
+  },
+  {
+   "what": "gap between the towers",
+   "value": 30,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "raster 34, OSM 26, photos 47"
+  },
+  {
+   "what": "panels a tower",
+   "value": 128,
+   "unit": "upright panels, 64 modules of 2.36 m",
+   "evidence": "counted",
+   "source": "air picture 20 straightened, frontal photograph"
+  },
+  {
+   "what": "slots a tower",
+   "value": 40,
+   "unit": "two panels wide, four storeys high, same places in both towers",
+   "evidence": "counted",
+   "source": "air picture 20 straightened, frontal photograph"
+  },
+  {
+   "what": "screen material",
+   "value": "perforated aluminium panels, terracotta colour",
+   "unit": "",
+   "evidence": "counted",
+   "source": "page of the architects (DP Architects); OSM building:material metal_plates, colour #bd764a"
+  },
+  {
+   "what": "terrace",
+   "value": 12.3,
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "air picture 20, 11.6 +-0.7, and lobby height on the frontal photograph"
+  },
+  {
+   "what": "trees and hedge over the S end of the podium",
+   "value": true,
+   "evidence": "counted",
+   "source": "KartaView 4379673, frames 376 and 381 of 2022-01-24"
+  }
+ ],
+ "colours": {
+  "terracotta_sampled": "#5a4b4b",
+  "terracotta_shadow": "#322829",
+  "terracotta_build_eye": "#7a4f43",
+  "glass_south": "#d5e4ec",
+  "louvre": "#9b9c96",
+  "east_panel": "#b2a99a",
+  "dark_glass": "#3d444e",
+  "night_line_eye": "#ffb347"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/skyview/kv_4379673_372.jpg",
+   "ll": "17.428895,78.374630,2.2",
+   "alt": 4.5,
+   "pitch": 0.3,
+   "roll": 5.7,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "car on the ramp; roll 5.7 deg is real"
+  },
+  {
+   "photo": "data/raw/photos/skyview/kv_4379673_376.jpg",
+   "ll": "17.429183,78.374761,23.6",
+   "alt": 9.7,
+   "pitch": -0.9,
+   "roll": 5.9,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "car on the ramp, height +-3 m"
+  },
+  {
+   "photo": "data/raw/photos/skyview/kv_4379673_381.jpg",
+   "ll": "17.429647,78.375036,17.3",
+   "alt": 5,
+   "pitch": -0.3,
+   "roll": 4.2,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "blurred frame"
+  },
+  {
+   "photo": "data/raw/photos/skyview/kv_4379673_392.jpg",
+   "ll": "17.431836,78.374941,343.3",
+   "alt": 2.8,
+   "pitch": -2.4,
+   "roll": 6.1,
+   "fov": 42.2,
+   "evidence": "estimated",
+   "note": "one corner only"
+  },
+  {
+   "photo": "data/raw/photos/skyview/knowledge_city_1.jpg",
+   "ll": "17.436965,78.381018,222.1",
+   "alt": 8.5,
+   "pitch": 8.3,
+   "fov": 26.9,
+   "evidence": "measured",
+   "note": "2020; solved on ten T-Hub points and two Skyview corners, residual up to 8 px of 1280"
+  }
+ ],
+ "unknown": [
+  "tower 20 N-S position better than +-6 m",
+  "E wall of tower 20",
+  "courtyard",
+  "slots in the N third of tower 10 and high in the S third of tower 20",
+  "roof plant",
+  "plinth, piers and coping of the S, E and N podium walls (built as a guess)",
+  "paving under the canopies (built as a guess)"
+ ]
+}

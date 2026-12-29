@@ -1,0 +1,54 @@
+[
+ {
+  "name": "bw-lux",
+  "ll": "17.432664,78.374789,335",
+  "out": "shots/bhooja-west/lux.png"
+ },
+ {
+  "name": "bw-north-to-school",
+  "ll": "17.433749,78.374714,200",
+  "out": "shots/bhooja-west/north-to-school.png"
+ },
+ {
+  "name": "bw-scintilla",
+  "ll": "17.431353,78.375034,325",
+  "out": "shots/bhooja-west/scintilla.png"
+ },
+ {
+  "name": "bw-mall",
+  "ll": "17.431018,78.372454,125",
+  "out": "shots/bhooja-west/mall.png"
+ },
+ {
+  "name": "bw-mall-foot",
+  "ll": "17.430042,78.373537,20",
+  "out": "shots/bhooja-west/mall-foot.png"
+ },
+ {
+  "name": "bw-inn",
+  "ll": "17.429815,78.375298,320",
+  "out": "shots/bhooja-west/inn.png"
+ },
+ {
+  "name": "bw-clinic",
+  "ll": "17.429725,78.374008,20",
+  "out": "shots/bhooja-west/clinic.png"
+ },
+ {
+  "name": "bw-lane",
+  "ll": "17.431669,78.374479,340",
+  "out": "shots/bhooja-west/lane.png"
+ },
+ {
+  "name": "bw-far",
+  "ll": "17.4352,78.3752,200",
+  "y": 60,
+  "out": "shots/bhooja-west/far.png"
+ },
+ {
+  "name": "bw-night",
+  "ll": "17.432664,78.374789,335",
+  "hour": 19.6,
+  "out": "shots/bhooja-west/night.png"
+ }
+]

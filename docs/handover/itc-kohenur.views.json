@@ -1,0 +1,128 @@
+[
+ {
+  "ll": "17.432623,78.388047,261.5",
+  "alt": 159,
+  "pitch": -20.4,
+  "fov": 30.8,
+  "hour": 14.5,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/apple-31.png"
+ },
+ {
+  "ll": "17.433225,78.385681,192.5",
+  "alt": 1.7,
+  "pitch": 9.6,
+  "fov": 50.9,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/photo-2018.png"
+ },
+ {
+  "ll": "17.432109,78.386917,287",
+  "alt": 1.8,
+  "pitch": 6,
+  "fov": 60,
+  "hour": 17.8,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/kv130.png"
+ },
+ {
+  "ll": "17.433121,78.385825,212",
+  "alt": 1.6,
+  "pitch": 8,
+  "fov": 80,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/main-gate.png"
+ },
+ {
+  "ll": "17.432940,78.385796,222",
+  "alt": 1.6,
+  "pitch": 3,
+  "fov": 55,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/name-slab.png"
+ },
+ {
+  "ll": "17.432976,78.385467,225",
+  "alt": 1.6,
+  "pitch": 8,
+  "fov": 75,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/drop-off.png"
+ },
+ {
+  "ll": "17.432877,78.385825,217",
+  "alt": 1.6,
+  "pitch": 6,
+  "fov": 70,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/drive-in.png"
+ },
+ {
+  "ll": "17.431765,78.385467,340",
+  "alt": 1.6,
+  "pitch": 10,
+  "fov": 75,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/lake-wall.png"
+ },
+ {
+  "ll": "17.432217,78.386107,268",
+  "alt": 1.6,
+  "pitch": 14,
+  "fov": 75,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/from-bridge.png"
+ },
+ {
+  "ll": "17.431639,78.385184,300",
+  "alt": 9,
+  "pitch": 2,
+  "fov": 70,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/pool-side.png"
+ },
+ {
+  "ll": "17.431133,78.385024,10",
+  "alt": 1.6,
+  "pitch": 12,
+  "fov": 70,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/from-lake.png"
+ },
+ {
+  "ll": "17.433437,78.385260,170",
+  "alt": 1.6,
+  "pitch": 10,
+  "fov": 75,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/from-inorbit.png"
+ },
+ {
+  "ll": "17.433121,78.385825,212",
+  "alt": 1.6,
+  "pitch": 8,
+  "fov": 80,
+  "hour": 19.6,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/main-gate-night.png"
+ },
+ {
+  "ll": "17.429868,78.389026,298",
+  "alt": 6,
+  "pitch": 3,
+  "fov": 40,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/itc-kohenur/far.png"
+ }
+]

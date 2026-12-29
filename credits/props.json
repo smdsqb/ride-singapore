@@ -1,0 +1,78 @@
+{
+ "topic": "props",
+ "items": [
+  {
+   "title": "Noto Sans Telugu",
+   "author": "The Noto Project Authors (https://github.com/notofonts/telugu)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosanstelugu",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "subset to Telugu, Latin, digits and signs used; packed as woff2",
+   "usedIn": [
+    "public/assets/props/te.woff2"
+   ],
+   "where": "road names, signs, shop boards"
+  },
+  {
+   "title": "Overpass",
+   "author": "The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/overpass",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "subset to Telugu, Latin, digits and signs used; packed as woff2",
+   "usedIn": [
+    "public/assets/props/en.woff2"
+   ],
+   "where": "Latin letters on signs and boards"
+  },
+  {
+   "title": "Ramabhadra",
+   "author": "Andhra Pradesh Society for Knowledge Networks; digitized data Google Corporation",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ramabhadra",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "subset to Telugu, Latin, digits and signs used; packed as woff2",
+   "usedIn": [
+    "public/assets/props/te-poster.woff2"
+   ],
+   "where": "film posters, banners"
+  },
+  {
+   "title": "Baloo Tammudu 2",
+   "author": "The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/balootammudu2",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "subset to Telugu, Latin, digits and signs used; packed as woff2",
+   "usedIn": [
+    "public/assets/props/te-round.woff2"
+   ],
+   "where": "stall and shop boards"
+  },
+  {
+   "title": "Noto Nastaliq Urdu",
+   "author": "The Noto Project Authors (https://github.com/notofonts/nastaliq)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notonastaliqurdu",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "subset to Arabic letters used in Urdu; packed as woff2",
+   "usedIn": [
+    "public/assets/props/ur.woff2"
+   ],
+   "where": "Urdu line on boards"
+  },
+  {
+   "title": "OpenStreetMap: traffic signals, bus stops, gates, barriers, benches, power lines, land use, road names",
+   "author": "OpenStreetMap contributors",
+   "source": "https://www.openstreetmap.org/copyright",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "changes": "positions moved to the nearest free kerb or verge; everything not mapped is placed by rules",
+   "usedIn": [
+    "public/world/scatter/props_*.json"
+   ],
+   "where": "whole map"
+  }
+ ],
+ "note": "All shapes, textures and pictures of props are made in code for this project. Shops, products, films, parties and people on boards are invented."
+}

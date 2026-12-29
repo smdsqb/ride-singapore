@@ -1,0 +1,33 @@
+[
+ {
+  "name": "sn-front",
+  "ll": "17.457753,78.365375,296",
+  "out": "shots/r5/sn-front.png"
+ },
+ {
+  "name": "sn-high",
+  "ll": "17.457789,78.365959,295",
+  "out": "shots/r5/sn-high.png",
+  "alt": 45,
+  "pitch": -22
+ },
+ {
+  "name": "sn-lane",
+  "ll": "17.458412,78.365657,231",
+  "out": "shots/r5/sn-lane.png"
+ },
+ {
+  "name": "aparna-41",
+  "ll": "17.458241,78.367559,66",
+  "out": "shots/r5/aparna-41.png",
+  "alt": 150,
+  "pitch": -14
+ },
+ {
+  "name": "pearl-41",
+  "ll": "17.457699,78.371796,73",
+  "out": "shots/r5/pearl-41.png",
+  "alt": 40,
+  "pitch": -2
+ }
+]

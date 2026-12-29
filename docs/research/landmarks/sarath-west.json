@@ -1,0 +1,288 @@
+{
+ "id": "sarath-west",
+ "osm": [],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Asian Sun City, south row",
+   "ring": [
+    [
+     -2204.5,
+     -2080
+    ],
+    [
+     -2173.5,
+     -2080
+    ],
+    [
+     -2173.5,
+     -2204.5
+    ],
+    [
+     -2204.5,
+     -2204.5
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 69,
+   "roofY": 102.5,
+   "floors": 23,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: roof edge at y 103 +-3, bays read off the east side in picture 40; west side a guess; the raster (52 m) was flown while it was being built"
+  },
+  {
+   "name": "Asian Sun City, single tower",
+   "ring": [
+    [
+     -2220,
+     -2228
+    ],
+    [
+     -2174,
+     -2228
+    ],
+    [
+     -2174,
+     -2249
+    ],
+    [
+     -2220,
+     -2249
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 69.5,
+   "roofY": 102.5,
+   "floors": 24,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: east end solved in both pictures, length from the raster; raster 91.5 m is too high"
+  },
+  {
+   "name": "Asian Sun City, north group",
+   "ring": [
+    [
+     -2221.5,
+     -2270
+    ],
+    [
+     -2195,
+     -2270
+    ],
+    [
+     -2196.5,
+     -2352
+    ],
+    [
+     -2184,
+     -2371
+    ],
+    [
+     -2156,
+     -2371
+    ],
+    [
+     -2156,
+     -2397
+    ],
+    [
+     -2204,
+     -2397
+    ],
+    [
+     -2221.5,
+     -2368
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 70.5,
+   "roofY": 102.5,
+   "floors": 24,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: roof corners solved in picture 40; west and north side a guess; raster 85.8 m is too high"
+  },
+  {
+   "name": "Club house",
+   "ring": [
+    [
+     -2176,
+     -2308
+    ],
+    [
+     -2163,
+     -2308
+    ],
+    [
+     -2158.5,
+     -2314
+    ],
+    [
+     -2154.4,
+     -2332
+    ],
+    [
+     -2164,
+     -2342
+    ],
+    [
+     -2164,
+     -2352
+    ],
+    [
+     -2176,
+     -2352
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 26.4,
+   "roofY": 58.2,
+   "floors": 5,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: base and top corner in picture 37, +-2 m; main roof at y 52, higher block on it to y 58.2, which is the level given here; round end made 4 m smaller than seen because the mapped road runs there"
+  },
+  {
+   "name": "Dark glass office",
+   "ring": [
+    [
+     -2131,
+     -2283
+    ],
+    [
+     -2107,
+     -2277
+    ],
+    [
+     -2105,
+     -2291
+    ],
+    [
+     -2062,
+     -2287
+    ],
+    [
+     -2059,
+     -2328
+    ],
+    [
+     -2103,
+     -2328.5
+    ],
+    [
+     -2112,
+     -2319
+    ],
+    [
+     -2129,
+     -2293
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 47.5,
+   "roofY": 80.3,
+   "floors": 14,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: roof corners y 79 to 81 in both pictures; storeys counted on the balconies, +-1; raster 51.1"
+  },
+  {
+   "name": "Block D, east tower",
+   "ring": [
+    [
+     -2013,
+     -2278.2
+    ],
+    [
+     -1983,
+     -2273.1
+    ],
+    [
+     -1983,
+     -2327
+    ],
+    [
+     -2013,
+     -2327
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 47.3,
+   "roofY": 80.3,
+   "floors": 16,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: roof corners y 81 in both pictures, storey 2.9 m from the pattern of balconies; laser point 16.8 m is older than the building"
+  },
+  {
+   "name": "Block D, west tower",
+   "ring": [
+    [
+     -2050,
+     -2285
+    ],
+    [
+     -2022,
+     -2285
+    ],
+    [
+     -2022,
+     -2328
+    ],
+    [
+     -2050,
+     -2328
+    ]
+   ],
+   "ringWhy": "solved from pictures 37 and 40, +-3 m; no mapped outline, the raster outline is rough",
+   "height": 47.3,
+   "roofY": 80.3,
+   "floors": 16,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads: as the east tower; raster 47.7"
+  }
+ ],
+ "facts": [],
+ "notBuilt": [
+  {
+   "id": "g-2188_-2148.b",
+   "at": [
+    -2181,
+    -2213
+   ],
+   "rasterHeight": 31.8,
+   "why": "smear of the raster between the south row and the single tower; an open road lies there",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads"
+  },
+  {
+   "id": "g-2159_-2332.b",
+   "at": [
+    -2148,
+    -2328
+   ],
+   "rasterHeight": 10.5,
+   "why": "part of the club house's round end, drawn with the club house; the rest is road",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads"
+  },
+  {
+   "id": "v107d528277",
+   "at": [
+    -2154,
+    -2397
+   ],
+   "rasterHeight": 27.5,
+   "why": "covered by the east wing of the north group",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads"
+  },
+  {
+   "id": "vb0dbfccec9",
+   "at": [
+    -2194,
+    -2315
+   ],
+   "rasterHeight": 31,
+   "why": "edge of the north group's east side; road and lawn in front of it",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/37.png, 39.png and 40.png, looked at for facts only (docs/research/apple-views.md), cameras solved with the mall's outline (OpenStreetMap way 574673965) and the mapped roads"
+  }
+ ],
+ "leftGeneric": []
+}

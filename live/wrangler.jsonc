@@ -1,0 +1,10 @@
+{
+  // The counter behind https://ride-hyderabad.pages.dev/live. It has no address of its own: only the site reaches it (page/wrangler.jsonc).
+  "name": "ride-hyderabad-live",
+  "main": "counter.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "durable_objects": { "bindings": [{ "name": "PLAYERS", "class_name": "Players" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Players"] }]
+}

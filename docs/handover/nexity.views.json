@@ -1,0 +1,77 @@
+[
+ {
+  "name": "front-from-the-road",
+  "ll": "17.430377,78.382656,90",
+  "out": "shots/nexity/front-from-the-road.png",
+  "pitch": 14,
+  "fov": 70
+ },
+ {
+  "name": "gate-knowledge-city-road",
+  "ll": "17.430595,78.382416,87",
+  "out": "shots/nexity/gate-knowledge-city-road.png"
+ },
+ {
+  "name": "main-gate-island",
+  "ll": "17.430291,78.384184,310",
+  "out": "shots/nexity/main-gate-island.png"
+ },
+ {
+  "name": "kandukuri-side-tower-10",
+  "ll": "17.429835,78.383644,349",
+  "out": "shots/nexity/kandukuri-side-tower-10.png",
+  "pitch": 14,
+  "fov": 70
+ },
+ {
+  "name": "plaza-between-the-towers",
+  "ll": "17.430497,78.383800,316",
+  "out": "shots/nexity/plaza-between-the-towers.png",
+  "pitch": 6
+ },
+ {
+  "name": "pool-from-tower-20",
+  "ll": "17.430974,78.383185,122",
+  "out": "shots/nexity/pool-from-tower-20.png"
+ },
+ {
+  "name": "palladium-lane-wall",
+  "ll": "17.431749,78.381559,60",
+  "out": "shots/nexity/palladium-lane-wall.png"
+ },
+ {
+  "name": "palladium-entrance",
+  "ll": "17.432201,78.381935,157",
+  "out": "shots/nexity/palladium-entrance.png",
+  "pitch": 6
+ },
+ {
+  "name": "three-towers-from-50-m",
+  "ll": "17.429496,78.383175,4",
+  "out": "shots/nexity/three-towers-from-50-m.png",
+  "pitch": 18,
+  "fov": 75
+ },
+ {
+  "name": "picture-02-station",
+  "ll": "17.424831,78.382247,6",
+  "out": "shots/nexity/picture-02-station.png",
+  "alt": 440,
+  "pitch": -31,
+  "fov": 14
+ },
+ {
+  "name": "palladium-gate",
+  "ll": "17.430892,78.381842,74",
+  "out": "shots/nexity/palladium-gate.png",
+  "pitch": 6
+ },
+ {
+  "name": "front-at-night",
+  "ll": "17.430377,78.382656,90",
+  "out": "shots/nexity/front-at-night.png",
+  "pitch": 14,
+  "fov": 70,
+  "hour": 19.6
+ }
+]

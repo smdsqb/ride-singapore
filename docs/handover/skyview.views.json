@@ -1,0 +1,135 @@
+[
+ {
+  "ll": "17.428895,78.374630,2.2",
+  "alt": 4.5,
+  "pitch": 0.3,
+  "fov": 42.2,
+  "out": "shots/skyview/v0.png",
+  "hour": 16,
+  "compare": "data/raw/photos/skyview/kv_4379673_372.jpg"
+ },
+ {
+  "ll": "17.429183,78.374761,23.6",
+  "alt": 9.7,
+  "pitch": -0.9,
+  "fov": 42.2,
+  "out": "shots/skyview/v1.png",
+  "hour": 16,
+  "compare": "data/raw/photos/skyview/kv_4379673_376.jpg"
+ },
+ {
+  "ll": "17.429647,78.375036,17.3",
+  "alt": 5,
+  "pitch": -0.3,
+  "fov": 42.2,
+  "out": "shots/skyview/v2.png",
+  "hour": 16,
+  "compare": "data/raw/photos/skyview/kv_4379673_381.jpg"
+ },
+ {
+  "ll": "17.431836,78.374941,343.3",
+  "alt": 2.8,
+  "pitch": -2.4,
+  "fov": 42.2,
+  "out": "shots/skyview/v3.png",
+  "hour": 16,
+  "compare": "data/raw/photos/skyview/kv_4379673_392.jpg"
+ },
+ {
+  "ll": "17.436965,78.381018,222.1",
+  "alt": 8.5,
+  "pitch": 8.3,
+  "fov": 26.9,
+  "out": "shots/skyview/v4.png",
+  "hour": 16,
+  "compare": "data/raw/photos/skyview/knowledge_city_1.jpg"
+ },
+ {
+  "ll": "17.431783,78.374828,70",
+  "alt": 2,
+  "pitch": 14,
+  "fov": 80,
+  "out": "shots/skyview/gap.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.431458,78.373557,88",
+  "alt": 38,
+  "pitch": 6,
+  "fov": 66,
+  "out": "shots/skyview/front-both.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.432578,78.375035,70",
+  "alt": 2,
+  "pitch": 30,
+  "fov": 60,
+  "out": "shots/skyview/panels-close.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.431042,78.375138,60",
+  "alt": 1.7,
+  "pitch": 5,
+  "fov": 70,
+  "out": "shots/skyview/lane-canopy.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.429596,78.375185,30",
+  "alt": 2,
+  "pitch": 20,
+  "fov": 60,
+  "out": "shots/skyview/south-end-signs.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.432940,78.376504,235",
+  "alt": 2,
+  "pitch": 18,
+  "fov": 75,
+  "out": "shots/skyview/east.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.431133,78.370007,85",
+  "alt": 30,
+  "pitch": 2,
+  "fov": 40,
+  "out": "shots/skyview/far-600m.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.431783,78.374828,70",
+  "alt": 2,
+  "pitch": 14,
+  "fov": 80,
+  "out": "shots/skyview/night.png",
+  "hour": 19.6
+ },
+ {
+  "ll": "17.430816,78.375295,102",
+  "alt": 1.7,
+  "pitch": 3,
+  "fov": 70,
+  "out": "shots/skyview/entrance-20.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.429981,78.375385,52",
+  "alt": 1.7,
+  "pitch": 8,
+  "fov": 75,
+  "out": "shots/skyview/south-podium.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.432497,78.376367,265",
+  "alt": 1.7,
+  "pitch": 8,
+  "fov": 75,
+  "out": "shots/skyview/east-podium.png",
+  "hour": 16
+ }
+]

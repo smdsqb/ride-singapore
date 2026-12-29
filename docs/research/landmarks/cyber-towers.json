@@ -1,0 +1,576 @@
+{
+ "id": "cyber-towers",
+ "osm": [
+  "way/68883448"
+ ],
+ "yNote": "heights in metres above the podium floor at the foot of the entrance piers; the main road is 2.4 (NE) to 4 (SE) m HIGHER than the podium. fov in viewpoints is vertical, alt is above the podium where altRef says so, otherwise above the local ground",
+ "parts": [
+  {
+   "name": "drum, both halves",
+   "osm": "way/68883448",
+   "height": 44.0,
+   "floors": 11,
+   "bays": {
+    "N": 16,
+    "NW": 16,
+    "S": 16,
+    "E": 16
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "counted ground + 10",
+    "bays.N": "counted",
+    "bays.NW": "counted",
+    "bays.E": "counted",
+    "bays.S": "counted in part, assumed equal"
+   },
+   "source": "photo cyber-towers/cyber_towers_77219.jpg, cyber_tower.jpg, cybertowers.jpg, cybertowers_hyd.jpg",
+   "storey": 3.62,
+   "wallRadius": 44.9,
+   "skirtUnderside": 4.7
+  },
+  {
+   "name": "lattice",
+   "osm": "way/68883448",
+   "height": 42.3,
+   "floors": 10,
+   "bays": {
+    "diamondsPerPanel": 8,
+    "panels": 4,
+    "nodeRows": 11
+   },
+   "evidence": "measured radius and heights, counted diamonds",
+   "source": "photo cyber-towers/cyber_towers_77219.jpg",
+   "radius": 46.4,
+   "footY": 6.1,
+   "nodeStepDeg": 8.07
+  },
+  {
+   "name": "slot side walls (4)",
+   "osm": "way/68883448",
+   "height": 45.2,
+   "floors": 11,
+   "bays": {
+    "slitWindows": 10
+   },
+   "evidence": "measured, counted",
+   "source": "photo cyber-towers/hitec_city_52853.jpg"
+  },
+  {
+   "name": "slot glass walls (NE, SW)",
+   "osm": "way/68883448",
+   "height": 40.1,
+   "floors": 11,
+   "bays": {
+    "columns": 18,
+    "rows": 22
+   },
+   "evidence": "counted NE; SW same type, partly seen",
+   "source": "photo cyber-towers/hitec_city_52853.jpg, cyber_towers_34390.jpg"
+  },
+  {
+   "name": "sign beams (NE, SW)",
+   "osm": "way/68883448",
+   "height": 45.2,
+   "bottom": 40.0,
+   "evidence": "measured",
+   "source": "photos cyber-towers/hitec_city_52853.jpg and cyber_towers_34390.jpg with aerial data/raw/apple/27.png (sent by the owner 25 December 2026; camera fitted to 20 lattice nodes, about 2 px)"
+  },
+  {
+   "name": "pergola ring",
+   "osm": "way/68883448",
+   "height": 46.5,
+   "radius": 48.0,
+   "bays": {
+    "beamsPerHalf": 32
+   },
+   "evidence": "measured radius and height, beams counted in part (one per 4.03 deg)",
+   "source": "photo cyber-towers/cyber_towers_77219.jpg, cyber_tower.jpg; radii of the inner hoops: aerial data/raw/apple/27.png (sent by the owner 25 December 2026; camera fitted to 20 lattice nodes, about 2 px)",
+   "innerHoops": [
+    45.0,
+    43.35
+   ]
+  },
+  {
+   "name": "ribbed cone with four oval plant decks and four curved rooms",
+   "osm": "way/68883448",
+   "roof": true,
+   "local": [
+    [
+     -200.0,
+     -1406.8
+    ],
+    [
+     -195.0,
+     -1406.3
+    ],
+    [
+     -190.2,
+     -1404.9
+    ],
+    [
+     -185.8,
+     -1402.5
+    ],
+    [
+     -182.0,
+     -1399.3
+    ],
+    [
+     -178.8,
+     -1395.5
+    ],
+    [
+     -176.4,
+     -1391.1
+    ],
+    [
+     -175.0,
+     -1386.3
+    ],
+    [
+     -174.5,
+     -1381.3
+    ],
+    [
+     -175.0,
+     -1376.3
+    ],
+    [
+     -176.4,
+     -1371.5
+    ],
+    [
+     -178.8,
+     -1367.1
+    ],
+    [
+     -182.0,
+     -1363.3
+    ],
+    [
+     -185.8,
+     -1360.1
+    ],
+    [
+     -190.2,
+     -1357.7
+    ],
+    [
+     -195.0,
+     -1356.3
+    ],
+    [
+     -200.0,
+     -1355.8
+    ],
+    [
+     -205.0,
+     -1356.3
+    ],
+    [
+     -209.8,
+     -1357.7
+    ],
+    [
+     -214.2,
+     -1360.1
+    ],
+    [
+     -218.0,
+     -1363.3
+    ],
+    [
+     -221.2,
+     -1367.1
+    ],
+    [
+     -223.6,
+     -1371.5
+    ],
+    [
+     -225.0,
+     -1376.3
+    ],
+    [
+     -225.5,
+     -1381.3
+    ],
+    [
+     -225.0,
+     -1386.3
+    ],
+    [
+     -223.6,
+     -1391.1
+    ],
+    [
+     -221.2,
+     -1395.5
+    ],
+    [
+     -218.0,
+     -1399.3
+    ],
+    [
+     -214.2,
+     -1402.5
+    ],
+    [
+     -209.8,
+     -1404.9
+    ],
+    [
+     -205.0,
+     -1406.3
+    ]
+   ],
+   "height": 47.0,
+   "radius": 24.7,
+   "edgeY": 44.5,
+   "topY": 46.6,
+   "evidence": {
+    "height": "measured +-0.5",
+    "radius": "measured",
+    "topY": "estimated +-0.7"
+   },
+   "source": "aerial data/raw/apple/27.png (sent by the owner 25 December 2026; camera fitted to 20 lattice nodes, about 2 px)"
+  },
+  {
+   "name": "SE security cabin with dome",
+   "osm": "",
+   "height": 5.5,
+   "evidence": "estimated",
+   "source": "photo cyber-towers/cybertowers_hyd.jpg, hitec_city_50970.jpg"
+  }
+ ],
+ "facts": [
+  {
+   "what": "drum centre",
+   "value": "-200.0,-1381.3",
+   "unit": "m xz",
+   "evidence": "measured",
+   "source": "OSM way/68883448"
+  },
+  {
+   "what": "lattice radius",
+   "value": 46.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "fit of 77 lattice nodes in photo cyber-towers/cyber_towers_77219.jpg; OSM 46.5"
+  },
+  {
+   "what": "storey height",
+   "value": 3.62,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "same fit, left 3.60, right 3.64"
+  },
+  {
+   "what": "office floors above ground floor",
+   "value": 10,
+   "unit": "",
+   "evidence": "counted",
+   "source": "photo cyber-towers/cyber_tower.jpg, cyber_towers_77219.jpg"
+  },
+  {
+   "what": "windows per floor per panel",
+   "value": 16,
+   "unit": "",
+   "evidence": "counted",
+   "source": "photo cyber-towers/cyber_towers_77219.jpg"
+  },
+  {
+   "what": "window height",
+   "value": 1.25,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_77219.jpg"
+  },
+  {
+   "what": "window bay",
+   "value": 3.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "4.03 deg at 44.9 m"
+  },
+  {
+   "what": "panes per window",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "photo cyber-towers/cyber_towers_34390.jpg"
+  },
+  {
+   "what": "plain strip width",
+   "value": 3.7,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_77219.jpg, cybertowers.jpg"
+  },
+  {
+   "what": "main axis heading",
+   "value": 56.5,
+   "unit": "deg",
+   "evidence": "measured",
+   "source": "OSM slot corners"
+  },
+  {
+   "what": "slot width outer / at glass",
+   "value": "31.5 / 20",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OSM + photo cyber-towers/hitec_city_52853.jpg"
+  },
+  {
+   "what": "glass wall module",
+   "value": "1.08 x 1.81",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo cyber-towers/hitec_city_52853.jpg"
+  },
+  {
+   "what": "glass wall columns x rows",
+   "value": "18 x 22",
+   "unit": "",
+   "evidence": "counted",
+   "source": "photo cyber-towers/hitec_city_52853.jpg"
+  },
+  {
+   "what": "beam bottom / top",
+   "value": "40.1 / 44.3",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo cyber-towers/hitec_city_52853.jpg"
+  },
+  {
+   "what": "beam projection in front of glass",
+   "value": 2.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo cyber-towers/hitec_city_52853.jpg"
+  },
+  {
+   "what": "sign on beams",
+   "value": "CYBER TOWERS, black raised serif capitals",
+   "unit": "",
+   "evidence": "seen",
+   "source": "photo cyber-towers/hitec_city_54009.jpg, cyber_towers_34390.jpg"
+  },
+  {
+   "what": "sign on NE piers",
+   "value": "CYBER TOWERS, dark green mosaic letters stacked downwards",
+   "unit": "",
+   "evidence": "seen",
+   "source": "photo cyber-towers/hitec_city_54009.jpg"
+  },
+  {
+   "what": "road above podium, NE",
+   "value": 2.4,
+   "unit": "m",
+   "evidence": "measured +-1",
+   "source": "camera height of photo cyber-towers/hitec_city_52853.jpg less 1.6 m"
+  },
+  {
+   "what": "road above podium, SE",
+   "value": 4.2,
+   "unit": "m",
+   "evidence": "measured +-1",
+   "source": "camera height of photo cyber-towers/cybertowers_hyd.jpg less 1.6 m"
+  },
+  {
+   "what": "stone colour, sun",
+   "value": "#dfb69e",
+   "unit": "sRGB",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_34390.jpg"
+  },
+  {
+   "what": "stone colour, shade",
+   "value": "#6c564d",
+   "unit": "sRGB",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_34390.jpg"
+  },
+  {
+   "what": "lattice colour, sun",
+   "value": "#f1e5dd",
+   "unit": "sRGB",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_34390.jpg"
+  },
+  {
+   "what": "beam colour",
+   "value": "#c4c8d9",
+   "unit": "sRGB",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_92863.jpg"
+  },
+  {
+   "what": "glass colour, sky mirror",
+   "value": "#658fa6",
+   "unit": "sRGB",
+   "evidence": "measured",
+   "source": "photo cyber-towers/cyber_towers_34390.jpg"
+  },
+  {
+   "what": "satellite dish diameter",
+   "value": 9,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo cyber-towers/cyber_tower.jpg"
+  },
+  {
+   "what": "lattice mast height above roof (photos of 2012; gone in the aerial 27, not modelled)",
+   "value": 14,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo cyber-towers/cybertowers.jpg"
+  },
+  {
+   "what": "opened",
+   "value": "1998-11-22",
+   "unit": "",
+   "evidence": "published",
+   "source": "https://en.wikipedia.org/wiki/HITEC_City"
+  },
+  {
+   "what": "HOPE sculpture",
+   "value": "-205,-1474",
+   "unit": "m xz",
+   "evidence": "photo GPS +-15 m",
+   "source": "photo cyber-towers/hitec_city_crossing.jpg"
+  },
+  {
+   "what": "umbrella island",
+   "value": "-184,-1552",
+   "unit": "m xz",
+   "evidence": "photo GPS +-15 m",
+   "source": "photo cyber-towers/hitec_city_crossing_40304.jpg"
+  },
+  {
+   "what": "bus shelter Cyber Towers",
+   "value": "17.450675,78.3801434",
+   "unit": "lat,lon",
+   "evidence": "measured",
+   "source": "OSM node/655158856"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/cyber-towers/hitec_city_52853.jpg",
+   "ll": "17.450873,78.381692,235.9",
+   "alt": 4.0,
+   "fov": 88.0,
+   "evidence": "measured (corner fit)",
+   "shows": "NE slot, main door, Nov 2025",
+   "pitch": 15.6,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/cyber_towers_77219.jpg",
+   "ll": "17.451228,78.381107,180",
+   "alt": 5.5,
+   "fov": 55.7,
+   "evidence": "measured (77 nodes)",
+   "shows": "N drum, Nov 2025",
+   "pitch": 21.6,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/cyber_towers_34390.jpg",
+   "ll": "17.449593,78.379515,66.8",
+   "alt": 11.6,
+   "fov": 13.9,
+   "evidence": "measured (30 nodes, 2.0 px)",
+   "shows": "SW slot and S half, Nov 2025",
+   "pitch": 7.7,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/cyber_towers_13211.jpg",
+   "ll": "17.452137,78.381345,195.7",
+   "alt": 3.6,
+   "fov": 13.7,
+   "evidence": "measured (19 nodes, 3.9 px)",
+   "shows": "N side over the flyover, Nov 2025",
+   "pitch": 11.6,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/cyber_tower.jpg",
+   "ll": "17.450502,78.378781,87",
+   "alt": 20.8,
+   "fov": 13.9,
+   "evidence": "measured (39 nodes, 2.6 px)",
+   "shows": "NW panel and SW slot from Shilparamam side, Oct 2012",
+   "pitch": 3.7,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/cybertowers_hyd.jpg",
+   "ll": "17.450418,78.382111,277.4",
+   "alt": 5.8,
+   "fov": 43.6,
+   "evidence": "measured (39 nodes, 1.8 px)",
+   "shows": "E panel and SE gate, Mar 2008",
+   "pitch": 15.5,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/kv3058882_379.jpg",
+   "ll": "17.451875,78.381465,226",
+   "alt": 9.9,
+   "fov": 34.4,
+   "evidence": "measured (25 nodes, 1.0 px)",
+   "shows": "from the flyover deck: drum, metro, Trident, Shilpakala, Sep 2020",
+   "pitch": 7.9,
+   "roll": -3.3,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/kv1963465_80.jpg",
+   "ll": "17.451850,78.381588,224.3",
+   "alt": 4.9,
+   "fov": 42.3,
+   "evidence": "measured (45 nodes, 1.1 px)",
+   "shows": "junction from the N at dawn, Sep 2019",
+   "pitch": 4.4,
+   "altRef": "podium"
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/cyber_towers_20483.jpg",
+   "ll": "17.451237,78.380910,170",
+   "alt": 1.6,
+   "fov": 88.0,
+   "evidence": "photo GPS +-15 m, heading by eye",
+   "shows": "N drum and forecourt, Nov 2025",
+   "pitch": 12
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/hitec_city_50970.jpg",
+   "ll": "17.450470,78.382124,285",
+   "alt": 1.6,
+   "fov": 55.7,
+   "evidence": "photo GPS +-15 m, heading by eye",
+   "shows": "E half behind the gate cabin, Nov 2025",
+   "pitch": 14
+  },
+  {
+   "photo": "data/raw/photos/cyber-towers/hitec_city_crossing_40304.jpg",
+   "ll": "17.452024,78.381268,205",
+   "alt": 1.6,
+   "fov": 55.7,
+   "evidence": "photo GPS +-15 m, heading by eye",
+   "shows": "umbrella island, Trident behind, Nov 2025"
+  }
+ ],
+ "unknown": [
+  "S panel near the plain strip (seen in part)",
+  "number of ground-floor columns",
+  "architect and official height",
+  "exact podium level against the road (+-1 m)",
+  "facade lighting at night",
+  "what stands under the ribbed cone over the middle (atrium?)"
+ ]
+}

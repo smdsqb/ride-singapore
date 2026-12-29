@@ -1,0 +1,7 @@
+[
+ { "ll": "17.425675,78.378745,18", "alt": 1.7, "fov": 65, "pitch": 5, "hour": 16, "out": "shots/dallas-cut/mouth.png" },
+ { "ll": "17.427021,78.378914,340", "alt": 1.7, "fov": 65, "pitch": 6, "hour": 16, "out": "shots/dallas-cut/face.png" },
+ { "ll": "17.424536,78.379234,335", "alt": 95, "fov": 58, "pitch": -32, "hour": 16, "out": "shots/dallas-cut/air-s.png" },
+ { "ll": "17.424817,78.379300,318", "alt": 1.7, "fov": 70, "pitch": 5, "hour": 16, "out": "shots/dallas-cut/bridge.png" },
+ { "ll": "17.425133,78.378942,232", "alt": 3, "fov": 72, "pitch": 0, "hour": 16, "out": "shots/dallas-cut/forecourt.png" }
+]

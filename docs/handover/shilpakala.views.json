@@ -1,0 +1,114 @@
+[
+ {
+  "ll": "17.451344,78.380009,281.9",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 14,
+  "out": "shots/shilpakala/front_court.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.451363,78.379850,287.0",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 20,
+  "out": "shots/shilpakala/door_10m.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.451022,78.379910,331.9",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 9,
+  "out": "shots/shilpakala/front_from_service_road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.451393,78.379833,276.3",
+  "alt": 1.7,
+  "fov": 45,
+  "pitch": 32,
+  "out": "shots/shilpakala/towers_name_close.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.451713,78.380662,254.4",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 6,
+  "out": "shots/shilpakala/gate_corner.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.452162,78.380431,238.1",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 3,
+  "out": "shots/shilpakala/kondapur_road_round_building.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.452162,78.380220,220.7",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 4,
+  "out": "shots/shilpakala/round_building_carpark.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.450865,78.379651,235.2",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 8,
+  "out": "shots/shilpakala/kfc_link.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.450930,78.379376,211.5",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 8,
+  "out": "shots/shilpakala/lane_amaha_kfc.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.452065,78.379398,170.2",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 10,
+  "out": "shots/shilpakala/north_side_yard.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.451044,78.379302,16.4",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 16,
+  "out": "shots/shilpakala/south_side_drive.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.451085,78.380128,21.5",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": -6,
+  "out": "shots/shilpakala/wall_2m.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.451344,78.380009,281.9",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 14,
+  "out": "shots/shilpakala/court_night.png",
+  "hour": 19.6
+ },
+ {
+  "ll": "17.451629,78.381173,264.6",
+  "alt": 22,
+  "fov": 45,
+  "pitch": -2,
+  "out": "shots/shilpakala/from_metro_view27_side.png",
+  "hour": 12
+ }
+]

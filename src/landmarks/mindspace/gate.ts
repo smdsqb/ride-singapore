@@ -1,0 +1,87 @@
+// Main gate of the park, W entrance: one long bronze-grey beam on three splayed piers clad in timber. Shape after mindspace_hyderabad.jpg (2021), place and size measured.
+// Frame: x runs from N to S along the front, z comes out towards the junction (W); 0,0 is the NW corner of the beam.
+import type { Mesher } from '../../core/mesh'
+import { TEX } from '../../core/texindex'
+import { ROOMS } from '../../core/mesh'
+import { letters, textWidth } from '../../build/letters'
+import { growBy, on, rnd, type P } from './kit'
+import { G, GATE, type Draw } from './site'
+import { slanted } from './stencil'
+const L = GATE.z1 - GATE.z0, DEEP = GATE.x1 - GATE.x0, S = GATE.road + GATE.clear, T = GATE.top, IN = 3.4 // the beam hangs 3.4 m out over the piers on both sides (from the photo)
+// Colours: set beside mindspace_hyderabad.jpg, whose front lies in the shade as ours does at 11 h: fascia 85 83 88, edges and upper band 104 103 110, boards 118 76 62 (sRGB on the photo).
+const bronze = { col: 0x5f5c5b, rough: 0.6, metal: 0.12, age: 0.2 }, pale = { ...bronze, col: 0x7b7877 }, wood = { col: 0x7a5043, rough: 0.6, age: 0.15 }, BOARDS = [0x74493c, 0x794d3f, 0x714739, 0x764b3e, 0x7c5042], JOINT = { col: 0x35363a, rough: 0.7 }
+/** Photo: a pale lip 0.34 m high that stands proud, sheets a metre high above it, then a second band 1.7 m further back. */
+const LIP = 0.34, MID = 1.34, BACK = 1.7
+export const gate: Draw = (m, ctx, near) => {
+  const g = G(ctx); on(m, [GATE.x0, GATE.z0], [GATE.x0, GATE.z1], () => {
+    const Q = S + MID, up = [L - 2 * BACK, DEEP - 2 * BACK] as const; m.look(bronze).box(L / 2, S + LIP, -DEEP / 2, L + 0.2, MID - LIP, DEEP + 0.2, 'b'); m.look(pale).box(L / 2, S, -DEEP / 2, L + 0.44, LIP, DEEP + 0.44, 'b').box(L / 2, Q - 0.05, -DEEP / 2, L + 0.34, 0.06, DEEP + 0.34, '').box(L / 2, Q, -DEEP / 2, up[0], T - Q, up[1], 'b').box(L / 2, T - 0.05, -DEEP / 2, up[0] + 0.12, 0.07, up[1] + 0.12, ''); m.look({ ...wood, col: 0x9a7460, glow: 0.07 }).quad([-0.2, S, -DEEP - 0.2], [L + 0.2, S, -DEEP - 0.2], [L + 0.2, S, 0.2], [-0.2, S, 0.2])
+    if (near) { m.look(JOINT); for (let x = 1.2; x < L; x += 1.2) for (const [y0, y1, d] of [[S, S + LIP, 0.226], [S + LIP, Q - 0.05, 0.106], [Q + 0.01, T - 0.05, -BACK + 0.006]] as const) for (const z of [d, -DEEP - d]) { if (d < 0 && (x < BACK + 0.2 || x > L - BACK - 0.2)) continue; const w = z === d ? 0.011 : -0.011; m.quad([x - w, y0, z], [x + w, y0, z], [x + w, y1, z], [x - w, y1, z]) } m.look({ col: 0x634a3d, rough: 0.7 }); for (let z = -DEEP + 0.4, r = 0; z < 0; z += 0.42, r++) { m.quad([0, S - 0.004, z - 0.01], [L, S - 0.004, z - 0.01], [L, S - 0.004, z + 0.01], [0, S - 0.004, z + 0.01]); for (let x = 1.2 + (r % 3) * 0.8; x < L; x += 2.4) m.quad([x - 0.01, S - 0.004, z], [x + 0.01, S - 0.004, z], [x + 0.01, S - 0.004, Math.min(0, z + 0.42)], [x - 0.01, S - 0.004, Math.min(0, z + 0.42)]) } // boards laid in bond
+      m.look({ col: 0xfff0d0, glow: 1 }); for (let x = 2.2; x < L; x += 3.2) for (const z of [-1.7, -5.5, -9.3]) m.box(x, S - 0.03, z, 0.17, 0.03, 0.17, 't') }
+    GATE.feet.forEach((f, i) => splay(m, near, f[0] - GATE.z0, f[1] - GATE.z0, GATE.heads[i][0] - GATE.z0, GATE.heads[i][1] - GATE.z0, Math.min(g(GATE.x0 + 4, f[0]), g(GATE.x0 + 7, f[1])) - 1))
+    // Mark on the middle pier: dark blue-green ball, small ball at its upper right, plain white capitals.
+    const c = (GATE.feet[1][0] + GATE.feet[1][1]) / 2 - GATE.z0, y = GATE.road, z = -IN + 0.02; if (near) { ball(m, c - 1.3, y + 4.72, z, 1.12, 32, 0x1d3f9a, 0x1f7d6a); ball(m, c + 0.1, y + 5.72, z, 0.32, 16, 0x1c6a55, 0x2a8a68)
+    // Photo: capitals drawn out wide and slanted, 0.41 m high; MIND lies on the ball, white, SPACE beside it, blue-green, a thin line and the small dark name under it. 4.5 m over all.
+    const H = 0.41, white = { col: 0xf4f6f6, rough: 0.4, glow: 0.9, age: 0 }, green = { col: 0x4fa6a2, rough: 0.4, glow: 0.8, age: 0 }, rimmed = { col: 0x2f4d52, rough: 0.5 }, e = slanted(m, 'MIND', c - 2.17, y + 4.44, z + 0.2, H, 0.06, white, { ...white, glow: 0.3 }); slanted(m, 'SPACE', e + 0.01, y + 4.44, z + 0.03, H, 0.07, green, rimmed)
+    m.look({ col: 0x6f8f9a, rough: 0.5 }).box(c + 1.02, y + 4.26, z + 0.02, 2.5, 0.022, 0.02, 'b'); m.look({ col: 0x2a2436, rough: 0.5 }); const t = 'BUSINESS PARKS REIT', k = 2.36 / textWidth(t, 0.165); letters(m, t, c + 1.04, y + 4.02, z + 0.02, 0.165 * Math.min(1, k), 0.02, 0.2) }
+  })
+}
+/** Glass cabin in front of the middle pier, planted island before it, polished rings (seen in 2021; guess: still there). */
+const MIDZ = (GATE.feet[1][0] + GATE.feet[1][1]) / 2
+/** Planted island: half an ellipse before the cabin, 6 m across and 6.2 m long, clear of both lanes by 0.4 m. */
+export const BED: readonly P[] = [...Array.from({ length: 13 }, (_, i): P => { const a = i / 12 * Math.PI; return [GATE.x0 - 2.4 - 3.8 * Math.sin(a), MIDZ + 3 * Math.cos(a)] }), [GATE.x0 - 0.3, MIDZ - 3], [GATE.x0 - 0.3, MIDZ + 3]]
+const inside = (x: number, z: number, e: number) => x < GATE.x0 - 0.3 - e && Math.abs(z - MIDZ) < 3 - e && (x > GATE.x0 - 2.4 || ((x - GATE.x0 + 2.4) / (3.8 - e)) ** 2 + ((z - MIDZ) / (3 - e)) ** 2 < 1)
+const foot = (g: (x: number, z: number) => number) => Math.min(...BED.map(p => g(p[0], p[1])))
+/** Cabin on a granite step level with the rim, its fascia in sheets over a bright lip, kerb of polished granite, low carpet of leaves, and three polished rings. Heights and widths from the camera solved on
+ *  mindspace_hyderabad.jpg (-573.1, -341.9, eye 33.7; points fall within 0.2 m): floor at 32.04, glass to 34.13, lip 34.29, top 34.73, fascia 4.05 m wide; rings 0.89, 0.73 and 0.51 m in radius, the two
+ *  large ones turned 44 degrees to the N, the small one 36 to the S and open to the other side. Three steps lead up at the N end. guess: how far the steps reach back. */
+export const forecourt: Draw = (m, ctx, near) => {
+  if (!near) return; const g = G(ctx), z = MIDZ, x = GATE.x0 + 1.5, lo = foot(g), F = lo + 0.5, X = 1.75, Z = 2.03, Y = F + 2.1; booth(m, x, F, z)
+  m.look(pale).box(x, Y, z, 2 * X, 0.6, 2 * Z, 'b').box(x, Y + 0.54, z, 2 * X + 0.05, 0.08, 2 * Z + 0.05, 'b'); m.look(JOINT); for (let k = 1; k < 6; k++) { const q = z - Z + 2 * Z * k / 6; for (const [u, w] of [[x - X - 0.004, 1], [x + X + 0.004, -1]] as const) m.quad([u, Y + 0.02, q - 0.009 * w], [u, Y + 0.02, q + 0.009 * w], [u, Y + 0.54, q + 0.009 * w], [u, Y + 0.54, q - 0.009 * w]) } for (const o of [-0.6, 0.6]) for (const w of [1, -1]) m.quad([x + o - 0.009 * w, Y + 0.02, z + w * (Z + 0.004)], [x + o + 0.009 * w, Y + 0.02, z + w * (Z + 0.004)], [x + o + 0.009 * w, Y + 0.54, z + w * (Z + 0.004)], [x + o - 0.009 * w, Y + 0.54, z + w * (Z + 0.004)])
+  m.look({ col: 0xc9cacc, rough: 0.3, metal: 0.6, age: 0.1 }).box(x, Y + 0.13, z, 2 * X + 0.2, 0.035, 2 * Z + 0.2, ''); m.look({ col: 0x6d6e70, rough: 0.8 }).quad([x - X, Y - 0.002, z - Z], [x + X, Y - 0.002, z - Z], [x + X, Y - 0.002, z + Z], [x - X, Y - 0.002, z + Z])
+  // The step the cabin stands on, back to the pier, and the way up from the N side.
+  const stone = { tex: TEX.granite_clad, col: 0x5a4e50, rough: 0.35, age: 0.2 }, x1 = GATE.x0 - 0.3, x2 = GATE.x0 + IN + 0.1; m.look({ ...stone, col: 0x8d857c }).box((x1 + x2) / 2, lo - 0.6, z, x2 - x1, 1.1, 6, 'bw'); for (let k = 0; k < 2; k++) m.box(x1 + 1.1, lo - 0.6, z - 3.15 - 0.3 * k, 2.2, 0.93 - 0.17 * k, 0.3, 'bs')
+  const rim = growBy(BED, () => 0.05), soil = growBy(BED, () => 0.16); m.look({ ...stone, col: 0x4d4144, rough: 0.25 }).prism(BED, lo - 0.6, lo + 0.5, false).cap(BED, lo + 0.5); m.look({ col: 0x9a918a, rough: 0.4 }); // photo: only the worn edge of the rim is pale
+  for (let i = 0; i < 12; i++) { const a = BED[i], b = BED[i + 1], c = rim[i + 1], d = rim[i]; m.quad([a[0], lo + 0.503, a[1]], [d[0], lo + 0.503, d[1]], [c[0], lo + 0.503, c[1]], [b[0], lo + 0.503, b[1]]) } m.look({ tex: TEX.lawn, col: 0x24351d, rough: 1 }).cap(soil, lo + 0.504)
+  m.look({ col: 0xdedcd8, rough: 0.09, metal: 1, age: 0 }); for (const [y, dz, R, a0, a1, w, turn] of [[1.31, -0.05, 0.89, 63, 331, 0.34, 44], [1.18, -0.02, 0.73, 63, 300, 0.32, 44], [1.1, 0.05, 0.51, -160, 95, 0.27, -36]] as const) { m.push().move(GATE.x0 - 3, lo + y, z + dz).turn(turn); band(m, 0, 0, 0, R, a0, a1, 0.06, w); m.pop() }
+}
+/** Poinsettias, dark red and close together right up to the granite (mindspace_hyderabad.jpg, 2021; guess: still planted). near(): one whorl of pointed leaves each, folded along the rib; close up a second, brighter whorl, a yellow middle, green leaves under it and half as many heads again. */
+const heads = (from: number, to: number, fine: boolean): Draw => (m, ctx, near) => {
+  if (!near) return; const lo = foot(G(ctx)), RED = [0xb01420, 0x9a101b, 0xbf1d28, 0x8a0e18]
+  for (let i = from; i < to; i++) {
+    const extra = i % 3 === 2; if (extra && !fine) continue; const A = i * 2.399963, R = 0.135 * Math.sqrt(i), px = GATE.x0 - 3.2 + R * Math.cos(A) + rnd(i * 1.37) * 0.1, pz = MIDZ + R * Math.sin(A) + rnd(i * 2.91) * 0.1; if (!inside(px, pz, 0.07)) continue; const q = 0.125 + rnd(i * 4.7) * 0.05, y = lo + 0.61 + rnd(i * 3.3) * 0.1, t = rnd(i) * 6, tx = (rnd(i * 6.1) - 0.5) * 0.5, tz = (rnd(i * 7.9) - 0.5) * 0.5
+    // The whole head leans a little its own way (tx, tz); each leaf is a pointed blade whose edges stand higher than its rib.
+    const whorl = (n: number, r: number, h: number, sag: number, turn: number, col: number, wide: number) => { for (let k = 0; k < n; k++) { const a = t + turn + (k + 0.25 * rnd(i + k * 3.1)) * 2 * Math.PI / n, c = Math.cos(a), s = Math.sin(a), l = r * (0.8 + 0.35 * rnd(i * 2.2 + k)), V = (u: number, o: number, up: number, cl: number) => { const x = (c * u - s * o) * l, w = (s * u + c * o) * l; m.look({ col: cl, rough: 0.75, age: 0 }); return m.v(px + x, y + h + up + x * tx + w * tz, pz + w, c * u * 0.5 + s * o * 1.3 - tx, 0.9, s * u * 0.5 - c * o * 1.3 - tz, 0, 0) }, O = V(0, 0, 0, dim(col, 0.6)), P = V(0.42, -wide, 0.016, col), Q = V(0.42, wide, 0.016, dim(col, 0.92)), E = V(1, 0, -sag, dim(col, 1.08)); m.tri(O, E, P).tri(O, Q, E) } }
+    if (!fine || extra) whorl(6, q, 0, 0.012, 0, RED[i & 3], 0.27); if (!fine) continue
+    whorl(5, q * 0.6, 0.022, -0.004, 0.5, dim(RED[i & 3], 1.15), 0.27); whorl(4, q * 1.05, -0.06, 0.03, 0.9, 0x2f5428, 0.32); m.look({ col: 0xc9a63a, rough: 0.7 }); const w = 0.011; m.quad([px - w, y + 0.036, pz + w], [px + w, y + 0.036, pz + w], [px + w, y + 0.036, pz - w], [px - w, y + 0.036, pz - w])
+  }
+}
+const dim = (c: number, f: number) => [16, 8, 0].reduce((o, b) => o | Math.min(255, Math.round((c >> b & 255) * f)) << b, 0)
+export const flowers = [heads(0, 330, false), heads(330, 1250, false)], petals = [heads(0, 170, true), heads(170, 340, true), heads(340, 510, true), heads(510, 1250, true)]
+/** Pier that widens towards the top: timber on both broad faces between bronze edges, bronze sides. */
+function splay(m: Mesher, near: boolean, a0: number, a1: number, b0: number, b1: number, lo: number) {
+  const k = (S - lo) / (S - GATE.road), f0 = b0 + (a0 - b0) * k, f1 = b1 + (a1 - b1) * k, zf = -IN, zb = -DEEP + IN, e = 0.68, d = 0.12
+  const at = (y: number) => (y - lo) / (S - lo), l = (y: number) => f0 + (b0 - f0) * at(y), r = (y: number) => f1 + (b1 - f1) * at(y), quad = (z: number, o: number, A: P, B: P, C: P, D: P) => { const q = [A, B, C, D].map(p => [p[0], p[1], z === zf ? z + o : z - o] as const); if (z === zf) m.quad(q[0], q[1], q[2], q[3]); else m.quad(q[1], q[0], q[3], q[2]) }, strip = (z: number, o: number, y0: number, y1: number, i0: number, i1: number, left: boolean) => { const u = left ? l : (y: number) => r(y) - e; quad(z, o, [u(y0) + i0, y0], [u(y0) + i1, y0], [u(y1) + i1, y1], [u(y1) + i0, y1]) }
+  m.look(bronze).quad([f0, lo, zb], [f0, lo, zf], [b0, S, zf], [b0, S, zb]).quad([f1, lo, zf], [f1, lo, zb], [b1, S, zb], [b1, S, zf])
+  for (const z of [zf, zb]) {
+    m.look(near ? { col: 0x3d271d, rough: 0.9 } : { ...wood, col: 0x74493c }); quad(z, 0, [f0 + e, lo], [f1 - e, lo], [b1 - e, S], [b0 + e, S]); m.look(pale); for (const s of [true, false]) strip(z, near ? d : 0, lo, S, 0, e, s); if (!near) continue
+    // The bronze frame stands proud of the boards; its sheets meet every 1.25 m, a dark slot runs down its outer side.
+    for (const s of [true, false]) { const u = s ? l : (y: number) => r(y) - e; for (const o of [0, e]) for (const w of [1, -1]) { const Z = z === zf ? z + d : z - d, q = [[u(lo) + o, lo, z], [u(lo) + o, lo, Z], [u(S) + o, S, Z], [u(S) + o, S, z]] as const; if (w > 0) m.look(pale).quad(q[0], q[1], q[2], q[3]); else m.quad(q[1], q[0], q[3], q[2]) } m.look(JOINT); for (let y = S - 1.25; y > lo; y -= 1.25) strip(z, d + 0.004, y - 0.009, y + 0.009, 0, e, s); strip(z, d + 0.004, lo, S, s ? 0.03 : e - 0.07, s ? 0.07 : e - 0.03, s) }
+    // Boards stand upright, 0.27 m wide, in sheets of four and 1.3 m, and are cut off exactly along the slanted frame (photo).
+    const W = 0.27, n = Math.ceil((b1 - b0 - 2 * e) / W), cut = (p: P[], f: (q: P) => number) => p.flatMap((a, i): P[] => { const b = p[(i + 1) % p.length], u = f(a), v = f(b), t = u / (u - v), c: P = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; return u >= 0 ? v >= 0 ? [a] : [a, c] : v >= 0 ? [c] : [] })
+    for (let i = 0; i < n; i++) { const x0 = b0 + e + i * W + 0.003, x1 = Math.min(b1 - e, x0 + W - 0.006); if (x1 - x0 < 0.02) continue; for (let k = 0, top = S; top > lo; k++) { const bot = S - (Math.floor(i / 4) % 3) * 0.43 - 1.3 * k; if (bot >= top - 0.01) continue; const p = cut(cut([[x0, bot + 0.006], [x1, bot + 0.006], [x1, top], [x0, top]], q => q[0] - l(q[1]) - e), q => r(q[1]) - e - q[0]); top = bot; if (p.length < 3) continue; m.look({ ...wood, col: BOARDS[Math.floor(rnd(i * 3.7 + k * 11.3 + a0) * 5)] }); const o = z === zf ? z + 0.04 : z - 0.04, id = p.map(q => m.v(q[0], q[1], o, 0, 0, z === zf ? 1 : -1, q[0], q[1])); for (let j = 1; j + 1 < id.length; j++) if (z === zf) m.tri(id[0], id[j], id[j + 1]); else m.tri(id[0], id[j + 1], id[j]) } }
+  }
+}
+/** Flattened ball on the wall, one colour at the lower left running into the other at the upper right. */
+function ball(m: Mesher, x: number, y: number, z: number, r: number, n: number, low: number, high: number) { const R = Math.max(3, n >> 2), id: number[][] = [], mix = (t: number) => [16, 8, 0].reduce((o, b) => o | Math.round((low >> b & 255) * (1 - t) + (high >> b & 255) * t) << b, 0); for (let j = 0; j <= R; j++) { const v = j / R * Math.PI / 2, row: number[] = []; for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2, c = Math.sin(v), t = Math.min(1, Math.max(0, 0.42 + 0.62 * c * Math.cos(a - 0.95))); m.look({ col: mix(t * t * (3 - 2 * t)), rough: 0.35, glow: 0.25, age: 0 }); row.push(m.v(x + r * c * Math.cos(a), y + r * c * Math.sin(a), z + r * 0.22 * Math.cos(v), c * Math.cos(a) * 0.6, c * Math.sin(a) * 0.6, 0.4 + Math.cos(v), i, j)) } id.push(row) } for (let j = 0; j < R; j++) for (let i = 0; i < n; i++) m.tri(id[j][i], id[j + 1][i], id[j + 1][i + 1]).tri(id[j][i], id[j + 1][i + 1], id[j][i + 1]) }
+/** Flat metal band bent to an arc in the plane x = const: middle, radius, angles in degrees from +z over the top, thickness and width. */
+function band(m: Mesher, x: number, y: number, z: number, r: number, a0: number, a1: number, t: number, w: number) {
+  const n = Math.ceil((a1 - a0) / 6), P = (i: number, o: number, X: number) => { const a = (a0 + (a1 - a0) * i / n) * Math.PI / 180; return [x + X, y + (r + o) * Math.sin(a), z + (r + o) * Math.cos(a)] as const }, h = t / 2, b = w / 2
+  const strip = (o0: number, X0: number, o1: number, X1: number, nor: (a: number) => readonly [number, number, number]) => { const id: number[][] = []; for (let i = 0; i <= n; i++) { const N = nor((a0 + (a1 - a0) * i / n) * Math.PI / 180); id.push(([[o0, X0], [o1, X1]] as const).map(([o, X], j) => { const p = P(i, o, X); return m.v(p[0], p[1], p[2], N[0], N[1], N[2], i, j) })) } for (let i = 0; i < n; i++) m.tri(id[i][0], id[i + 1][1], id[i + 1][0]).tri(id[i][0], id[i][1], id[i + 1][1]) }
+  strip(h, -b, h, b, a => [0, Math.sin(a), Math.cos(a)]); strip(-h, b, -h, -b, a => [0, -Math.sin(a), -Math.cos(a)]); strip(-h, -b, h, -b, () => [-1, 0, 0]); strip(h, b, -h, b, () => [1, 0, 0])
+  m.quad(P(0, -h, -b), P(0, -h, b), P(0, h, b), P(0, h, -b)); m.quad(P(n, -h, b), P(n, -h, -b), P(n, h, -b), P(n, h, b))
+}
+/** Empty glass room, 2.9 x 3.5 m, 2.1 m of glass: panes down to the floor in black frames, rails at 0.65 and 1.89 m, door in the middle of the front, pale blinds inside. */
+function booth(m: Mesher, x: number, y: number, z: number) {
+  const X = 2.9 / 2, Z = 1.76, T = 2.1; m.push().move(x, y, z).turn(-90); for (let i = 0; i < 4; i++) { m.push().turn(i * 90); const a = i % 2 ? X : Z, e = i % 2 ? Z : X, n = i % 2 ? 4 : 5; m.glass(0xb9c4c2, 0.2, 0.9, 5, { rooms: ROOMS.empty, spandrel: 0.02, joints: 0 }); m.quad([-a, 0, e], [a, 0, e], [a, T, e], [-a, T, e], 0, 0, n, 1); m.look({ col: 0x77756c, rough: 0.2, age: 0.1 }); for (let k = 0; k < n; k++) if ((k + i) % 3) m.quad([-a + 2 * a * k / n, 0.7, e + 0.012], [-a + 2 * a * (k + 1) / n, 0.7, e + 0.012], [-a + 2 * a * (k + 1) / n, T - 0.22, e + 0.012], [-a + 2 * a * k / n, T - 0.22, e + 0.012])
+    m.look({ col: 0x17191b, rough: 0.45, metal: 0.4, age: 0.1 }); for (let k = 0; k <= n; k++) { const c = k % n ? 0.05 : 0.12; m.box(-a + 2 * a * k / n, 0, e, c, T, 0.07, 'tb') } for (const h of [0, 0.62, T - 0.24, T - 0.06]) m.box(0, h, e, 2 * a, 0.05, 0.06, ''); m.pop() } m.pop()
+}

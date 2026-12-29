@@ -1,0 +1,12 @@
+import type { Shape } from '../kit'
+import { barriers } from './barriers'
+import { campus } from './campus'
+import { lights } from './lights'
+import { local } from './local'
+import { loose } from './loose'
+import { roadside } from './roadside'
+import { signs } from './signs'
+import { stalls } from './stalls'
+import { street } from './street'
+import { utility } from './utility'
+export const SHAPES: Record<string, Shape> = { ...lights, ...signs, ...barriers, ...utility, ...stalls, ...street, ...loose, ...local, ...campus, ...roadside }

@@ -1,0 +1,190 @@
+{
+ "id": "cr-rao",
+ "osm": [
+  "way/356275178",
+  "way/356275332",
+  "way/356275204",
+  "way/356275108"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "The First by DSR, north tower",
+   "ring": [
+    [
+     -887.8,
+     1250.8
+    ],
+    [
+     -876.1,
+     1203.6
+    ],
+    [
+     -897.5,
+     1198.3
+    ],
+    [
+     -903.0,
+     1220.6
+    ],
+    [
+     -898.1,
+     1221.8
+    ],
+    [
+     -904.3,
+     1246.7
+    ]
+   ],
+   "ringWhy": "The height raster gives two rough blobs and OpenStreetMap has only the plot (way 1463447706); the corners come from picture 23 with the camera solved on mapped corners, the step in the west side from a KartaView street photo of April 2025.",
+   "height": 97,
+   "roofY": 105,
+   "floors": 26,
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m; published height 105.9 m to the top (Wikipedia list); 25 balcony storeys counted"
+  },
+  {
+   "name": "The First by DSR, south tower",
+   "ring": [
+    [
+     -900.7,
+     1303.0
+    ],
+    [
+     -889.0,
+     1255.8
+    ],
+    [
+     -910.4,
+     1250.5
+    ],
+    [
+     -915.9,
+     1272.8
+    ],
+    [
+     -911.0,
+     1274.0
+    ],
+    [
+     -917.2,
+     1298.9
+    ]
+   ],
+   "ringWhy": "The height raster gives two rough blobs and OpenStreetMap has only the plot (way 1463447706); the corners come from picture 23 with the camera solved on mapped corners, the step in the west side from a KartaView street photo of April 2025.",
+   "height": 97,
+   "roofY": 105,
+   "floors": 26,
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m"
+  },
+  {
+   "name": "Profound IT Park, front frame",
+   "osm": "way/356275178",
+   "height": 65,
+   "roofY": 70.1,
+   "floors": 16,
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m; 16 plates counted on the south-east corner"
+  },
+  {
+   "name": "ICICI Bank block",
+   "osm": "way/356275332",
+   "height": 19,
+   "roofY": 22.6,
+   "floors": 6,
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m"
+  },
+  {
+   "name": "Grey house behind the bank",
+   "osm": "way/356275204",
+   "height": 9.7,
+   "roofY": 13,
+   "floors": 3,
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m"
+  },
+  {
+   "name": "Square house on the slope",
+   "osm": "way/356275108",
+   "height": 13,
+   "roofY": 19,
+   "floors": 4,
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m; raster 13.1 m"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Arete Hospitals roof edge y",
+   "value": 57.8,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/23.png (the owner's aerial view), camera solved on mapped corners, +-2 m"
+  },
+  {
+   "what": "Arete Hospitals storeys of glass over the ground floor",
+   "value": 12,
+   "unit": "",
+   "evidence": "counted",
+   "source": "KartaView 10828969/147, April 2025"
+  },
+  {
+   "what": "DSR storey height",
+   "value": 3.7,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "slab lines of picture 23, 13 storeys, 3.55 to 3.8 m"
+  },
+  {
+   "what": "DSR narrow windows to a storey beside the glass field",
+   "value": 9,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 23 and KartaView 4379673/348"
+  },
+  {
+   "what": "Profound fins in the low band of the east side",
+   "value": 15,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 23"
+  },
+  {
+   "what": "Profound storey height",
+   "value": 3.9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "picture 23"
+  },
+  {
+   "what": "second frame, plates",
+   "value": 9,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 23"
+  },
+  {
+   "what": "white fins on the ICICI block",
+   "value": 10,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 23"
+  },
+  {
+   "what": "fronts of the houses east of the road",
+   "value": "invented",
+   "unit": "",
+   "evidence": "guess",
+   "source": "no picture shows them"
+  },
+  {
+   "what": "house of the opticians, storeys",
+   "value": 4,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "rows of windows in its south end, pictures 33 and 34"
+  }
+ ]
+}

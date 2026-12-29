@@ -1,0 +1,74 @@
+[
+ {
+  "ll": "17.426723,78.376955,300",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 12,
+  "out": "shots/cr-rao-start.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.426795,78.376711,240",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 8,
+  "out": "shots/cr-rao-shah.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.426398,78.377144,225",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 8,
+  "out": "shots/cr-rao-icici.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.426615,78.376927,250",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 8,
+  "out": "shots/cr-rao-west-night.png",
+  "hour": 19.8
+ },
+ {
+  "ll": "17.427048,78.376880,125",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 8,
+  "out": "shots/cr-rao-row.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.427536,78.376409,60",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 8,
+  "out": "shots/cr-rao-tvs.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.427292,78.375844,250",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 25,
+  "out": "shots/cr-rao-dsr-road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.428060,78.375468,232",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 18,
+  "out": "shots/cr-rao-arete.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.427862,78.381059,256.75",
+  "alt": 306,
+  "fov": 29.3,
+  "pitch": -25.2,
+  "out": "shots/cr-rao-air23.png",
+  "hour": 11
+ }
+]

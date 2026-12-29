@@ -1,0 +1,62 @@
+[
+ {
+  "out": "shots/ilabs/w-street.png",
+  "ll": "17.433202,78.386154,95",
+  "pitch": 9,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/approach-1.png",
+  "ll": "17.432542,78.386408,118",
+  "pitch": 8,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/approach-2.png",
+  "ll": "17.432109,78.387001,95",
+  "pitch": 10,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/approach-3.png",
+  "ll": "17.431566,78.387500,40",
+  "pitch": 8,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/mall-road.png",
+  "ll": "17.433039,78.387049,135",
+  "pitch": 10,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/lower-gate.png",
+  "ll": "17.432380,78.388018,318",
+  "pitch": 8,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/dome.png",
+  "ll": "17.432578,78.388197,150",
+  "pitch": 6,
+  "hour": 16
+ },
+ {
+  "out": "shots/ilabs/night-w.png",
+  "ll": "17.433202,78.386154,95",
+  "pitch": 9,
+  "hour": 19.6
+ },
+ {
+  "out": "shots/ilabs/night-approach.png",
+  "ll": "17.432109,78.387001,95",
+  "pitch": 10,
+  "hour": 19.6
+ },
+ {
+  "out": "shots/ilabs/afar-bridge.png",
+  "ll": "17.431557,78.389591,300",
+  "pitch": 3,
+  "hour": 16
+ }
+]

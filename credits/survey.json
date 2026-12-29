@@ -1,0 +1,74 @@
+[
+ {
+  "title": "ICESat-2 ATL03 v7 Global Geolocated Photon Data, with ATL08 and ATL13 (35 passes, 2018-11 to 2026-08, window 17.414..17.462 N, 78.360..78.406 E)",
+  "author": "NASA ICESat-2 Science Team, NSIDC DAAC; served by OpenAltimetry",
+  "source": "https://openaltimetry.earthdatacloud.nasa.gov/",
+  "licence": "Public domain (NASA open data)",
+  "licenceUrl": "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance",
+  "changes": "Converted to the EGM2008 geoid; roof, ground, bridge deck and water levels derived; photons themselves are not shipped",
+  "usedFor": "data/survey"
+ },
+ {
+  "title": "Open Buildings 2.5D Temporal v1, building height, mid 2023",
+  "author": "Google Research",
+  "source": "https://sites.research.google/gr/open-buildings/temporal/",
+  "licence": "CC BY 4.0 (offered as CC BY 4.0 or ODbL; we use CC BY 4.0)",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Percentiles inside each outline, corrected on laser roofs",
+  "usedFor": "data/survey/building_heights.json"
+ },
+ {
+  "title": "OpenStreetMap buildings, storeys, height tags, bridges",
+  "author": "OpenStreetMap contributors",
+  "source": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL 1.0",
+  "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "changes": "Joined with height sources; data/survey/building_heights.json is offered under ODbL 1.0",
+  "usedFor": "data/survey"
+ },
+ {
+  "title": "Overture Maps buildings (outlines from Google Open Buildings and Microsoft)",
+  "author": "Overture Maps Foundation",
+  "source": "https://docs.overturemaps.org/attribution/",
+  "licence": "ODbL 1.0",
+  "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "changes": "Ids and outlines used for joining",
+  "usedFor": "data/survey/building_heights.json"
+ },
+ {
+  "title": "UT-GLOBUS: Global Building heights for Urban Studies, Hyderabad",
+  "author": "Harsh G. Kamath and others",
+  "source": "https://zenodo.org/records/11156602",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Window cut out; listed as a column for comparison, not used for any height",
+  "usedFor": "data/survey/building_heights.json"
+ },
+ {
+  "title": "3D-GloBFP: global three-dimensional building footprint dataset, grid 1744",
+  "author": "Yangzi Che and others",
+  "source": "https://zenodo.org/records/15487037",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Window cut out; listed as a column for comparison, not used for any height",
+  "usedFor": "data/survey/building_heights.json"
+ },
+ {
+  "title": "Copernicus DEM GLO-30, tile N17 E078",
+  "author": "European Space Agency, Airbus (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA)",
+  "source": "https://registry.opendata.aws/copernicus-dem/",
+  "licence": "Copernicus DEM licence, free with attribution",
+  "licenceUrl": "https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model",
+  "changes": "Smoothed to bare earth by the ground pipeline, then pulled to laser heights",
+  "usedFor": "data/survey/bare_earth.npz"
+ },
+ {
+  "title": "GEDTM30 v1.2",
+  "author": "OpenGeoHub and others, Open-Earth-Monitor project",
+  "source": "https://zenodo.org/records/18887460",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Compared only, nothing shipped",
+  "usedFor": "docs/research/survey-data.md"
+ }
+]

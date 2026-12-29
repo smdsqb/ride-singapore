@@ -1,0 +1,145 @@
+[
+ {
+  "ll": "17.434234,78.377878,197.7",
+  "alt": 2,
+  "pitch": 17,
+  "fov": 64,
+  "out": "shots/bhooja/p1.png",
+  "hour": 8,
+  "compare": "data/raw/photos/bhooja/Perspective_view_of_My_Home_Bhooja.jpg"
+ },
+ {
+  "ll": "17.433794,78.376861,173",
+  "alt": 1.7,
+  "pitch": 10,
+  "fov": 80,
+  "out": "shots/bhooja/p2.png",
+  "hour": 8,
+  "compare": "data/raw/photos/bhooja/Front_Elevation_of_Club_Luxe_from_My_Home_Twitza_road.jpg"
+ },
+ {
+  "ll": "17.433639,78.375592,88",
+  "alt": 1.7,
+  "pitch": 8,
+  "fov": 62,
+  "out": "shots/bhooja/p3.png",
+  "hour": 8,
+  "compare": "data/raw/photos/bhooja/Perspective_view_of_Bhooja_Clubhouse_from_My_Home_Twitza_road.jpg"
+ },
+ {
+  "ll": "17.433668,78.375892,133",
+  "alt": 2.5,
+  "pitch": 14,
+  "fov": 62,
+  "out": "shots/bhooja/p4.png",
+  "hour": 8,
+  "compare": "data/raw/photos/bhooja/Sri_Trivikrama_Perumal_temple_in_Bhooja.jpg"
+ },
+ {
+  "ll": "17.433044,78.378030,262",
+  "alt": 1.7,
+  "pitch": 12,
+  "fov": 65,
+  "out": "shots/bhooja/p5.png",
+  "hour": 16,
+  "compare": "data/raw/photos/bhooja/Entrance_Gateway_of_My_Home_Bhooja_Block_J.jpg"
+ },
+ {
+  "ll": "17.433482,78.377982,248",
+  "alt": 1.7,
+  "pitch": 8,
+  "fov": 70,
+  "out": "shots/bhooja/gate1.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.432416,78.378066,295",
+  "alt": 1.7,
+  "pitch": 8,
+  "fov": 70,
+  "out": "shots/bhooja/gate2.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.432940,78.377930,187",
+  "alt": 1.7,
+  "pitch": 4,
+  "fov": 65,
+  "out": "shots/bhooja/wall_east.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.433699,78.376504,120",
+  "alt": 1.7,
+  "pitch": 6,
+  "fov": 65,
+  "out": "shots/bhooja/wall_north.png",
+  "hour": 9
+ },
+ {
+  "ll": "17.434115,78.378424,215",
+  "alt": 1.7,
+  "pitch": 22,
+  "fov": 60,
+  "out": "shots/bhooja/sign.png",
+  "hour": 9
+ },
+ {
+  "ll": "17.430048,78.377351,350",
+  "alt": 1.7,
+  "pitch": 24,
+  "fov": 70,
+  "out": "shots/bhooja/south.png",
+  "hour": 15
+ },
+ {
+  "ll": "17.434619,78.377775,197.7",
+  "alt": 2,
+  "pitch": 17,
+  "fov": 64,
+  "out": "shots/bhooja/night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.433753,78.376673,160",
+  "alt": 1.7,
+  "pitch": 14,
+  "fov": 80,
+  "out": "shots/bhooja/club_night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.433455,78.377313,262",
+  "alt": 2,
+  "pitch": -6,
+  "fov": 65,
+  "out": "shots/bhooja/pool.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.433374,78.378500,272",
+  "alt": 105,
+  "pitch": -33,
+  "fov": 42,
+  "out": "shots/bhooja/club_east.png",
+  "hour": 10,
+  "compare": "data/raw/apple/24.png"
+ },
+ {
+  "ll": "17.432217,78.377181,350",
+  "alt": 2,
+  "pitch": 2,
+  "fov": 75,
+  "out": "shots/bhooja/court.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.432081,78.378292,268",
+  "alt": 95,
+  "pitch": -32,
+  "fov": 60,
+  "out": "shots/bhooja/court_high.png",
+  "hour": 10,
+  "compare": "data/raw/apple/32.png"
+ }
+]

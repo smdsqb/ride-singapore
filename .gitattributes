@@ -1,0 +1,16 @@
+# No line-ending conversion anywhere: the lists of files in public/world hold sizes and hashes.
+* -text
+*.bin binary
+*.gz binary
+*.glb binary
+*.ktx2 binary
+*.webp binary
+*.avif binary
+*.webm binary
+*.hdr binary
+*.woff2 binary
+*.wasm binary
+*.npz binary
+# Baked files stay out of the language bar and are folded in reviews.
+public/world/** linguist-generated
+public/assets/tex/basis/** linguist-vendored

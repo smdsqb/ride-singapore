@@ -1,0 +1,133 @@
+{
+  "id": "mdav",
+  "solidAbove": 6.1,
+  "solidAboveWhy": "The mapped building is the school block. Buses, a play set and the plain street gate (3.1 m) stand in the open court. The measurement plane passes through the middle storey of all three wings.",
+  "osm": [
+    "way/355685771",
+    "way/883215528"
+  ],
+  "parts": [
+    {
+      "name": "Matrusri DAV Public School",
+      "osm": "way/355685771",
+      "height": 11,
+      "floors": 3,
+      "evidence": "measured",
+      "source": "https://davmiyapur.in/File/266/MQE_Fire%20NOC%202026-27.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "what": "Storeys",
+      "value": 3,
+      "evidence": "counted",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "Bays per storey between the brick-red columns, from the west wing round to the east wing",
+      "value": "7 / 3 / 4 / 3 / 7",
+      "evidence": "counted",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "How the bays were counted",
+      "value": "A camera was fitted to the school's own photograph through the corners of the mapped outline (18 pixels at most off in 1512). Every column, door and window on the court side was read off that picture. The same 3 / 4 / 3 bays between two blank towers can be counted in the picture from above.",
+      "evidence": "counted",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "Height of the parapet above the court",
+      "value": 11.9,
+      "unit": "m",
+      "evidence": "measured",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "Two blank stair towers with a narrow window under a slab in each side, on every storey",
+      "value": 2,
+      "evidence": "counted",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "Two stair heads on the roof, the western one two storeys high",
+      "value": 2,
+      "evidence": "counted",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "Colours: inner walls white below and brick red above, columns and slab edges brick red, parapets and towers white, doors in green, yellow, red and blue panes",
+      "value": "court side",
+      "evidence": "estimated",
+      "source": "https://davmiyapur.in/File/266/School.jpg"
+    },
+    {
+      "what": "Seen from above in December 2026: U open to the north, white parapets, grey terrace with a row of white column stumps, tanks on both wings, a play set with a green roof beside the western tower, yellow buses along the west wing, a white line on red earth, trees and a wall towards the park",
+      "value": "current state",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Depth of the wings",
+      "value": "The mapped outline is kept. The picture from above and the open height raster of 2023 both suggest wings that reach 5 to 6 m further north than mapped.",
+      "evidence": "estimated",
+      "source": "https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "what": "Street gate",
+      "value": "Two plain posts, a plain sheet-metal gate, the school's name. Form, colour and lettering are not known.",
+      "evidence": "guess"
+    },
+    {
+      "what": "Outer walls towards the lanes",
+      "value": "Plain windows in even rows. No picture shows them closely; coloured spots on the east side in the picture from above cannot be read.",
+      "evidence": "guess"
+    },
+    {
+      "what": "West wing",
+      "value": "Its columns are counted. The wall behind them is hidden in the photograph, so its doors and windows repeat those of the east wing.",
+      "evidence": "guess"
+    },
+    {
+      "what": "Address and school spelling",
+      "value": "Matrusri DAV Public School, Matrusri Nagar Colony, Miyapur",
+      "evidence": "measured",
+      "source": "https://davmiyapur.in/1D5FE4A2-99F2-44ED-AD97-E9A197513D07/CMS/Page/About-School"
+    },
+    {
+      "what": "Site area",
+      "value": 6078.13,
+      "unit": "m²",
+      "evidence": "measured",
+      "source": "https://davmiyapur.in/File/266/MQE_Fire%20NOC%202026-27.pdf"
+    },
+    {
+      "what": "Park directly north",
+      "value": "OSM way 883215530",
+      "evidence": "measured",
+      "source": "https://www.openstreetmap.org/way/883215530"
+    }
+  ],
+  "viewpoints": [
+    {
+      "photo": "https://davmiyapur.in/File/266/School.jpg",
+      "ll": "17.49427,78.36696,162.6",
+      "alt": 20.6,
+      "fov": 40.1
+    },
+    {
+      "photo": "aerial pictures, December 2026",
+      "ll": "17.49560,78.36750,189.6",
+      "alt": 92.3,
+      "fov": 29.7
+    }
+  ],
+  "unknown": [
+    "form, colour and lettering of the street gate",
+    "windows on the street sides",
+    "openings in the wall behind the west gallery",
+    "the smaller lines under the name on the tower",
+    "lighting at night",
+    "present paint: the photograph is older than the picture from above",
+    "true length of the wings (see the fact on their depth)"
+  ]
+}

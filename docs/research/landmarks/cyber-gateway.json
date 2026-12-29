@@ -1,0 +1,117 @@
+{
+ "id": "cyber-gateway",
+ "osm": [
+  "way/116079893",
+  "relation/5167104"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Cyber Gateway, eastern building",
+   "osm": "way/116079893",
+   "height": 31.2,
+   "roofY": 67.75,
+   "floors": 7,
+   "evidence": "measured",
+   "source": "laser pass of 4 February 2021 across both buildings (parapet 67.5) and photos of 2010, 2020 and 2024 with solved cameras (67.76)",
+   "outline": false,
+   "note": "OSM draws the open court (17 by 100 m) as building; the height raster and the laser show ground there, as in the western twin whose court is mapped. Without the court the outline is filled."
+  },
+  {
+   "name": "Cyber Gateway, western building",
+   "osm": "relation/5167104",
+   "height": 27,
+   "roofY": 67.75,
+   "floors": 6,
+   "evidence": "measured",
+   "source": "laser pass of 4 February 2021 across both buildings (parapet 67.5) and photos of 2010, 2020 and 2024 with solved cameras (67.76)"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Storey height",
+   "value": 4.267,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "stair landings on the rectified photo of 2024 repeat every 4.27 m; 14 ft"
+  },
+  {
+   "what": "Lean of glass and gate openings",
+   "value": 0.34,
+   "unit": "m sideways per m of height",
+   "evidence": "measured",
+   "source": "rectified photos of 2010 and 2024 and the laser section"
+  },
+  {
+   "what": "Depth of the gate walls",
+   "value": 4.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo of 2010, OSM outline within 1 m"
+  },
+  {
+   "what": "Round holes in the beam",
+   "value": 5,
+   "unit": "",
+   "evidence": "measured",
+   "source": "photos 2008 to 2024; radius 1.03 m, spacing 3.57 m"
+  },
+  {
+   "what": "Letters CYBER GATEWAY down both outer sides of the gate to the main road",
+   "value": 0.85,
+   "unit": "m high",
+   "evidence": "measured",
+   "source": "rectified photo of 2024"
+  },
+  {
+   "what": "Top of the drum",
+   "value": 71.2,
+   "unit": "m world height",
+   "evidence": "measured",
+   "source": "laser 70.7 to 70.9, photo of 2010"
+  },
+  {
+   "what": "Southern canopy: fold, raised corners, tip",
+   "value": "43.3, 46.2 and 47.3, 42.1",
+   "unit": "m world height",
+   "evidence": "measured",
+   "source": "two solved photos, 2008 and 2024, about 1 m"
+  },
+  {
+   "what": "Northern canopy",
+   "value": "mirror twin of the southern one",
+   "unit": "",
+   "evidence": "estimated",
+   "source": "photo of 2010 shows its shape; place from the mirror, about 3 m"
+  },
+  {
+   "what": "Bus stop",
+   "value": "Cyber Gateway bus stop, TSIIC-IALA",
+   "unit": "",
+   "evidence": "measured",
+   "source": "lettering on the photo of 2024"
+  },
+  {
+   "what": "Place of the bus stop",
+   "value": "-608.6, -907.6",
+   "unit": "world m",
+   "evidence": "estimated",
+   "source": "ray of the photo of 2024, distance from the height of a cyclist, about 4 m"
+  },
+  {
+   "what": "Compound wall",
+   "value": "coursed stone, about 1.9 m",
+   "unit": "",
+   "evidence": "estimated",
+   "source": "photo of 2024, to the main road only"
+  }
+ ],
+ "viewpoints": [],
+ "unknown": [
+  "gates, cabins and wall to the north, south and west",
+  "ground floor on the court side",
+  "stairs of the three gates away from the main road",
+  "roof machines",
+  "tenants: OSM names Nexiilabs on the eastern building, no board seen"
+ ]
+}

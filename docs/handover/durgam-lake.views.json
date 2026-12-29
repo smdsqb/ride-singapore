@@ -1,0 +1,101 @@
+[
+ {
+  "ll": "17.432127,78.390156,288",
+  "alt": 85,
+  "pitch": -20,
+  "fov": 44,
+  "out": "shots/durgam-lake/f_shore30.png",
+  "hour": 10,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.432479,78.388762,25",
+  "alt": 1.7,
+  "pitch": -6,
+  "fov": 70,
+  "out": "shots/durgam-lake/f_southwalk_n.png",
+  "hour": 10,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.432551,78.388767,170",
+  "alt": 1.7,
+  "pitch": -8,
+  "fov": 70,
+  "out": "shots/durgam-lake/f_southwalk_s.png",
+  "hour": 10,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.432380,78.389120,280",
+  "alt": 3,
+  "pitch": -6,
+  "fov": 60,
+  "out": "shots/durgam-lake/f_pitching.png",
+  "hour": 16,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.432633,78.388969,265",
+  "alt": 2,
+  "pitch": -6,
+  "fov": 55,
+  "out": "shots/durgam-lake/f_outlet.png",
+  "hour": 10,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.433753,78.388452,185",
+  "alt": 1.7,
+  "pitch": -6,
+  "fov": 70,
+  "out": "shots/durgam-lake/f_redwalk.png",
+  "hour": 10,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.432804,78.389120,20",
+  "alt": 2.5,
+  "pitch": -8,
+  "fov": 65,
+  "out": "shots/durgam-lake/f_bed.png",
+  "hour": 16,
+  "compare": "data/raw/apple/30.png"
+ },
+ {
+  "ll": "17.431042,78.389591,300",
+  "alt": 24,
+  "pitch": -14,
+  "fov": 50,
+  "out": "shots/durgam-lake/f_island.png",
+  "hour": 10,
+  "compare": "data/raw/apple/03.png"
+ },
+ {
+  "ll": "17.431322,78.388828,122",
+  "alt": 1.7,
+  "pitch": -6,
+  "fov": 70,
+  "out": "shots/durgam-lake/f_slab.png",
+  "hour": 10,
+  "compare": "data/raw/apple/03.png"
+ },
+ {
+  "ll": "17.431205,78.389054,65",
+  "alt": 1.7,
+  "pitch": 2,
+  "fov": 65,
+  "out": "shots/durgam-lake/f_gazebo.png",
+  "hour": 16,
+  "compare": "data/raw/apple/04.png"
+ },
+ {
+  "ll": "17.431602,78.389101,222",
+  "alt": 3,
+  "pitch": 2,
+  "fov": 65,
+  "out": "shots/durgam-lake/f_moundpier.png",
+  "hour": 10,
+  "compare": "data/raw/apple/04.png"
+ }
+]

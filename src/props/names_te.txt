@@ -1,0 +1,74 @@
+# Telugu for the street name boards: English name|Telugu. Numbered roads are made by rule in pipeline/scatter_props.py.
+# osm = name:te in OpenStreetMap (ODbL). Every other line is our own transliteration of the English name, not an official spelling.
+# osm
+Outer Ring Road|ఔటర్ రింగు రోడ్డు
+Cyber Towers–Madhapur Main Road|సైబర్ టవర్స్ - మాదాపూర్ మెయిన్ రోడ్డు
+HITEC City Flyover|హైటెక్ సిటీ ఫ్లైఓవర్
+# transliterated
+Gachibowli–Miyapur Road|గచ్చిబౌలి - మియాపూర్ రోడ్డు
+HITEC City Main Road|హైటెక్ సిటీ మెయిన్ రోడ్డు
+100 Feet Road|100 అడుగుల రోడ్డు
+60 Feet Road|60 అడుగుల రోడ్డు
+HITEC City–Kondapur Main Road|హైటెక్ సిటీ - కొండాపూర్ మెయిన్ రోడ్డు
+Old Bombay Highway|పాత బొంబాయి హైవే
+Old Bombay Road|పాత బొంబాయి రోడ్డు
+Inorbit Mall Road|ఇనార్బిట్ మాల్ రోడ్డు
+HITEC City–Madhapur Road|హైటెక్ సిటీ - మాదాపూర్ రోడ్డు
+Khajaguda Nanakramguda Road|ఖాజాగూడ నానక్‌రామ్‌గూడ రోడ్డు
+Mindspace Road|మైండ్‌స్పేస్ రోడ్డు
+Durgam Cheruvu Road|దుర్గం చెరువు రోడ్డు
+Huda Techno Enclave Road|హుడా టెక్నో ఎన్‌క్లేవ్ రోడ్డు
+HITEC City–Kukatpally Main Road|హైటెక్ సిటీ - కూకట్‌పల్లి మెయిన్ రోడ్డు
+Mindspace–Madhapur Road|మైండ్‌స్పేస్ - మాదాపూర్ రోడ్డు
+Whitefields Road|వైట్‌ఫీల్డ్స్ రోడ్డు
+Kavuri Hills Road|కావూరి హిల్స్ రోడ్డు
+Ayyappa Society Main Road|అయ్యప్ప సొసైటీ మెయిన్ రోడ్డు
+Anjiahanagar Main Road|అంజయ్యనగర్ మెయిన్ రోడ్డు
+CRMP Road|సీఆర్ఎంపీ రోడ్డు
+Dallas Centre Road|డల్లాస్ సెంటర్ రోడ్డు
+Vittal Rao Nagar Road|విఠల్ రావు నగర్ రోడ్డు
+Jai Hind Gandhi Road|జై హింద్ గాంధీ రోడ్డు
+Babukhan Lane|బాబూఖాన్ లేన్
+Madhapur Road|మాదాపూర్ రోడ్డు
+Madhapur–Borabanda Road|మాదాపూర్ - బోరబండ రోడ్డు
+Shilpa Layout Road|శిల్పా లేఅవుట్ రోడ్డు
+Image Garden Road|ఇమేజ్ గార్డెన్ రోడ్డు
+Jubilee Enclave Road|జూబ్లీ ఎన్‌క్లేవ్ రోడ్డు
+Knowledge City Road|నాలెడ్జ్ సిటీ రోడ్డు
+Hitex Road|హైటెక్స్ రోడ్డు
+Narne Road|నార్నే రోడ్డు
+Prashasan Nagar Bypass Rd|ప్రశాసన్ నగర్ బైపాస్ రోడ్డు
+Greenfield Road|గ్రీన్‌ఫీల్డ్ రోడ్డు
+Kakateeya Hills Road 9|కాకతీయ హిల్స్ రోడ్డు 9
+Inovies Street|ఇనోవీస్ వీధి
+Kumbhak Lane|కుంభక్ లేన్
+Shilpa Hill Top Road|శిల్పా హిల్ టాప్ రోడ్డు
+Allapur Road|అల్లాపూర్ రోడ్డు
+Gachibowli Circle|గచ్చిబౌలి సర్కిల్
+Kothaguda Village Road|కొత్తగూడ గ్రామ రోడ్డు
+Vikram Hospital Lane|విక్రమ్ హాస్పిటల్ లేన్
+Gachibowli Kondapur Link Road|గచ్చిబౌలి కొండాపూర్ లింక్ రోడ్డు
+DLF Road|డీఎల్ఎఫ్ రోడ్డు
+Hussaini Road|హుస్సేనీ రోడ్డు
+Meher Baba Center Road|మెహర్ బాబా సెంటర్ రోడ్డు
+Naga Hills Road|నాగా హిల్స్ రోడ్డు
+Masjid Banda Road|మసీదు బండ రోడ్డు
+Anjana Hills Road|అంజనా హిల్స్ రోడ్డు
+Bollineni Homes Road|బొల్లినేని హోమ్స్ రోడ్డు
+Hig Chitrapuri Road|హెచ్ఐజీ చిత్రపురి రోడ్డు
+Bharani Layout Road|భరణి లేఅవుట్ రోడ్డు
+Cgg Road|సీజీజీ రోడ్డు
+Kavuri Avenue|కావూరి అవెన్యూ
+Vinayaka Nagar|వినాయక నగర్
+Vinayaka Road|వినాయక రోడ్డు
+Mexican Street Road|మెక్సికన్ స్ట్రీట్ రోడ్డు
+Ganesh Street|గణేష్ వీధి
+Police Quarters Road|పోలీస్ క్వార్టర్స్ రోడ్డు
+Durgam Cheruvu - Madhapur Road|దుర్గం చెరువు - మాదాపూర్ రోడ్డు
+Durgam Cheruvu - Mindspace Road|దుర్గం చెరువు - మైండ్‌స్పేస్ రోడ్డు
+Tirumala Lane|తిరుమల లేన్
+Masjid-e-Alamgir Road|మసీద్-ఎ-ఆలంగీర్ రోడ్డు
+Patrika Nagar Road Number 3|పత్రికా నగర్ రోడ్డు నం. 3
+Jubilee Hills Number 47 A|జూబ్లీ హిల్స్ నం. 47 ఎ
+Number 78A Road|నం. 78 ఎ రోడ్డు
+Sri Venkateswara Nilayam Road|శ్రీ వేంకటేశ్వర నిలయం రోడ్డు

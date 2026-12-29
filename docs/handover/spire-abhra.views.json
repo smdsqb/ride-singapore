@@ -1,0 +1,73 @@
+[
+ {
+  "name": "from-the-north",
+  "ll": "17.435551,78.386156,208",
+  "alt": 185,
+  "fov": 47.8,
+  "pitch": -28.8
+ },
+ {
+  "name": "south-east-side",
+  "ll": "17.431133,78.386672,303",
+  "alt": 160,
+  "fov": 40,
+  "pitch": -22
+ },
+ {
+  "name": "spire-from-the-road",
+  "ll": "17.433392,78.385126,240",
+  "alt": 1.65,
+  "fov": 70,
+  "pitch": 18
+ },
+ {
+  "name": "abhra-from-the-road",
+  "ll": "17.433609,78.384921,262",
+  "alt": 1.65,
+  "fov": 62,
+  "pitch": 20
+ },
+ {
+  "name": "gate-of-abhra",
+  "ll": "17.433934,78.384582,215",
+  "alt": 1.65,
+  "fov": 60,
+  "pitch": 6
+ },
+ {
+  "name": "garden",
+  "ll": "17.433455,78.385088,225",
+  "alt": 1.65,
+  "fov": 70,
+  "pitch": 4
+ },
+ {
+  "name": "decks-and-columns",
+  "ll": "17.432940,78.385288,262",
+  "alt": 1.65,
+  "fov": 80,
+  "pitch": 20
+ },
+ {
+  "name": "entry-block",
+  "ll": "17.433900,78.383350,130",
+  "alt": 1.65,
+  "fov": 65,
+  "pitch": 4
+ },
+ {
+  "name": "far-from-the-east",
+  "ll": "17.4322,78.3885,285",
+  "alt": 1.65,
+  "fov": 45,
+  "pitch": 6
+ },
+ {
+  "name": "front-at-night",
+  "ll": "17.433392,78.385126,240",
+  "alt": 1.65,
+  "fov": 70,
+  "pitch": 18,
+  "hour": 19.6
+ }
+]

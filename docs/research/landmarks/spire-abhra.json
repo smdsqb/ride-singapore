@@ -1,0 +1,297 @@
+{
+  "id": "spire-abhra",
+  "osm": [
+    "way/1273264874",
+    "way/558351783"
+  ],
+  "iouGate": 0.9,
+  "solidAbove": 7,
+  "solidAboveWhy": "gatehouse roofs, guard cabins, the entry block, ramp walls and lamp posts stand outside the building outlines and are up to 6.5 m high",
+  "parts": [
+    {
+      "name": "RMZ Spire, decks for cars and ground floor",
+      "osm": "way/1273264874",
+      "height": 18.9,
+      "roofY": 45.5,
+      "floors": 4,
+      "bays": {
+        "columns on the front": 5,
+        "columns on the south-east side": 14,
+        "deck parapets": 3
+      },
+      "evidence": "estimated",
+      "source": "gold band under the glass at 45.9 in the panorama of 21 August 2026 (iMahesh, CC BY-SA 4.0, Commons), camera solved from pylons and roof corners, +-3 to 4 m; three parapets counted in the owner's photo and the aerial view"
+    },
+    {
+      "name": "RMZ Spire Tower 100",
+      "roof": true,
+      "local": [
+        [
+          202.2,
+          551.2
+        ],
+        [
+          159.6,
+          518.4
+        ],
+        [
+          120.3,
+          565.3
+        ],
+        [
+          160.3,
+          599.8
+        ]
+      ],
+      "height": 92.1,
+      "roofY": 122.06,
+      "floors": 23,
+      "bays": {
+        "front, left of the gold upright": 10,
+        "front, right of it": 12,
+        "south-east side": 27,
+        "rows of windows over the gold band": 19
+      },
+      "evidence": "estimated",
+      "source": "top 124.7 in the panorama of 21 August 2026 (iMahesh, CC BY-SA 4.0, Commons), camera solved from pylons and roof corners, +-3 to 4 m; 23 floors = 19 rows of 4 m, three decks, ground floor; a listing gives ground floor and 22 floors"
+    },
+    {
+      "name": "RMZ Spire Tower 110",
+      "roof": true,
+      "local": [
+        [
+          151,
+          610.5
+        ],
+        [
+          111.1,
+          576.1
+        ],
+        [
+          64.9,
+          631.2
+        ],
+        [
+          104.7,
+          664.2
+        ]
+      ],
+      "height": 111.9,
+      "roofY": 137.86,
+      "floors": 27,
+      "bays": {
+        "south-east side": 30,
+        "rows of windows over the gold band": 23
+      },
+      "evidence": "estimated",
+      "source": "top 139.1 in the panorama of 21 August 2026 (iMahesh, CC BY-SA 4.0, Commons), camera solved from pylons and roof corners, +-3 to 4 m; published 109.95 m; 27 floors = 23 rows, three decks, ground floor"
+    },
+    {
+      "name": "My Home Abhra",
+      "osm": "way/558351783",
+      "height": 63.7,
+      "roofY": 89.98,
+      "floors": 18,
+      "bays": {
+        "openings on the front": 14,
+        "shafts on the front": 2,
+        "shafts on the north-west side": 7
+      },
+      "evidence": "measured",
+      "source": "laser height in the building data, dossier data/dossier/towers/raidurg.json; 18 rows counted in data/raw/apple/06.png and 07.png (looked at only) and in street frames of 2020; ground floor and 17 floors published"
+    }
+  ],
+  "facts": [
+    {
+      "what": "storey height above the decks, Spire",
+      "value": 4.0,
+      "unit": "m",
+      "evidence": "estimated",
+      "source": "76 m between the gold band (45.9) and the roof (122.1) hold 19 rows; the same step gives 23 rows in Tower 110"
+    },
+    {
+      "what": "bay width, Spire",
+      "value": 2.36,
+      "unit": "m",
+      "evidence": "counted",
+      "source": "22 bays on 53.8 m of the front (owner's frontal photo, looked at only), 18 + 9 bays on 64.2 m of the south-east side (panorama)"
+    },
+    {
+      "what": "offset of the sunshades of neighbouring bays",
+      "value": 0.26,
+      "unit": "of a storey",
+      "evidence": "measured",
+      "source": "owner's photo, 100 of 390 px, slope of the picture taken out"
+    },
+    {
+      "what": "open planted terraces on the south-east side",
+      "value": "two on Tower 100, three on Tower 110, each one storey high",
+      "unit": "",
+      "evidence": "counted",
+      "source": "panorama and owner's photo"
+    },
+    {
+      "what": "gold uprights change place at every group of storeys",
+      "value": "Tower 100: 0.66, 0.32, 0.65; Tower 110: 0.66, 0.40, 0.64, 0.40 of the length from the left end",
+      "unit": "",
+      "evidence": "measured",
+      "source": "same"
+    },
+    {
+      "what": "names on the south-east side of Tower 100",
+      "value": "wework, sanofi, HSBC, a copper letter R",
+      "unit": "",
+      "evidence": "counted",
+      "source": "panorama of August 2026 and data/raw/apple/06.png and 07.png (looked at only)"
+    },
+    {
+      "what": "names on the pale board of the front",
+      "value": "Flutter, sanofi",
+      "unit": "",
+      "evidence": "counted",
+      "source": "owner's frontal photo and data/raw/apple/06.png and 07.png (looked at only)"
+    },
+    {
+      "what": "storey height, Abhra",
+      "value": 3.28,
+      "unit": "m",
+      "evidence": "estimated",
+      "source": "18 rows between the level of the forecourt and the roof slab"
+    },
+    {
+      "what": "forecourt beds, pools, cabin and ramps",
+      "value": "positions to about 3 m",
+      "unit": "",
+      "evidence": "estimated",
+      "source": "aerial view from the north, plane fitted to the tower feet, the stair mouth and the mapped drives, residuals 0.2 to 3.6 m"
+    },
+    {
+      "what": "north-west faces of the Spire",
+      "value": "dark glass at both ends, two open service bays with a slab in each storey, between them a core in a chequer of light and dark grey panels, one row to a storey, 18 columns on Tower 100 and 19 on Tower 110 of uneven width, four lines of slit windows, one storey higher than the roof",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/26.png (looked at only); field ends at 0.20, 0.29, 0.69, 0.78 (Tower 100) and 0.18, 0.29, 0.69, 0.80 (Tower 110) of the length, +-0.02"
+    },
+    {
+      "what": "framed slots in the dark end fields",
+      "value": 4,
+      "unit": "storeys apart",
+      "evidence": "counted",
+      "source": "data/raw/apple/26.png (looked at only)"
+    },
+    {
+      "what": "lattice bridge between the towers",
+      "value": "at about 94 to 98.5 m world height, level of row 12, near the north-west edge",
+      "unit": "",
+      "evidence": "estimated",
+      "source": "data/raw/apple/26.png (looked at only), +-3 m"
+    },
+    {
+      "what": "planter boxes on the deck parapets, south-east side of Tower 100",
+      "value": "four in each deck, 1.5-10.8, 16.8-22.6, 28.7-46 and 52.4-58.4 m from the corner at the road",
+      "unit": "",
+      "evidence": "estimated",
+      "source": "data/raw/apple/31.png (looked at only), scaled by the columns, +-1.5 m; repeated on Tower 110 and the north-west side as a guess"
+    },
+    {
+      "what": "ground floor on the lane",
+      "value": "bays 2, 3 and 4 from the road are wide dark doorways, letters T100 on a planted bed before the middle one; the others have a white grid",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/31.png (looked at only)"
+    },
+    {
+      "what": "names on Tower 110",
+      "value": "Omnicom at 0.13, AMGEN at 0.40, the owner's copper triangle at 0.90 of the south-east side and again at the left end of the south-west side (plain letters RMZ in the model)",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/31.png, data/raw/apple/26.png, data/raw/apple/02.png (looked at only)"
+    },
+    {
+      "what": "roof plant of the Spire",
+      "value": "on each tower a solar roof along the south-east edge, a steel trellis, four green cooling towers in a row along the south-west edge, crowded plant rooms; north-east end of Tower 110 bare",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/01.png, data/raw/apple/06.png, data/raw/apple/07.png (looked at only); positions to about 3 m"
+    },
+    {
+      "what": "south-west front of Tower 110",
+      "value": "flat teal glass in ribbons, one gold upright in the middle",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/01.png, data/raw/apple/02.png, data/raw/apple/26.png (looked at only)"
+    },
+    {
+      "what": "red tile roofs of Abhra",
+      "value": "skirts of tiles round a sunk flat top; 4 on the front, 4 on the south-west front, 2 on each south-east end and on each court front",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/01.png, data/raw/apple/02.png, data/raw/apple/06.png (looked at only); positions to about 3 m; the long north-west side and the link's court side estimated"
+    },
+    {
+      "what": "court fronts of Abhra",
+      "value": "mirror each other: the stair stands towards the link, the shaft towards the south-east end; the yellow base runs from the link to the shaft",
+      "unit": "",
+      "evidence": "counted",
+      "source": "data/raw/apple/01.png, data/raw/apple/06.png (looked at only)"
+    },
+    {
+      "what": "roofs of Abhra's end blocks",
+      "value": "two grey lift cores with a light well and a pale ridge between them; solar panels on the south-west block only",
+      "unit": "",
+      "evidence": "estimated",
+      "source": "data/raw/apple/01.png, data/raw/apple/02.png (looked at only), places to about 4 m"
+    }
+  ],
+  "viewpoints": [
+    {
+      "name": "from the north, high",
+      "photo": "data/raw/apple/06.png",
+      "ll": "17.435551,78.386156,208",
+      "alt": 185,
+      "fov": 47.8,
+      "pitch": -28.8
+    },
+    {
+      "name": "south-east side, high",
+      "photo": "data/raw/apple/07.png",
+      "ll": "17.431133,78.386672,303",
+      "alt": 160,
+      "fov": 40,
+      "pitch": -22
+    },
+    {
+      "name": "Spire from the road",
+      "photo": "",
+      "ll": "17.433392,78.385126,240",
+      "alt": 1.65,
+      "fov": 70,
+      "pitch": 18
+    },
+    {
+      "name": "Abhra from the road, street frame 145",
+      "photo": "",
+      "ll": "17.433609,78.384921,262",
+      "alt": 1.65,
+      "fov": 62,
+      "pitch": 20
+    },
+    {
+      "name": "gate of Abhra",
+      "photo": "",
+      "ll": "17.433934,78.384582,215",
+      "alt": 1.65,
+      "fov": 60,
+      "pitch": 6
+    }
+  ],
+  "unknown": [
+    "north-west side of the Spire below the gold band: hidden by Abhra in every picture",
+    "single windows of Abhra's south-west front and court fronts (stair, shafts, base and roofs are seen)",
+    "place of the temple of Abhra: only its label is on a map",
+    "what stands on the Spire's ground floor behind the glass",
+    "the Spire at night: no photo found",
+    "whether Abhra carries letters on its roof: none seen",
+    "second basement ramp and two booths with white roofs along the south-east lane of the Spire: seen in 01.png and 31.png, place only to about 5 m, not modelled"
+  ]
+}

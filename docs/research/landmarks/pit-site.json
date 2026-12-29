@@ -1,0 +1,107 @@
+{
+ "id": "pit-site",
+ "osm": [],
+ "iouGate": false,
+ "osmPlots": [
+  "way/764360781",
+  "way/1496345297"
+ ],
+ "parts": [],
+ "facts": [
+  {
+   "what": "Storeys of the tall frame",
+   "value": 5,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024: four to five storeys over the pit floor"
+  },
+  {
+   "what": "Storey height",
+   "value": 4,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024"
+  },
+  {
+   "what": "Top of the tall frame over the pit floor",
+   "value": 20,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024: top near y 32, floor 12.5, +-3 m"
+  },
+  {
+   "what": "Corners of frame and slabs",
+   "value": "levels.ts",
+   "unit": "",
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024: +-6 m"
+  },
+  {
+   "what": "Tower cranes seen",
+   "value": 4,
+   "unit": "",
+   "evidence": "measured",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024"
+  },
+  {
+   "what": "Tower cranes built",
+   "value": 5,
+   "unit": "",
+   "evidence": "guess",
+   "source": "the fifth, beside the front slab, was asked for by the lead; picture 35 shows four"
+  },
+  {
+   "what": "Crane jibs: length, direction",
+   "value": 46,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "not drawn in the picture"
+  },
+  {
+   "what": "Silos of the batching plant",
+   "value": 4,
+   "unit": "",
+   "evidence": "measured",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024"
+  },
+  {
+   "what": "Silos: place and height",
+   "value": "+-8 m, 10 to 18 m high",
+   "unit": "",
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024"
+  },
+  {
+   "what": "Fence height",
+   "value": 6.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "street survey, as in src/landmarks/galaxy/site.ts: 6.4 m white along the rotary road, 5.5 m grey elsewhere"
+  },
+  {
+   "what": "Pit floor",
+   "value": 12.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "docs/handover/pits.md, +-2 m"
+  },
+  {
+   "what": "Buses and lorries parked at the fence of Dallas Centre Road",
+   "value": 6,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024"
+  },
+  {
+   "what": "Huts, stacks, footings: numbers and single places",
+   "value": "scattered in the areas seen",
+   "unit": "",
+   "evidence": "guess",
+   "source": "owner's aerial picture data/raw/apple/35.png, looked at for facts only (docs/research/apple-views.md); camera solved on Galaxy, LTM and two fence corners, residuals up to 30 px of 2024"
+  }
+ ],
+ "notBuilt": [
+  "excavators and dumpers as models of their own"
+ ],
+ "leftGeneric": []
+}

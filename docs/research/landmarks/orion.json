@@ -1,0 +1,176 @@
+{
+ "id": "orion",
+ "iouGate": 0.9,
+ "solidAbove": 3,
+ "solidAboveWhy": "the arches of the gate, the flat roof beside Tower 4 and the frame beside G Square stand outside the building outlines and are lower; counted from the ground at the middle of the campus, y 13",
+ "parts": [
+  {
+   "name": "Wells Fargo Tower 4",
+   "osm": "way/1299545984",
+   "height": 112.1,
+   "roofY": 112.5,
+   "floors": 26,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; drone panorama of August 2026, iMahesh, Wikimedia Commons, towers-raidurg/aerial. Floors: clearance form of 2017, ground, 9 parking and offices 10 to 26. Open frame over the roof 116.9; 114.8 in all.json, 107.9 published. The older estimate from street frames, 127 +-5 (knowledge-park.json), is replaced by this"
+  },
+  {
+   "name": "Wells Fargo Tower 3",
+   "osm": "way/630932401",
+   "height": 61.7,
+   "roofY": 64.2,
+   "floors": 15,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; laser 65.3 in all.json. Rows counted on it; drone panorama of August 2026, iMahesh, Wikimedia Commons, towers-raidurg/aerial"
+  },
+  {
+   "name": "DivyaSree Orion, block beside Tower 3",
+   "osm": "way/630932400",
+   "height": 60.2,
+   "roofY": 63.6,
+   "floors": 14,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; corner frame 67; laser 72 is a penthouse on the roof"
+  },
+  {
+   "name": "Wells Fargo, block with the curved front",
+   "osm": "way/630932398",
+   "height": 48.6,
+   "roofY": 51.5,
+   "floors": 12,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; laser 48.5 is the roof deck; light roof over the edge at 53.6 to 54"
+  },
+  {
+   "name": "DivyaSree Orion Block 5",
+   "osm": "way/297099095",
+   "height": 82.6,
+   "roofY": 90.3,
+   "floors": 20,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m, 89.7; drone panorama of August 2026, iMahesh, Wikimedia Commons, towers-raidurg/aerial, 93.1; 20 levels in OpenStreetMap. 69.7 over ground in all.json is too low"
+  },
+  {
+   "name": "S&P Global",
+   "osm": "way/715656771",
+   "height": 70.5,
+   "roofY": 73.9,
+   "floors": 17,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; laser 76.1"
+  },
+  {
+   "name": "DivyaSree Orion, block behind S&P Global",
+   "osm": "all.json/g-630_1678",
+   "height": 65.7,
+   "roofY": 75.6,
+   "floors": 17,
+   "evidence": "estimated",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m: only roof and head of one wall show; height raster 77.6",
+   "ring": [
+    [
+     -583.4,
+     1681.3
+    ],
+    [
+     -631,
+     1629.1
+    ],
+    [
+     -677.9,
+     1676
+    ],
+    [
+     -623.3,
+     1719.6
+    ]
+   ],
+   "ringWhy": "outline g-630_1678 of public/world/buildings/all.json (Google Open Buildings, CC BY 4.0): OpenStreetMap has no way for this block"
+  },
+  {
+   "name": "DivyaSree Orion Block 6 (Value Momentum)",
+   "osm": "way/771251606",
+   "height": 80.5,
+   "roofY": 88,
+   "evidence": "estimated",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m, weak at this distance: 88 to 92; panorama 91.8"
+  },
+  {
+   "name": "DivyaSree Orion Block 6 (Leonis)",
+   "osm": "way/356275103",
+   "height": 65.4,
+   "roofY": 79.8,
+   "evidence": "estimated",
+   "source": "laser 80 in all.json; rows of windows estimated from their spacing on the aerial"
+  },
+  {
+   "name": "National Council for Cement and Building Materials",
+   "osm": "relation/5317949",
+   "height": 12.6,
+   "roofY": 34.4,
+   "floors": 3,
+   "evidence": "estimated",
+   "source": "floors counted on the aerial, 3 of 3.7 m over the ground there; no measured height"
+  },
+  {
+   "name": "G Square",
+   "osm": "way/1461906011",
+   "height": 28.7,
+   "roofY": 25.8,
+   "floors": 7,
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; 31.7 over -2.9 in all.json gives 28.8, with the box on the roof"
+  },
+  {
+   "name": "Flat roof beside Tower 4",
+   "osm": "way/356275112",
+   "floors": 1,
+   "evidence": "estimated",
+   "outline": false,
+   "source": "low flat roof on the aerial, about y 5.6, lower than the ground at the middle of the campus, so its height is not judged; 25.3 m in all.json is Tower 4's edge in the height raster"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Tower 4: bands of the terraces, tops",
+   "value": "94.5 / 82.4 / 66.2 / 50",
+   "unit": "m, world y",
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m"
+  },
+  {
+   "what": "Tower 4: lower edge of the glass",
+   "value": 41.3,
+   "unit": "m, world y",
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m"
+  },
+  {
+   "what": "Tower 3: storey height of the upper floors",
+   "value": 4.15,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m"
+  },
+  {
+   "what": "Curved front: length",
+   "value": 92.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "mapped corners of way/630932398"
+  },
+  {
+   "what": "Big arch of the gate: width, top",
+   "value": "45 / 6.9",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m; about 2 m"
+  },
+  {
+   "what": "Red-brown frame beside G Square: deck",
+   "value": 6.9,
+   "unit": "m, world y",
+   "evidence": "estimated",
+   "source": "owner's aerial of 25 December 2026 (data/raw/apple/22.png, looked at and measured only), camera solved from 22 mapped corners, about +-1.5 m"
+  }
+ ]
+}

@@ -1,0 +1,645 @@
+{
+ "id": "bhooja",
+ "osm": [
+  "way/820206332",
+  "way/820206333",
+  "way/820206334",
+  "way/820206335",
+  "way/820206336",
+  "way/820206337",
+  "way/820206338",
+  "way/820206339"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Tower 335 (NE corner tower, roof sign)",
+   "osm": "way/820206335",
+   "height": 119.9,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "A"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted",
+   "ring": [
+    [
+     -612.5,
+     525.7
+    ],
+    [
+     -594.0,
+     522.9
+    ],
+    [
+     -594.6,
+     519.2
+    ],
+    [
+     -578.3,
+     516.7
+    ],
+    [
+     -575.7,
+     533.3
+    ],
+    [
+     -591.6,
+     535.7
+    ],
+    [
+     -590.5,
+     542.4
+    ],
+    [
+     -575.8,
+     540.1
+    ],
+    [
+     -573.5,
+     554.5
+    ],
+    [
+     -588.3,
+     556.7
+    ],
+    [
+     -587.2,
+     564.4
+    ],
+    [
+     -572.3,
+     562.1
+    ],
+    [
+     -570.0,
+     577.2
+    ],
+    [
+     -584.8,
+     579.4
+    ],
+    [
+     -584.4,
+     582.0
+    ],
+    [
+     -569.3,
+     579.7
+    ],
+    [
+     -566.7,
+     597.1
+    ],
+    [
+     -584.4,
+     599.8
+    ],
+    [
+     -584.9,
+     596.3
+    ],
+    [
+     -603.8,
+     599.2
+    ],
+    [
+     -605.9,
+     585.4
+    ],
+    [
+     -587.9,
+     582.7
+    ],
+    [
+     -588.3,
+     580.2
+    ],
+    [
+     -597.5,
+     581.6
+    ],
+    [
+     -599.3,
+     569.6
+    ],
+    [
+     -604.3,
+     570.4
+    ],
+    [
+     -602.4,
+     582.3
+    ],
+    [
+     -619.9,
+     585.0
+    ],
+    [
+     -622.6,
+     567.7
+    ],
+    [
+     -602.7,
+     564.7
+    ],
+    [
+     -602.4,
+     566.5
+    ],
+    [
+     -590.7,
+     564.7
+    ],
+    [
+     -591.7,
+     558.0
+    ],
+    [
+     -601.0,
+     559.5
+    ],
+    [
+     -602.4,
+     550.0
+    ],
+    [
+     -606.6,
+     550.6
+    ],
+    [
+     -605.1,
+     560.1
+    ],
+    [
+     -622.8,
+     562.8
+    ],
+    [
+     -625.6,
+     544.6
+    ],
+    [
+     -594.5,
+     539.9
+    ],
+    [
+     -595.1,
+     536.3
+    ],
+    [
+     -610.5,
+     538.6
+    ]
+   ],
+   "ringWhy": "8 m north of the map: two independent witnesses agree, the drone panorama of August 2026 (-7.3 +- 2.1 m) and the height raster of 2023 (-10.1 m); 8 m is the most that stays clear of the private road (docs/research/towers-render.md, data/dossier/buildings.json)"
+  },
+  {
+   "name": "Tower 337 (NW)",
+   "osm": "way/820206337",
+   "height": 128.3,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "D (A mirrored)"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted"
+  },
+  {
+   "name": "Tower 334 (E middle)",
+   "osm": "way/820206334",
+   "height": 119.3,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "B"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted"
+  },
+  {
+   "name": "Tower 336 (W middle)",
+   "osm": "way/820206336",
+   "height": 127.9,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "B"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted"
+  },
+  {
+   "name": "Tower 339 (SE)",
+   "osm": "way/820206339",
+   "height": 120.9,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "A"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted"
+  },
+  {
+   "name": "Tower 338 (SW, second roof sign)",
+   "osm": "way/820206338",
+   "height": 126.6,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "D (A mirrored)"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted"
+  },
+  {
+   "name": "Tower 332 (S)",
+   "osm": "way/820206332",
+   "height": 124.6,
+   "roofY": 139.8,
+   "floors": 36,
+   "bays": {
+    "front_strips_per_block": 3,
+    "plan": "C"
+   },
+   "evidence": "measured",
+   "source": "roof deck y 138.2: ICESat-2 laser of 2021-02-04 on way 820206332; crown of the outer blocks 1.6 m higher, +-0.5 m: owner's picture 32 with its camera solved on 20 points, and again on the photo of July 2024 with the crown's overhang of 1 m counted (141.6 before, without it); inner blocks 142.6",
+   "floors_evidence": "counted",
+   "floors_source": "36 x 3.2 m from y 23 to the deck; published G+36; zones counted from the top on the photo from the junction",
+   "bays_evidence": "counted"
+  },
+  {
+   "name": "Club Luxe",
+   "osm": "way/820206333",
+   "height": 38.3,
+   "roofY": 53,
+   "floors": 6,
+   "bays": {
+    "front": 22,
+    "canopy_columns": 7
+   },
+   "evidence": "measured",
+   "source": "photo of July 2024 from the junction, camera solved on three towers, +-1 m: lower ends y 31.3, cornices 42 and 46.2, open frame on the roof 53 (raised bays 53.9); roofY is the top of that frame",
+   "bays_evidence": "counted",
+   "bays_source": "front photo, bay 3.95 m with two fins",
+   "floors_evidence": "estimated",
+   "floors_source": "glass joints; not published"
+  },
+  {
+   "name": "Sri Trivikrama Perumal temple",
+   "local": [
+    [
+     -735.6,
+     495.8
+    ],
+    [
+     -719.7,
+     494.0
+    ],
+    [
+     -717.1,
+     516.4
+    ],
+    [
+     -733.0,
+     518.2
+    ]
+   ],
+   "height": 10,
+   "roofY": 21.95,
+   "floors": 1,
+   "bays": {
+    "long_side": 5,
+    "short_side": 3
+   },
+   "evidence": "estimated",
+   "source": "one photo of July 2024 from the north-west, +-1.5 m; the height raster saw one block of 20 m (tower with finial about y 29)",
+   "outline": false,
+   "outline_note": "16.0 x 22.6 m from the aerial raster, not in OpenStreetMap"
+  }
+ ],
+ "facts": [
+  {
+   "what": "storey height",
+   "value": 3.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owners' listing, 10 ft 6 in; agrees with the laser and the frontal photo"
+  },
+  {
+   "what": "ground floor slab",
+   "value": 23,
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "frontal photo of 2022, +-0.3 m"
+  },
+  {
+   "what": "cornices, outer blocks",
+   "value": [
+    30,
+    21,
+    10,
+    4,
+    2
+   ],
+   "unit": "floor",
+   "evidence": "counted",
+   "source": "photo from the junction"
+  },
+  {
+   "what": "cornices, inner blocks",
+   "value": [
+    35,
+    30,
+    23,
+    12,
+    10,
+    6,
+    4,
+    2
+   ],
+   "unit": "floor",
+   "evidence": "counted",
+   "source": "photo from the junction, aerial 12"
+  },
+  {
+   "what": "gateways on Dallas Centre Road",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "aerial 09; places from the gates in OpenStreetMap"
+  },
+  {
+   "what": "gateway size",
+   "value": [
+    9.4,
+    4.8,
+    11.5
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "aerial 09 scaled with the bays of the tower behind, +-1 m"
+  },
+  {
+   "what": "roof signs",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "aerials 12 and 20; size 14.9 x 8 m scaled, +-1 m"
+  },
+  {
+   "what": "club canopy",
+   "value": [
+    33,
+    11
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "front photo with the bay as scale"
+  },
+  {
+   "what": "height of the plot wall",
+   "value": [
+    1.9,
+    2.6
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "people beside it on two photos"
+  },
+  {
+   "what": "wall on the south and west side",
+   "value": 2.3,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "no photo"
+  },
+  {
+   "what": "north and south ends of plan B, three sides of plan C",
+   "value": null,
+   "unit": "",
+   "evidence": "guess",
+   "source": "strips of the sister towers"
+  },
+  {
+   "what": "towers below y 23 on the west side",
+   "value": null,
+   "unit": "",
+   "evidence": "guess",
+   "source": "stone base goes on down to the ground"
+  },
+  {
+   "what": "club: top storey and roof frame stand back at the east end",
+   "value": 4.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's picture 24, by the bays, +-1.5 m"
+  },
+  {
+   "what": "club: lower wing on the south side of the east end",
+   "value": [
+    20.6,
+    2.2
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's picture 24, +-1.5 m; not on the map"
+  },
+  {
+   "what": "club: skylights on the canopy",
+   "value": 3,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 24"
+  },
+  {
+   "what": "club: cooling towers between the roof beams",
+   "value": 12,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "owner's pictures 10 and 24; the middle and west groups are half hidden"
+  },
+  {
+   "what": "pools behind the club",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 12; one of them on 24. Places +-3 m, outlines by eye"
+  },
+  {
+   "what": "green strip along the private road",
+   "value": 3.2,
+   "unit": "m wide",
+   "evidence": "estimated",
+   "source": "owner's picture 24, scaled with the 6 m road; its bend is the bend of the mapped road"
+  },
+  {
+   "what": "gardens between the towers: number and places of lawns, scroll squares, red paths",
+   "value": "laid out by eye",
+   "unit": "",
+   "evidence": "guess",
+   "source": "owner's pictures 12 and 32 show their kind, not their places; +-6 m"
+  },
+  {
+   "what": "crown of the inner blocks",
+   "value": 142.6,
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "owner's picture 32, camera solved on 20 points of plan B, rms 7 of 2044 pixels, +-0.5 m"
+  },
+  {
+   "what": "recesses of plan B, width of each",
+   "value": 10.3,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's picture 32, camera solved on 20 points of plan B, rms 7 of 2044 pixels; the map has 8.7 and 11.9 m, the picture shows them equal"
+  },
+  {
+   "what": "columns of an outer block's front of 18.5 m: bowed column, balconies, wide windows",
+   "value": [
+    [
+     1.5,
+     5.2
+    ],
+    [
+     6.5,
+     11.3
+    ],
+    [
+     12.5,
+     17.2
+    ]
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's picture 32, camera solved on 20 points of plan B, rms 7 of 2044 pixels, +-0.2 m"
+  },
+  {
+   "what": "columns of an inner block's front of 12.7 m: small bowed balconies, balconies, wide windows",
+   "value": [
+    [
+     1.1,
+     2.9
+    ],
+    [
+     3.9,
+     7.5
+    ],
+    [
+     8.5,
+     11.7
+    ]
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's picture 32, camera solved on 20 points of plan B, rms 7 of 2044 pixels, +-0.2 m"
+  },
+  {
+   "what": "wide window, small window, double window of a recess",
+   "value": [
+    [
+     2.6,
+     2.1
+    ],
+    [
+     1.15,
+     1.1
+    ],
+    [
+     1.7,
+     1.1
+    ]
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's picture 32, camera solved on 20 points of plan B, rms 7 of 2044 pixels, +-0.2 m"
+  },
+  {
+   "what": "solar tables, places on the roofs; share of closed balconies, curtains, things on balconies",
+   "value": null,
+   "unit": "",
+   "evidence": "guess",
+   "source": "kind and rough number from pictures 12, 26 and 32"
+  }
+ ],
+ "colours": {
+  "wall_eye": "#d9cdb3",
+  "stone_eye": "#d0ba98",
+  "trim_eye": "#b8926a",
+  "brown_strip_eye": "#6d3b2b",
+  "blue_spandrel_eye": "#7391a2"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/bhooja/Perspective_view_of_My_Home_Bhooja.jpg",
+   "ll": "17.434234,78.377878,197.7",
+   "alt": 2,
+   "evidence": "estimated",
+   "note": "junction with Dallas Centre Road; solved: x -555, z 374.2, eye y 21.3, fov 63.6"
+  },
+  {
+   "photo": "data/raw/photos/bhooja/Front_Elevation_of_Club_Luxe_from_My_Home_Twitza_road.jpg",
+   "ll": "17.433794,78.376861,173",
+   "alt": 1.7,
+   "evidence": "estimated",
+   "note": "front of the club"
+  },
+  {
+   "photo": "data/raw/photos/bhooja/Perspective_view_of_Bhooja_Clubhouse_from_My_Home_Twitza_road.jpg",
+   "ll": "17.433639,78.375592,88",
+   "alt": 1.7,
+   "evidence": "estimated",
+   "note": "club and wall from the west"
+  },
+  {
+   "photo": "data/raw/photos/bhooja/Sri_Trivikrama_Perumal_temple_in_Bhooja.jpg",
+   "ll": "17.433668,78.375892,133",
+   "alt": 2.5,
+   "evidence": "estimated",
+   "note": "temple"
+  },
+  {
+   "photo": "data/raw/photos/bhooja/Entrance_Gateway_of_My_Home_Bhooja_Block_J.jpg",
+   "ll": "17.433044,78.378030,262",
+   "alt": 1.7,
+   "evidence": "estimated",
+   "note": "canyon of the NE tower, frontal"
+  }
+ ],
+ "unknown": [
+  "south faces of the southern towers",
+  "true levels of the courts (terraced in reality, sloping here)",
+  "sports courts in the south-west corner (picture 20), not built",
+  "what the five blocks are that the height raster shows between the towers (v1bb8124b12, v42ed362db3, v62d58186c2, v65cc85a217, v582d992e8)",
+  "wall on the south and west side",
+  "numbers on the gateways"
+ ],
+ "iouGate_reason": "temple, canopy of the club and both gateways are not on the map, and the crowns stand 1.05 m over the walls on every side of 330 m of outline; the walls alone overlap the seven outlines by 0.94 to 0.99 (335 against its corrected outline 0.96)"
+}

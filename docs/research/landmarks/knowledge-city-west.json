@@ -1,0 +1,871 @@
+{
+ "id": "knowledge-city-west",
+ "osm": [
+  "way/558351785",
+  "way/558276571",
+  "way/793742588",
+  "way/1496345306"
+ ],
+ "yNote": "roofY is world y (m above 560 m asl). Heights of parts stand over their own ground, as in knowledge-city.json; the accuracy tool measures all of them from the ground at the landmark centre (y 20.3).",
+ "solidAbove": 35,
+ "solidNote": "Outlines are compared 35 m above the centre, that is above the cut rock (tops near y 52) and the low sheds, which are not in the mapped outlines. All four blocks have upright walls.",
+ "parts": [
+  {
+   "name": "Nova / Novartis",
+   "osm": "way/558351785",
+   "height": 47.0,
+   "floors": 12,
+   "bays": {
+    "NE_S_wing": 27
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "published G+11, 7 counted above trees"
+   },
+   "source": "photo knowledge-city/kartaview/kv3277305_0149..0167; Google Street View, April 2026, looked at 2026-12-24 (facts only)",
+   "roofY": 71.3,
+   "floorPitch": 3.97,
+   "by": "knowledge-city-west",
+   "soffitY": 36.4,
+   "note": ""
+  },
+  {
+   "name": "Orwell",
+   "osm": "way/558276571",
+   "height": 57.0,
+   "floors": 14,
+   "bays": {
+    "SE": "3 window columns between piers"
+   },
+   "evidence": {
+    "height": "estimated",
+    "floors": "published G+13"
+   },
+   "source": "photo knowledge-city/Knowledge_City_2.jpg; Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026 (facts only)",
+   "roofY": 85,
+   "floorPitch": 4.0,
+   "by": "knowledge-city-west",
+   "heads": {
+    "SE_canopy": [
+     [
+      -186.2,
+      640.1
+     ],
+     [
+      -159.5,
+      662.4
+     ],
+     [
+      -101.1,
+      591.9
+     ]
+    ],
+    "NW_canopy": [
+     [
+      -267.8,
+      609.4
+     ],
+     [
+      -225.6,
+      644.9
+     ]
+    ]
+   },
+   "tenantTower": [
+    [
+     -209.5,
+     625.9
+    ],
+    [
+     -204.3,
+     618.3
+    ]
+   ],
+   "sideSE": {
+    "from": "metres from the canopy S corner",
+    "length": 91.5,
+    "glassSetBack": [
+     [
+      3,
+      17.5
+     ],
+     [
+      77,
+      89
+     ]
+    ],
+    "darkSlot": [
+     17.5,
+     19.5
+    ],
+    "cream": [
+     19.5,
+     74.6
+    ],
+    "ribs": [
+     [
+      23,
+      24
+     ],
+     [
+      31,
+      32.2
+     ],
+     [
+      62.1,
+      63.4
+     ],
+     [
+      69.2,
+      70.3
+     ]
+    ],
+    "slotWindows": [
+     [
+      27.8,
+      28.9
+     ],
+     [
+      34.5,
+      35.7
+     ],
+     [
+      59,
+      60.3
+     ],
+     [
+      65.4,
+      67
+     ]
+    ],
+    "glassStrip": [
+     36.9,
+     39.1
+    ],
+    "wideWindows": [
+     [
+      44.2,
+      48.8
+     ],
+     [
+      55.2,
+      57.4
+     ]
+    ],
+    "fins": [
+     36.5,
+     58
+    ]
+   },
+   "note": "OpenStreetMap draws both south-west heads about 12 m too far out. Two independent sources agree: camera solve on Knowledge_City_2.jpg puts the S corner 11.5 m further in, the height raster 12 to 14 m. The model moves the heads and the step 12 m north-east (way nodes unchanged elsewhere). The campus file has one entry for the whole block: height 62 to the canopy (roofY 90) and glassTopY 85. It is split here as docs/ACCURACY.md asks for raised blocks: this entry is the glass block (85, 57 m over its plaza, both from the dossier), the canopy has its own ring below. No number or grade is new. The photo shows two double windows (4 panes) between piers, three only in the 7 m corner bay.",
+   "ring": [
+    [
+     -159.5,
+     662.4
+    ],
+    [
+     -101.2,
+     591.9
+    ],
+    [
+     -190.9,
+     515.6
+    ],
+    [
+     -267.8,
+     609.5
+    ],
+    [
+     -225.6,
+     644.9
+    ],
+    [
+     -203.0,
+     617.5
+    ],
+    [
+     -222.4,
+     601.0
+    ],
+    [
+     -190.1,
+     562.9
+    ],
+    [
+     -150.6,
+     596.5
+    ],
+    [
+     -186.2,
+     640.1
+    ]
+   ],
+   "ringWhy": "The map draws the whole block 15 to 19 m too far south-west. Source 1, street views of April 2026 (3 to 5 panoramas, rays meet within 0.3 m): canopy corners of both south-west ends and the east corner, and the tenant tower that ends at the step. Source 2, Open Buildings height raster 2023, corrected by its own bias on Novartis: north-east wall 16 to 19 m further out, west head 4 to 7 m inside an earlier photo-only fit, i.e. within 3 m of the street views. Court bottom: raster and the same shift, +-4 m, not seen. North-west and south-east lines as mapped. The model does NOT follow the ring at the north-east wall: the mapped lane way/1188050914 runs there, so the model stops 10 m short."
+  },
+  {
+   "name": "Orwell canopy over the west head",
+   "roof": true,
+   "local": [
+    [
+     -267.8,
+     609.4
+    ],
+    [
+     -225.6,
+     644.9
+    ],
+    [
+     -223.4,
+     642.3
+    ],
+    [
+     -265.6,
+     606.8
+    ]
+   ],
+   "height": 62.0,
+   "roofY": 90,
+   "floors": null,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "photo knowledge-city/Knowledge_City_2.jpg; Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0",
+   "note": "The solid slab along the south-west edge, 55 x 3.4 m, corners triangulated (dossier). Behind it the canopy is an open ring, sky shows between."
+  },
+  {
+   "name": "SW twin block (Microsoft, ServiceNow)",
+   "osm": "way/793742588",
+   "height": 80.0,
+   "floors": 19,
+   "bays": {
+    "SW": 28
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "estimated from pitch: G+18"
+   },
+   "source": "photo knowledge-city/Knowledge_City_2.jpg; Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026, looked at 2026-12-24 (facts only)",
+   "roofY": 98.6,
+   "by": "knowledge-city-west",
+   "signName": "ARGUS",
+   "floorPitch": 4.07,
+   "heads": {
+    "S": [
+     [
+      -325.6,
+      547.4
+     ],
+     [
+      -300.1,
+      569.0
+     ]
+    ],
+    "W": [
+     [
+      -380.9,
+      502.2
+     ],
+     [
+      -355.3,
+      523.7
+     ]
+    ]
+   },
+   "sideSW": {
+    "from": "metres from the W corner of the S wing",
+    "glass": [
+     [
+      0,
+      20
+     ],
+     [
+      23.2,
+      33.5
+     ]
+    ],
+    "paleStrip": [
+     20,
+     23.2
+    ],
+    "columns": [
+     16,
+     2,
+     10
+    ],
+    "gapSoffitY": 55,
+    "gapLedgeY": 52.8,
+    "gapY_Wwing": 72.6
+   },
+   "note": "Storey pitch 4.05 measured on the rectified photo, 18 storeys over a ground storey.",
+   "ring": [
+    [
+     -331.7,
+     442.8
+    ],
+    [
+     -380.9,
+     502.2
+    ],
+    [
+     -355.3,
+     523.7
+    ],
+    [
+     -327.3,
+     489.5
+    ],
+    [
+     -297.3,
+     514
+    ],
+    [
+     -325.6,
+     547.4
+    ],
+    [
+     -300.1,
+     569
+    ],
+    [
+     -250.3,
+     509.4
+    ]
+   ],
+   "ringWhy": "Only the two south-west ends are moved, 6 to 8 m inwards. Source 1: corners by street views of April 2026 solved together with the photo Knowledge_City_2 of 2020 (1 px rms). Source 2, Open Buildings height raster 2023, corrected by its own bias on Novartis: ends 3 to 6 m inside the map, so it confirms the direction, not the last 2 m. All other sides as mapped; the raster alone hints that the north-east wall stands 4 to 7 m further out as well, which one source does not prove."
+  },
+  {
+   "name": "New block",
+   "osm": "way/1496345306",
+   "height": 72.0,
+   "floors": 16,
+   "bays": {},
+   "evidence": {
+    "height": "measured from the flyover, +-3 m; raster agrees",
+    "floors": "guess"
+   },
+   "source": "Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026 (facts only)",
+   "roofY": 91,
+   "by": "knowledge-city-west",
+   "piersNE": {
+    "from": "metres from the N corner",
+    "wide": [
+     0,
+     6
+    ],
+    "narrow": [
+     12,
+     23,
+     34.5,
+     46.5
+    ]
+   },
+   "note": "Never photographed; facade in the model is a guess."
+  }
+ ],
+ "facts": [
+  {
+   "what": "Orwell white band",
+   "value": "#c9d3d6",
+   "unit": "sRGB",
+   "evidence": "estimated (sample #9aafb9 under dull sky)",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg"
+  },
+  {
+   "what": "site area",
+   "value": 30,
+   "unit": "acres",
+   "evidence": "published",
+   "source": "https://www.sattvagroup.com/commercial/sattva-knowledge-city/"
+  },
+  {
+   "what": "built-up area",
+   "value": 9700000.0,
+   "unit": "sq ft",
+   "evidence": "published",
+   "source": "https://www.sattvagroup.com/commercial/sattva-knowledge-city/"
+  },
+  {
+   "what": "Orwell storey pitch",
+   "value": 4.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell corner bay, SE side of the west head",
+   "value": 7.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell pier spacing",
+   "value": 4.85,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell panes between piers",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell sign letters KNOWLEDGE, height",
+   "value": 2.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell canopy top",
+   "value": 90,
+   "unit": "m world",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell S corner of the west head against OpenStreetMap, shift to NE",
+   "value": 11.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Twin block storey pitch",
+   "value": 4.05,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Twin block width of an SW end",
+   "value": 33.3,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Cut rock beside the lay-by, height",
+   "value": 17,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Distance of the rock foot from the lay-by axis",
+   "value": 5.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Orwell court structure and all sheds between the blocks: use and look",
+   "value": "guess",
+   "unit": "",
+   "evidence": "guess",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg, camera solved at (-173, 774), eye y 29.5, focal 1201 px of 1600, errors under 3 px"
+  },
+  {
+   "what": "Folded canopy over each court mouth, top over the paving",
+   "value": 10,
+   "unit": "m",
+   "evidence": "estimated (two pictures crossed, +-2 m)",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "what": "Orwell court walls and rear: plain white bands, full-height piers",
+   "value": 0,
+   "unit": "piers",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "what": "Orwell narrow head, SW face: white full-height piers",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "what": "Orwell narrow head: bay with two terraces that turn the SE corner, width on the SW face / on the SE face",
+   "value": [
+    12,
+    17
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "what": "Argus SE wall: dark strips from top to bottom in grey metal panels",
+   "value": 10,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "what": "Argus rear wall: open terraces, rows x columns, each side of the middle panels",
+   "value": [
+    3,
+    2
+   ],
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "what": "New block, SW front: cream stone in tiers three storeys high behind white ledges, storey pitch",
+   "value": 4.14,
+   "unit": "m",
+   "evidence": "measured; the model has 4.35 (15 storeys to y 89.4)",
+   "source": "owner's aerial pictures 01, 02 and 16, looked at for facts only; cameras solved, errors about 1 m"
+  },
+  {
+   "what": "New block, SE side: square window in a white frame, width x height, from the S corner",
+   "value": [
+    13,
+    13,
+    12
+   ],
+   "unit": "m",
+   "evidence": "measured, +-1",
+   "source": "owner's aerial pictures 01, 02 and 16, looked at for facts only; cameras solved, errors about 1 m"
+  },
+  {
+   "what": "New block, NE side: grey piers",
+   "value": 8,
+   "unit": "",
+   "evidence": "counted, two of them 6.5 m wide",
+   "source": "owner's aerial pictures 01, 02 and 16, looked at for facts only; cameras solved, errors about 1 m"
+  },
+  {
+   "what": "Blocks against OpenStreetMap, seen too far west in the pictures: Nova 9-14, new block 19, Octave 12-17, JPMorgan 13-23",
+   "value": 19,
+   "unit": "m",
+   "evidence": "one source only (the height raster agrees for the direction, not the distance), therefore not applied",
+   "source": "owner's aerial pictures 01, 02 and 16, looked at for facts only; cameras solved, errors about 1 m"
+  },
+  {
+   "what": "Raised garden between Argus and Orwell (map block g-274_576, raster 11.9 m with its trees): paved deck with two circles and planted edges, white wall to the road, dark louvres towards Argus",
+   "value": 5.6,
+   "unit": "m above the ground at its lowest corner",
+   "evidence": "estimated, +-1.5 m; louvres, circles' size and what lies under the deck are guesses",
+   "source": "owner's aerial picture data/raw/apple/26.png, looked at for facts only (docs/research/apple-views.md); camera solved, rms 10 px, errors about 1 m"
+  },
+  {
+   "what": "Orwell's ground floor towards the road: white frame with four tall dark-barred openings, metres from the west corner 9.4-16.6, 19.7-28.3, 31.5-40.2, 42.8-50.4",
+   "value": 4,
+   "unit": "openings",
+   "evidence": "counted; edges +-1 m; bars inside are a guess",
+   "source": "owner's aerial picture data/raw/apple/26.png, looked at for facts only (docs/research/apple-views.md); camera solved, rms 10 px, errors about 1 m"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0159_x46_z360.jpg",
+   "ll": "17.434763,78.383433,308.4",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 4.1,
+   "roll": -0.2,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0161_x26_z344.jpg",
+   "ll": "17.434895,78.383247,308.4",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 3.3,
+   "roll": -0.0,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0163_x6_z330.jpg",
+   "ll": "17.435034,78.383051,309.2",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 3.4,
+   "roll": 0.1,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0165_x-15_z314.jpg",
+   "ll": "17.435173,78.382861,308.6",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 4.2,
+   "roll": -0.5,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0167_x-35_z299.jpg",
+   "ll": "17.435303,78.382671,308.3",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 4.2,
+   "roll": -0.1,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/Knowledge_City_2.jpg",
+   "ll": "17.430650,78.381450,310",
+   "alt": 1.6,
+   "fov": 56.5,
+   "pitch": 8.2,
+   "roll": -0.2,
+   "evidence": "estimated, position +-30 m (the GPS tag in the file is wrong)",
+   "shows": "Orwell and SW twin block from the rock lay-by, July 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/Knowledge_City_2.jpg",
+   "ll": "17.431059,78.381419,308.0",
+   "alt": 1.6,
+   "fov": 53.3,
+   "pitch": 8.5,
+   "roll": 0.3,
+   "evidence": "measured (pose solve on 20 building corners)",
+   "shows": "Orwell, twin block, cut rock and lay-by, July 2020. The real eye was at y 29.5; the game ground is some metres higher here, so the buildings look that much lower",
+   "note": "Solved together with the street-view corners of Orwell and Argus, 1 px rms. The photo is of July 2020: food carts, danger board and roof lattice are gone since; a hoarding stands there."
+  }
+ ],
+ "unknown": [
+  "courtyard and north-west faces of all blocks",
+  "new block: everything but outline and height",
+  "what the small buildings between the blocks are",
+  "rear gates, wall and railing from near",
+  "night look",
+  "changes since July 2020 on Knowledge City Road"
+ ],
+ "road": {
+  "what": "Knowledge City Road before the campus, for the ground bake. Numbers read by eye from street views (looked at only, nothing stored or traced), camera height taken as 2.1 to 2.3 m, camera place as published.",
+  "frame": "x = -389 + 0.77019 s + 0.63781 c, z = 556 + 0.63781 s - 0.77019 c; s runs south-east along the road, c into the campus",
+  "grade": "estimated",
+  "error": "campus edge 0.6 m, median 0.8 m, far side 1 m (one view)",
+  "campusSide": [
+   {
+    "s": -160,
+    "median": 3.7,
+    "edge": 17.0,
+    "medianXZ": [
+     -509.9,
+     451.1
+    ],
+    "edgeXZ": [
+     -501.4,
+     440.9
+    ],
+    "width": 13.3
+   },
+   {
+    "s": -62,
+    "median": -0.5,
+    "edge": 14.2,
+    "medianXZ": [
+     -437.1,
+     516.8
+    ],
+    "edgeXZ": [
+     -427.7,
+     505.5
+    ],
+    "width": 14.7
+   },
+   {
+    "s": 60,
+    "median": -1.8,
+    "edge": 12.8,
+    "medianXZ": [
+     -343.9,
+     595.7
+    ],
+    "edgeXZ": [
+     -334.6,
+     584.4
+    ],
+    "width": 14.6
+   },
+   {
+    "s": 170,
+    "median": -2.9,
+    "edge": 12.4,
+    "medianXZ": [
+     -259.9,
+     666.7
+    ],
+    "edgeXZ": [
+     -250.2,
+     654.9
+    ],
+    "width": 15.3
+   },
+   {
+    "s": 259,
+    "median": -3.2,
+    "edge": null,
+    "medianXZ": [
+     -191.6,
+     723.7
+    ]
+   },
+   {
+    "s": 318,
+    "median": -4.4,
+    "edge": 10.3,
+    "medianXZ": [
+     -146.9,
+     762.2
+    ],
+    "edgeXZ": [
+     -137.5,
+     750.9
+    ],
+    "width": 14.7
+   },
+   {
+    "s": 509,
+    "median": -5.3,
+    "edge": 8.0,
+    "medianXZ": [
+     -0.4,
+     884.7
+    ],
+    "edgeXZ": [
+     8.1,
+     874.5
+    ],
+    "width": 13.3
+   }
+  ],
+  "ends": "No taper between s -160 (T-Works junction, opening of the median begins at s -165) and s 509: 13.3 to 15.3 m all along, turned about 0.6 degrees against the frame. Median open for the junction at gate 8 from s 259 to about 275; it goes on in the same width before Gowra Palladium. Beyond s 509 not measured.",
+  "lanes": "Three driven lanes each way of 3.4 to 4 m and an outer strip of 3 to 3.4 m used for parking (cars, autos, vans, staff buses at s 168 to 230, 320 and 509; kept free at the gates by cones). Markings worn: yellow dashes with studs between the lanes, a solid yellow line 0.5 m from the edge at s 50 to 230, 3.2 m from the edge (as border of the parking strip) at s 509. Rumble bars across at s -150 and s 312. No bay marks, no lay-by.",
+  "views": [
+   {
+    "at": "17.4334079,78.3789547",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4330051,78.3794323",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4327633,78.3797301",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4326429,78.3798746",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4324619,78.3800945",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4322895,78.3803109",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4320524,78.3805982",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4318026,78.3808634",
+    "date": "Apr 2026"
+   },
+   {
+    "at": "17.4316935,78.3810283",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4315183,78.3812507",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4311697,78.3816972",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4300679,78.3830035",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4339008,78.3783903",
+    "date": "Oct 2026"
+   },
+   {
+    "at": "17.4319464,78.3805031",
+    "date": "Apr 2026, far carriageway"
+   }
+  ],
+  "independent": {
+   "openstreetmap": "Edge of the Sattva plot (way 551147907) at c 12.7 to 13.2, edge of the scrub opposite (way 122796939) at c -21.1 and -21.2 at its corners s -4 and s 239: 34 m free. Measured in the views: 35 m from carriageway edge 12.8 to hoarding -22.2.",
+   "canopyHeight": "data/raw/chm (1 m canopy raster): nothing growing between c -22 and 16 for s 20 to 80, a strip of plants from c 17 with its peak at c 20 to 22: the hedge behind the footpath.",
+   "photo": "Knowledge_City_2.jpg (July 2020, camera solved from the buildings): the median wall is 10.0 to 10.6 px high; at 0.95 m that puts its south-west face at c -5 +-2.",
+   "against": "The two centre lines in OpenStreetMap lie at c 0 and -14, 14 m apart; the views give 5.5 and -11, 17 m apart. The free width is therefore confirmed by a second source, the place of the median only by the photo, +-2 m."
+  }
+ },
+ "notBuilt": [
+  {
+   "id": "v978d49f1d5",
+   "at": [
+    -335,
+    551
+   ],
+   "rasterHeight": 50.2,
+   "why": "No building stands here. It is the mouth of Argus' court: a folded steel canopy about 10 m high, a garden and paving. Both aerial pictures show it from two sides, and a block of 50 m would hide half of the west wing's court wall. The height raster smears between the two 80 m wings, 30 m apart.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "id": "g-332_522",
+   "at": [
+    -332,
+    521
+   ],
+   "rasterHeight": 12.6,
+   "why": "Same smear in Argus' court; the canopy covers its south-west part.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "id": "g-198_618",
+   "at": [
+    -198,
+    618
+   ],
+   "rasterHeight": 23,
+   "why": "Same smear in Orwell's court; a folded canopy about 10 m high winds through it.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/01.png and 02.png, looked at for facts only (docs/research/apple-views.md); camera solved, errors about 1 m"
+  },
+  {
+   "id": "v64a4ce2126",
+   "at": [
+    -242,
+    417.5
+   ],
+   "rasterHeight": 28.2,
+   "why": "No tower stands before the north-east side of the new block: picture 16 shows that side free from the roof to the ground. Edge of the block's own smear.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures 01, 02 and 16, looked at for facts only; cameras solved, errors about 1 m"
+  },
+  {
+   "id": "vea9fb66a72",
+   "at": [
+    -276,
+    592
+   ],
+   "rasterHeight": 11.5,
+   "why": "No building: trees of the raised garden between Argus and Orwell.",
+   "evidence": "seen",
+   "source": "owner's aerial picture data/raw/apple/26.png, looked at for facts only (docs/research/apple-views.md); camera solved, rms 10 px, errors about 1 m"
+  }
+ ]
+}

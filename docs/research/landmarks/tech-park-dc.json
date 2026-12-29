@@ -1,0 +1,214 @@
+{
+ "id": "tech-park-dc",
+ "osm": [],
+ "iouGate": 0.9,
+ "solidAbove": 9.5,
+ "solidAboveWhy": "canopy, guard house, cabin, yard walls and yard machines stand outside the building outline",
+ "parts": [
+  {
+   "name": "Data centre",
+   "ring": [
+    [
+     92.3,
+     345.4
+    ],
+    [
+     171.8,
+     407.9
+    ],
+    [
+     180.2,
+     397.3
+    ],
+    [
+     161.3,
+     382.5
+    ],
+    [
+     175.1,
+     365.0
+    ],
+    [
+     191.1,
+     377.6
+    ],
+    [
+     202.3,
+     363.4
+    ],
+    [
+     125.5,
+     303.1
+    ]
+   ],
+   "ringWhy": "No open map has this building (it was built in 2025 and 2026). Corners were measured in four aerial pictures whose cameras were solved together from readings of 30 corners, 14 of them roof corners of Octave, JPMorgan and Block A with known outlines (errors 0.5 to 5 pixels, 1 to 1.5 m on the ground); a second solve made separately for the plot next door agrees within 1 m on the tower and within 2 m on the road corner. The front lies in line with Block A's road front, 17 m of lane between them.",
+   "height": 48.9,
+   "roofY": 79.2,
+   "floors": 7,
+   "floorPitch": 7.0,
+   "bays": {
+    "road front, glass panes": [
+     9,
+     30,
+     34
+    ]
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "counted",
+    "bays": "estimated"
+   },
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m"
+  },
+  {
+   "name": "Grey tower",
+   "roof": true,
+   "local": [
+    [
+     175.4,
+     365.2
+    ],
+    [
+     191.1,
+     377.6
+    ],
+    [
+     202.3,
+     363.4
+    ],
+    [
+     186.5,
+     351.1
+    ]
+   ],
+   "height": 42.1,
+   "roofY": 72.4,
+   "evidence": {
+    "height": "measured"
+   },
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m"
+  },
+  {
+   "name": "Steel deck with coolers above the roof",
+   "roof": true,
+   "local": [
+    [
+     98.1,
+     340.8
+    ],
+    [
+     157.3,
+     387.3
+    ],
+    [
+     171.1,
+     369.7
+    ],
+    [
+     157.0,
+     358.6
+    ],
+    [
+     166.5,
+     346.5
+    ],
+    [
+     121.5,
+     311.1
+    ]
+   ],
+   "height": 53.9,
+   "roofY": 84.2,
+   "evidence": {
+    "height": "measured"
+   },
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m; the deck stands on open braced posts, the photo of 21 August 2026 shows daylight under it"
+  }
+ ],
+ "facts": [
+  {
+   "what": "length of the road front",
+   "value": 101.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m"
+  },
+  {
+   "what": "depth of the front block at the south-east end",
+   "value": 13.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m"
+  },
+  {
+   "what": "storey height",
+   "value": 7.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "window openings of the tan strip and ledges in picture 07; seven storeys from y 30.3 to 79.2"
+  },
+  {
+   "what": "top of the grey base",
+   "value": 36.4,
+   "unit": "world y",
+   "evidence": "measured",
+   "source": "35.2 to 36.4 in picture 07"
+  },
+  {
+   "what": "steel deck above the roof",
+   "value": 84.2,
+   "unit": "world y",
+   "evidence": "measured",
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m"
+  },
+  {
+   "what": "tops of the two flue frames",
+   "value": [
+    90.5,
+    91
+   ],
+   "unit": "world y",
+   "evidence": "measured",
+   "source": "four aerial pictures of 2026 (docs/research/apple-views.md, 01, 02, 07, 16; looked at for facts only), cameras solved together, error 1 to 1.5 m"
+  },
+  {
+   "what": "south-east end clad in tan panels without openings",
+   "value": "yes",
+   "unit": "",
+   "evidence": "seen",
+   "source": "data/raw/photos/mindspace-south/aerial_2026_08_21_full.jpg, 21 August 2026; the aerial map picture is older and shows it unfinished"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "from the road, west corner",
+   "photo": "",
+   "ll": "17.434537,78.384104,75",
+   "alt": 1.65,
+   "fov": 65
+  },
+  {
+   "name": "from the blue tube bridge side",
+   "photo": "",
+   "ll": "17.434022,78.384706,345",
+   "alt": 1.65,
+   "fov": 65
+  },
+  {
+   "name": "aerial 07",
+   "photo": "data/raw/apple/07.png",
+   "ll": "17.430851,78.386028,344",
+   "alt": 216,
+   "fov": 33,
+   "pitch": -26
+  }
+ ],
+ "unknown": [
+  "name on the building and tenant",
+  "north-west end towards Block A",
+  "whether the slot in the front stays open",
+  "how many coolers stand on the deck by now",
+  "night lighting",
+  "what the machines in the yard are"
+ ]
+}

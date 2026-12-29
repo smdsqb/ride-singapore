@@ -1,0 +1,27 @@
+name: The game does not work
+description: It does not start, crashes, is slow, or does something it should not.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: how
+    attributes:
+      label: How can we make it happen?
+      description: Where you were, what you pressed, and how often it happens.
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: MacBook Air M2, macOS 27, Chrome 150
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Messages from the browser console
+      description: On a computer, F12 or Option-Command-J in Chrome, then "Console".
+      render: text

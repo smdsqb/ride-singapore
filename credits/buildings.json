@@ -1,0 +1,35 @@
+[
+ {
+  "title": "OpenStreetMap: building outlines, names, storeys, roads, land use around HITEC City",
+  "author": "OpenStreetMap contributors",
+  "source": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL 1.0",
+  "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "changes": "Projected to local metres, cleaned, cut at carriageways, merged with other sources; the derived database is in public/world"
+ },
+ {
+  "title": "Overture Maps buildings 2026-12-16.0: Google Open Buildings v3 outlines",
+  "author": "Google, via Overture Maps Foundation",
+  "source": "https://docs.overturemaps.org/attribution/",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Used only where OpenStreetMap has no outline; overlaps cut"
+ },
+ {
+  "title": "Overture Maps buildings 2026-12-16.0: Microsoft ML building footprints",
+  "author": "Microsoft, via Overture Maps Foundation",
+  "source": "https://docs.overturemaps.org/attribution/",
+  "licence": "ODbL 1.0",
+  "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "changes": "Used only where OpenStreetMap has no outline; overlaps cut"
+ },
+ {
+  "title": "Overture Maps places 2026-12-16.0: positions and trades of shops",
+  "author": "Overture Maps Foundation and its contributors",
+  "source": "https://docs.overturemaps.org/attribution/",
+  "licence": "CDLA Permissive 2.0",
+  "licenceUrl": "https://cdla.dev/permissive-2-0/",
+  "changes": "Only position and kind of trade are used; names are invented",
+  "open": "This licence is not on the list in CLAUDE.md. It is a permissive data licence; waiting for the owner's yes or no. To take it out: rerun pipeline/bake_buildings.py without the places file."
+ }
+]

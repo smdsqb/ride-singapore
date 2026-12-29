@@ -1,0 +1,64 @@
+{
+ "id": "sarath-south",
+ "osm": [
+  "way/356225670"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Aditya Eternia",
+   "height": 47.5,
+   "roofY": 87.1,
+   "floors": 14,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m): eaves at y 85 to 92; storeys counted on the south front. The height raster gives only 35 m"
+  },
+  {
+   "name": "Signature Towers",
+   "osm": "way/356225670",
+   "height": 51.4,
+   "roofY": 92.3,
+   "floors": 13,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m): ledges at y 51, 64, 79, top edge 96, +-4 m. The height raster gives only 35 m"
+  },
+  {
+   "name": "Bare concrete house",
+   "height": 13,
+   "roofY": 51.3,
+   "floors": 3,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m): three storeys on the picture side; storey height 3.9 m is a guess"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Aditya Eternia, front to the road",
+   "value": 62.2,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m)"
+  },
+  {
+   "what": "Aditya Eternia, white domes",
+   "value": 3,
+   "unit": "pieces",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m)"
+  },
+  {
+   "what": "Signature Towers, blocks with a set-back",
+   "value": 3,
+   "unit": "pieces",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m)"
+  },
+  {
+   "what": "width of the flyover between its walls",
+   "value": 20.6,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/37.png and 38.png, looked at for facts only (docs/research/apple-views.md), camera of 38 solved from the mapped tower, the mall's corner and the raster outlines (residuals 1 to 4 m): four places, 19.9 to 21.7 m; decks.json has 17.5 and 11.5"
+  }
+ ]
+}

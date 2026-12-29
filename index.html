@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1a1d21">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Ride Singapore</title>
+<meta name="description" content="Ride a bicycle, a scooter or a motorbike around Marina Bay, the Downtown Core, Gardens by the Bay and the Singapore River, in your browser.">
+<link rel="preload" href="/assets/ui/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/ui/anek-telugu.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* The type's own ascent and descent leave its letters high in the line; these put the capitals in the middle. */
+@font-face { font-family: Anek; src: url(/assets/ui/anek-latin.woff2) format("woff2"); font-weight: 400 700; font-stretch: 75% 125%; font-display: swap; ascent-override: 102%; descent-override: 38%; line-gap-override: 0%; }
+@font-face { font-family: "Anek Te"; src: url(/assets/ui/anek-telugu.woff2) format("woff2"); font-weight: 400 700; font-display: swap; ascent-override: 102%; descent-override: 38%; line-gap-override: 0%; unicode-range: U+0C00-0C7F, U+200C-200D, U+25CC, U+0964-0965; }
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: #1a1d21; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; touch-action: pan-x pan-y; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+/* The opening: the real city, small. The script below draws it in a worker with its own WebGL, so it keeps moving while the game compiles. */
+#cover { position: fixed; inset: 0; z-index: 10; overflow: hidden; color: #f4f5f7; font: 500 15px/1.45 Anek, "Anek Te", system-ui, sans-serif; background: #1a1d21; transition: opacity .35s linear; }
+#cover canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .35s linear; }
+#cover canvas.on { opacity: 1; }
+#cover .shade { position: absolute; inset: 0; background: radial-gradient(120% 105% at 0% 100%, rgba(16, 18, 22, .86) 0%, rgba(16, 18, 22, .62) 30%, rgba(16, 18, 22, 0) 62%); transition: opacity .25s; }
+#cover .words { position: absolute; left: max(clamp(24px, 4vw, 64px), env(safe-area-inset-left) + 20px); bottom: calc(clamp(28px, 5.5vh, 56px) + env(safe-area-inset-bottom)); width: min(23rem, calc(100vw - 48px)); transition: opacity .2s; }
+#cover h1 { margin: 0; font-weight: 600; font-size: clamp(1.7rem, 2.3vw, 2.15rem); line-height: 1.15; letter-spacing: -.01em; }
+#cover .help { margin: .35rem 0 0; color: rgba(244, 245, 247, .68); }
+#cover .load { display: flex; justify-content: space-between; gap: 1rem; margin: 1.5rem 0 .55rem; font-feature-settings: "tnum"; }
+#cover-pct { color: rgba(244, 245, 247, .68); }
+#cover .line { height: 2px; margin: 0; overflow: hidden; border-radius: 1px; background: rgba(244, 245, 247, .2); }
+#cover .line i { display: block; height: 100%; background: #f2b84b; transform: translateX(-100%); transition: transform .28s cubic-bezier(.2, .7, .3, 1); }
+#cover.failed .line, #cover.failed .help, #cover.failed #cover-pct { visibility: hidden; }
+#cover.gone { opacity: 0; pointer-events: none; }
+#cover.gone .shade, #cover.gone .words { opacity: 0; }
+@media (max-aspect-ratio: 1/1) { #cover .shade { background: linear-gradient(0deg, rgba(16, 18, 22, .88) 12%, rgba(16, 18, 22, .5) 30%, rgba(16, 18, 22, 0) 48%); } }
+@media (prefers-reduced-motion: reduce) { #cover .line i { transition: none; } }
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Street view of the ride"></canvas>
+<div id="ui"></div>
+<div id="cover">
+  <canvas aria-hidden="true"></canvas>
+  <div class="shade"></div>
+  <div class="words">
+    <h1>Ride Singapore</h1>
+    <p class="help"></p>
+    <div class="load"><span id="cover-text">Loading</span><span id="cover-pct" aria-hidden="true">0%</span></div>
+    <p class="line" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></p>
+  </div>
+</div>
+<script>
+// The opening. Data: tools/intro-map.mjs (real footprints, heights, roads, water). Everything that moves is a compositor transition or runs in the worker.
+(() => {
+  const $ = (q, e = document) => e.querySelector(q), cover = $('#cover'), text = $('#cover-text'), pct = $('#cover-pct'), kerb = $('.line', cover), bar = $('i', kerb), map = $('canvas', cover)
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, touch = matchMedia('(pointer: coarse)').matches
+  $('.help', cover).textContent = touch ? (Math.min(innerWidth, innerHeight) < 600 ? 'Hold a thumb anywhere to ride. Slide to steer, pull down to brake.' : 'Left thumb steers. Right thumb rides and brakes.') : 'W to ride, A and D to steer, S to brake. M opens the map.'
+  // Where the ride begins: ?ll=lat,lon,heading or the same start as src/core/main.ts.
+  const params = new URLSearchParams(location.search), miyapur = params.get('district') === 'miyapur'
+  if (miyapur) {
+    document.title = 'Ride Singapore · Miyapur'
+    $('h1', cover).textContent = 'Miyapur · మియాపూర్'
+    $('.help', cover).textContent += ' This area is in beta: not every building is checked yet.'
+  }
+  let again; try { again = JSON.parse(sessionStorage.getItem(miyapur ? 'hyd.again.miyapur' : 'hyd.again') || '{}').ll } catch {} // after a loss (src/core/rescue.ts) it goes on where it was
+  const launch = !miyapur
+    ? params.get('ll') || again || '17.4357,78.382439,126'
+    : params.get('ll') || again || '17.493718,78.367953,265'
+  const q = launch.split(',').map(Number), at = { x: (q[1] - (miyapur ? 78.362 : 78.383)) * 106212, z: -(q[0] - (miyapur ? 17.495 : 17.438)) * 110668, h: q[2] || 0 }
+  const view = () => ({ w: innerWidth, h: innerHeight, d: Math.min(devicePixelRatio || 1, touch ? 1.25 : 1.5) })
+
+  function painter(post) {
+    let g, cv, v, at, still, live = true, want = 0, e = 0, t0 = 0, last = 0, end = 0, drawn = 0, P = {}, B = {}, eyeY = 0, from
+    const S = [-.66, .56, .5], U = `#version 300 es
+precision highp float; precision highp int; uniform mat4 M; uniform vec3 E, S; uniform vec4 A; `, F = `in vec3 w; out vec4 o; const vec3 haze = vec3(.80, .845, .865);
+vec4 air(vec3 c, float a) { return vec4(mix(c, haze, smoothstep(900., 2650., distance(w, E))), a); } `
+    const prog = (vs, fs) => { const p = g.createProgram(); for (const [k, s] of [[g.VERTEX_SHADER, U + 'out vec3 w; ' + vs], [g.FRAGMENT_SHADER, U + F + fs]]) { const h = g.createShader(k); g.shaderSource(h, s); g.compileShader(h); g.attachShader(p, h) } g.linkProgram(p); if (!g.getProgramParameter(p, g.LINK_STATUS)) throw new Error('intro: ' + g.getAttachedShaders(p).map(s => g.getShaderInfoLog(s)).join()); const u = {}; for (const n of ['M', 'E', 'S', 'A']) u[n] = g.getUniformLocation(p, n); return { p, u } }
+    const vao = (data, atts, stride) => { const a = g.createVertexArray(); g.bindVertexArray(a); g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, data, g.STATIC_DRAW); for (const [i, n, type, off] of atts) { g.enableVertexAttribArray(i); g.vertexAttribPointer(i, n, type, false, stride, off) } return { a, n: data.byteLength / stride } }
+    const cross = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])
+    const ears = p => { const r = [], l = p.map((_, i) => i); let miss = 0; while (l.length > 3 && miss < l.length) { const n = l.length, a = p[l[n - 1]], b = p[l[0]], c = p[l[1]]; if (cross(a, b, c) > 0 && !l.some(j => { const q = p[j]; return q !== a && q !== b && q !== c && cross(a, b, q) >= 0 && cross(b, c, q) >= 0 && cross(c, a, q) >= 0 })) { r.push(l[n - 1], l[0], l[1]); l.shift(); miss = 0 } else miss++; l.push(l.shift()) } if (l.length === 3) r.push(...l); return r }
+    const read = buf => {
+      const b = new Uint8Array(buf); let i = 0, lx = 0, lz = 0; const n = () => { let r = 0, m = 1, c; do { c = b[i++]; r += (c & 127) * m; m *= 128 } while (c > 127); return r % 2 ? -(r + 1) / 2 : r / 2 }, pt = () => { lx += n(); lz += n(); return [lx / 2, lz / 2] }
+      const nx = n(), nz = n(), x0 = n(), z0 = n(), s = n(), hs = new Float32Array(nx * nz); let l = 0; for (let k = 0; k < hs.length; k++) hs[k] = (l += n()) / 2
+      const H = (x, z) => { const a = Math.max(0, Math.min(nx - 2, (x - x0) / s)), c = Math.max(0, Math.min(nz - 2, (z - z0) / s)), i = a | 0, j = c | 0, f = a - i, h = c - j, o = j * nx + i; return (hs[o] * (1 - f) + hs[o + 1] * f) * (1 - h) + (hs[o + nx] * (1 - f) + hs[o + nx + 1] * f) * h }
+      eyeY = H(at.x, at.z); const gr = [], V = (i, j) => { const o = j * nx + i, dx = (hs[Math.min(o + 1, nx * nz - 1)] - hs[Math.max(o - 1, 0)]) / (2 * s), dz = (hs[Math.min(o + nx, nx * nz - 1)] - hs[Math.max(o - nx, 0)]) / (2 * s); gr.push(x0 + i * s, hs[o], z0 + j * s, (-dx * S[0] + S[1] - dz * S[2]) / Math.hypot(dx, 1, dz)) }
+      for (let j = 0; j < nz - 1; j++) for (let i = 0; i < nx - 1; i++) { V(i, j); V(i + 1, j); V(i, j + 1); V(i + 1, j); V(i + 1, j + 1); V(i, j + 1) }
+      B.ground = vao(new Float32Array(gr), [[0, 4, g.FLOAT, 0]], 16)
+      const wa = []; for (let k = n(); k > 0; k--) { const y = n() / 2, p = []; for (let c = n(); c > 0; c--) p.push(pt()); let ar = 0; p.forEach((a, i) => { const b = p[(i + 1) % p.length]; ar += a[0] * b[1] - b[0] * a[1] }); if (ar < 0) p.reverse(); for (const i of ears(p)) wa.push(p[i][0], y, p[i][1], 2) } B.water = vao(new Float32Array(wa), [[0, 4, g.FLOAT, 0]], 16)
+      const ro = []; let ly = 0; for (let k = n(); k > 0; k--) { const w = n() / 4, up = n(), p = []; for (let c = n(); c > 0; c--) { const a = pt(); ly += n(); p.push([a[0], ly / 2 + .4, a[1]]) } let q = null; p.forEach((a, i) => { const b = p[Math.max(0, i - 1)], c = p[Math.min(p.length - 1, i + 1)], dx = c[0] - b[0], dz = c[2] - b[2], l = Math.hypot(dx, dz) || 1, ox = -dz / l * w, oz = dx / l * w, L = [a[0] - ox, a[1], a[2] - oz, 3 + up], R = [a[0] + ox, a[1], a[2] + oz, 3 + up]; if (q) ro.push(...q[0], ...q[1], ...L, ...q[1], ...R, ...L); q = [L, R] }) } B.road = vao(new Float32Array(ro), [[0, 4, g.FLOAT, 0]], 16)
+      let cap = 1 << 16, dv = new DataView(new ArrayBuffer(cap * 16)), m = 0; const put = (x, y, z, h, nx, nz, up, kind, d, r) => { if (m === cap) { const o = dv; cap *= 2; dv = new DataView(new ArrayBuffer(cap * 16)); new Uint8Array(dv.buffer).set(new Uint8Array(o.buffer)) } const o = m++ * 16; dv.setInt16(o, x * 2, true); dv.setInt16(o + 2, y * 2, true); dv.setInt16(o + 4, z * 2, true); dv.setInt16(o + 6, h * 2, true); dv.setInt8(o + 8, nx * 100); dv.setInt8(o + 9, nz * 100); dv.setInt8(o + 10, up); dv.setInt8(o + 11, kind); dv.setUint16(o + 12, d, true); dv.setUint16(o + 14, r, true) }
+      for (let k = n(); k > 0; k--) { const c = n(), kind = n(), y = n() / 2, h = n() / 2, p = []; for (let i = 0; i < c; i++) p.push(pt()); const d = Math.min(6e4, Math.hypot(p[0][0] - at.x, p[0][1] - at.z)), r = (k * 7919) % 1000
+        for (let i = 0; i < c; i++) { const a = p[i], b = p[(i + 1) % c], dx = b[0] - a[0], dz = b[1] - a[1], l = Math.hypot(dx, dz) || 1, nx = dz / l, nz = -dx / l; for (const [q, t] of [[a, 0], [b, 0], [a, h], [b, 0], [b, h], [a, h]]) put(q[0], y, q[1], t, nx, nz, 0, kind, d, r) }
+        for (const i of ears(p)) put(p[i][0], y, p[i][1], h, 0, 0, 1, kind, d, r) }
+      B.house = vao(new Uint8Array(dv.buffer, 0, m * 16), [[0, 4, g.SHORT, 0], [1, 4, g.BYTE, 8], [2, 2, g.UNSIGNED_SHORT, 12]], 16)
+    }
+    const make = () => {
+      g = cv.getContext('webgl2', { antialias: true, stencil: true, alpha: false, powerPreference: 'high-performance' }); if (!g) return false
+      // A = the ride's start x, z, then how far from it the roads and the buildings have come (metres)
+      P.flat = prog(`layout(location=0) in vec4 a; out float k; void main() { w = a.xyz; k = a.w; gl_Position = M * vec4(w, 1.); }`, `in float k; void main() { float d = distance(w.xz, A.xy); if (k < 1.5) { o = air(vec3(.585, .60, .455) * (.42 + .78 * k), 1.); return; } if (k < 2.5) { o = air(vec3(.27, .47, .50), 1.); return; } float s = smoothstep(A.z, A.z - 160., d); if (s < .02) discard; o = air(k > 3.5 ? vec3(.60, .60, .585) : vec3(.415, .42, .43), s); }`)
+      const grow = `layout(location=0) in vec4 a; layout(location=1) in vec4 n; layout(location=2) in vec2 r; float up() { float q = clamp((A.w - r.x - r.y * .16) / 380., 0., 1.); return 1. - pow(1. - q, 3.); } `
+      P.shade = prog(grow + `void main() { float h = a.w * .5 * up(); w = vec3(a.x * .5, a.y * .5 + .3, a.z * .5); w.xz -= S.xz / S.y * h; gl_Position = M * vec4(w, 1.); }`, `void main() { o = vec4(.12, .16, .22, .36 * (1. - smoothstep(900., 2500., distance(w, E)))); }`)
+      P.house = prog(grow + `out vec4 k; out float H, r1; void main() { float q = up(), h = a.w * .5 * q; k = vec4(n.xy / 100., n.z, n.w); r1 = r.y / 1000.; w = vec3(a.x * .5, a.y * .5 + h, a.z * .5); H = h; gl_Position = q <= 0. ? vec4(2., 2., 2., 1.) : M * vec4(w, 1.); }`, `in vec4 k; in float H, r1; void main() { bool roof = k.z > .5, glass = k.w > .5 && k.w < 1.5; vec3 n = roof ? vec3(0., 1., 0.) : vec3(k.x, 0., k.y); vec3 c = glass ? mix(vec3(.50, .62, .70), vec3(.40, .52, .62), r1) : k.w > 2.5 ? vec3(.74, .60, .52) : k.w > 1.5 ? vec3(.66, .69, .70) : mix(vec3(.86, .82, .75), vec3(.78, .765, .74), r1);
+if (roof) c = mix(c, vec3(.80, .79, .765), .7); float sun = max(dot(n, normalize(S)), 0.); vec3 l = vec3(.50, .545, .62) + vec3(.62, .55, .44) * sun; if (!roof) { l *= mix(.72, 1., smoothstep(0., 16., H)); float f = H / 3.6, t = fwidth(f), b = smoothstep(.28, .28 + max(t, .05), abs(fract(f) - .5)); c *= mix(1. - (glass ? .20 : .13) * (1. - b), .92, smoothstep(.35, .8, t)); if (glass) c += vec3(.10, .12, .13) * pow(1. - abs(dot(normalize(E - w), n)), 2.); } o = air(c * l, 1.); }`)
+      return true
+    }
+    const size = () => { cv.width = Math.round(v.w * v.d); cv.height = Math.round(v.h * v.d) }
+    const mul = (a, b) => { const r = new Float32Array(16); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) for (let k = 0; k < 4; k++) r[j * 4 + i] += a[k * 4 + i] * b[j * 4 + k]; return r }
+    const again = () => self.requestAnimationFrame ? requestAnimationFrame(tick) : setTimeout(() => tick(performance.now()), 16)
+    const tick = t => {
+      if (!live) return; if (t - last < 14) return again(); const dt = Math.min(.05, (t - last) / 1000); last = t; t0 = t0 || t; const T = (t - t0) / 1000
+      if (end && (t - end > 450 || still)) { live = false; try { g.getExtension('WEBGL_lose_context').loseContext() } catch {} return post('end') }
+      e += (want - e) * (1 - Math.exp(-dt * (end ? 9 : 2.6))); const tall = v.h > v.w, fov = tall ? 50 : 40
+      // While it waits: a slow arc towards the way the ride will face. At the end: the same dive as src/core/intro-dive.ts, from the pose it was last told.
+      let a = at.h - (still ? 40 : 78 * Math.exp(-T / 8)), dist = (1180 - 520 * e) * (tall ? 1.25 : 1), pit = 36 - 5 * e, ty = eyeY + 1.5
+      if (!end) { from = [a, pit, dist, fov]; if (drawn) post(from) } else { const k = Math.min(1, (t - end) / 1600), s = k * k * (3 - 2 * k); a = from[0] + (at.h - from[0]) * s; pit = from[1] + (10 - from[1]) * s; dist = from[2] * Math.pow(6 / from[2], s) }
+      a *= Math.PI / 180; pit *= Math.PI / 180; const f = [Math.sin(a) * Math.cos(pit), -Math.sin(pit), -Math.cos(a) * Math.cos(pit)], E = [at.x - f[0] * dist, ty - f[1] * dist, at.z - f[2] * dist], r = [Math.cos(a), 0, Math.sin(a)], u = [r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0]], dot = (p, q) => p[0] * q[0] + p[1] * q[1] + p[2] * q[2]
+      const V = [r[0], u[0], -f[0], 0, r[1], u[1], -f[1], 0, r[2], u[2], -f[2], 0, -dot(r, E), -dot(u, E), dot(f, E), 1], fy = 1 / Math.tan(fov / 2 * Math.PI / 180), n = Math.max(2, dist * .08), z = 6000, side = 1 - Math.pow(e, 4), ox = tall ? 0 : .2 * side, oy = (tall ? .2 : .04) * side, M = mul([fy * v.h / v.w, 0, 0, 0, 0, fy, 0, 0, -ox, -oy, (z + n) / (n - z), -1, 0, 0, 2 * z * n / (n - z), 0], V)
+      const use = p => { g.useProgram(p.p); g.uniformMatrix4fv(p.u.M, false, M); g.uniform3fv(p.u.E, E); g.uniform3fv(p.u.S, S); g.uniform4f(p.u.A, at.x, at.z, (still ? 1 : Math.min(1, T / 1.1)) * 900 + e * 5200, e * 3300) }, draw = b => { g.bindVertexArray(b.a); g.drawArrays(g.TRIANGLES, 0, b.n) }
+      g.viewport(0, 0, cv.width, cv.height); g.clearColor(.80, .845, .865, 1); g.depthMask(true); g.clear(g.COLOR_BUFFER_BIT | g.DEPTH_BUFFER_BIT | g.STENCIL_BUFFER_BIT)
+      g.enable(g.DEPTH_TEST); g.depthFunc(g.LEQUAL); g.enable(g.BLEND); g.blendFunc(g.SRC_ALPHA, g.ONE_MINUS_SRC_ALPHA); use(P.flat); g.depthMask(false); draw(B.ground); draw(B.water); g.depthMask(true); draw(B.road)
+      g.depthMask(false); g.disable(g.DEPTH_TEST); g.enable(g.STENCIL_TEST); g.stencilFunc(g.EQUAL, 0, 255); g.stencilOp(g.KEEP, g.KEEP, g.INCR); use(P.shade); draw(B.house); g.disable(g.STENCIL_TEST); g.enable(g.DEPTH_TEST); g.depthMask(true)
+      g.disable(g.BLEND); use(P.house); draw(B.house); if (!drawn) { drawn = 1; post('drawn') } again()
+    }
+    return m => {
+      if (m.c) { cv = m.c; at = m.at; still = m.still; v = m.v; size(); fetch(m.url).then(r => { if (!r.ok) throw new Error('intro map ' + r.status); return r.arrayBuffer() }).then(b => { const h = new Uint8Array(b, 0, 2); return h[0] === 0x1f && h[1] === 0x8b ? new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : b }).then(b => { if (!live || !make()) return; read(b); again() }).catch(e => { live = false; post('no: ' + e) }) }
+      else if (m.v) { v = m.v; if (cv) size() } else if (m.p !== undefined) want = m.p; else if (m.stop) { if (drawn && live) end = performance.now(); else { live = false; post('end') } }
+    }
+  }
+  // Every frame says where its camera stands (heading, pitch, metres from the start, field of view): the game's camera takes over from there.
+  const first = m => { if (typeof m !== 'string') window.__intro = m; else if (m === 'drawn') { performance.mark('cover-drawn'); map.classList.add('on') } else if (m !== 'end') console.warn(m) }, url = new URL(miyapur ? './miyapur/city-intro.bin' : './assets/ui/city-intro.bin', document.baseURI).href
+  let send
+  try {
+    const src = URL.createObjectURL(new Blob([`const f=(${painter})(m=>{postMessage(m);if(m==='end')close()});onmessage=e=>f(e.data)`], { type: 'text/javascript' })), w = new Worker(src), c = map.transferControlToOffscreen()
+    w.onmessage = e => { first(e.data); if (e.data === 'drawn') URL.revokeObjectURL(src) }; w.postMessage({ c, url, at, still, v: view() }, [c]); send = m => w.postMessage(m)
+  } catch { send = painter(first); try { send({ c: map, url, at, still, v: view() }) } catch { send = () => {} } }
+  // It ends by itself: at 'gone' it goes along with the dive for 0.45 s while it fades, then gives its context back and closes the worker.
+  const onSize = () => send({ v: view() }); addEventListener('resize', onSize)
+
+  // Progress counts things that have really arrived: the code, the map tables, each system, then the tiles round the start.
+  const nice = { ground: 'Laying the roads', buildings: 'Raising the towers', build: 'Raising the towers', towers: 'Raising the towers', water: 'Filling the lake', landmarks: 'Placing the landmarks', veg: 'Planting the trees', props: 'Setting out the street', traffic: 'Letting the traffic in', people: 'People are arriving', sky: 'Opening the sky', bike: 'Pumping the tyres', audio: 'Tuning the street sounds', ui: 'Drawing the map', world: 'Laying the roads', game: 'Getting ready' }
+  const late = { streets: 'Filling in the streets', 'light and materials': 'Painting the city', 'first pictures': 'Nearly there' }
+  // The number is the one src/core/main.ts writes, 'Loading 42% (what)': it alone knows how the waiting is shared out. Only where it says nothing do files that have arrived move the
+  // bar a little: before its first word, and up to 6 % while the streets round the start come in. At 100 % the game is there.
+  let p = 0, tiles = 0, room = 0, own = ''
+  const set = n => { n = Math.min(1, Math.max(p, n)); if (n === p) return; p = n; const c = Math.round(p * 100); pct.textContent = c + '%'; kerb.setAttribute('aria-valuenow', c); bar.style.transform = `translateX(${(p - 1) * 100}%)`; send({ p }) }
+  const say = t => { own = t; text.textContent = t }
+  // It must not wait for ever: a file of the game that did not come or cannot be read is said at once, and after 45 s in which nothing moved the line above says so. Seconds in which the page itself is busy do not count.
+  addEventListener('error', e => { if (document.documentElement.dataset.ready || !(e.target?.tagName === 'SCRIPT' || !own && e.error instanceof SyntaxError)) return; text.textContent = own = 'The game did not load. Check the connection and load the page again; if that does not help, try the newest Chrome, Edge, Firefox or Safari.'; document.documentElement.dataset.ready = 'failed' }, true)
+  let was = '', quiet = 0; const slow = setInterval(() => { const s = text.textContent + pct.textContent; if (document.documentElement.dataset.ready || cover.classList.contains('gone')) return clearInterval(slow); if (s !== was || document.hidden) { was = s; quiet = 0 } else if (++quiet === 45) $('.help', cover).textContent = 'This takes longer than usual. If nothing moves for another minute, load the page again, or try the newest Chrome, Edge, Firefox or Safari.' }, 1000)
+  const seen = new Set(), io = new PerformanceObserver(l => { for (const e of l.getEntries()) { const n = e.name.split('?')[0]; if (seen.has(n)) continue; seen.add(n); if (/\/three|main-?[\w]*\.(ts|js)$/.test(n)) set(p + .01); else if (/world\/(height|roads|decks)/.test(n)) { set(p + .015); say('Reading the map') } else if (/world\/.+\/t_/.test(n) && room && p < room + .06) { tiles++; set(room + .058 * (1 - Math.exp(-tiles / 30))) } } })
+  try { io.observe({ type: 'resource', buffered: true }) } catch {}
+  const mo = new MutationObserver(() => {
+    const root = document.documentElement.dataset
+    if (root.ready === 'failed') { mo.disconnect() /* first: setting a class wakes this observer even when nothing changes, and it went round for ever; the page stood still and nobody saw the message */; io.disconnect() /* files that still come must not write over it */; clearInterval(slow); cover.classList.add('failed'); text.setAttribute('role', 'alert'); return }
+    if (cover.classList.contains('gone')) { set(1); mo.disconnect(); io.disconnect(); removeEventListener('resize', onSize); send({ stop: 1 }); performance.mark('cover-gone'); return }
+    const t = text.textContent; if (t === own) return; const m = /(\d+)% \((.+)\)/.exec(t); if (m) { const n = m[1] / 100; set(n); if (m[2] === 'streets') room = n; say(late[m[2]] || nice[m[2]] || 'Loading ' + m[2]) }
+  }); mo.observe(cover, { attributes: true, attributeFilter: ['class'], subtree: true, childList: true, characterData: true }); mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-ready'] })
+})()
+</script>
+<script type="module" src="/src/core/main.ts"></script>
+</body>
+</html>

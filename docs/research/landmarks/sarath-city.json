@@ -1,0 +1,74 @@
+{
+ "id": "sarath-city",
+ "osm": [
+  "way/574673965"
+ ],
+ "parts": [
+  {
+   "name": "Sarath City Capital Mall",
+   "osm": "way/574673965",
+   "height": 37.3,
+   "roofY": 70.3,
+   "floors": 7,
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline: roof edge 69.4 to 71.3 m, 33 m over the ground at the south-east corner, 37 m at the low north-east end. The 49.2 m in public/world/buildings/all.json does not fit either picture"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Upper edge of the south-east corner",
+   "value": 69.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline"
+  },
+  {
+   "what": "Lower edge of the hung front at that corner",
+   "value": 40.1,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline"
+  },
+  {
+   "what": "Width of the arch on the east front",
+   "value": 30.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline"
+  },
+  {
+   "what": "Width of the arch on the south front",
+   "value": 32.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline"
+  },
+  {
+   "what": "Shelf field of the east front, from the corner",
+   "value": [
+    46.1,
+    109
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline"
+  },
+  {
+   "what": "Shelf field of the south front, from the west end",
+   "value": [
+    42.4,
+    82
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "pictures data/raw/apple/37 and 40, both cameras solved together on the mapped outline"
+  },
+  {
+   "what": "Side of one square of the pattern",
+   "value": 0.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo sarath_city_capital_mall_2_hyd, 0.35 to 0.45"
+  }
+ ]
+}

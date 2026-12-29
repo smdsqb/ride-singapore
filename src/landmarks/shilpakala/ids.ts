@@ -1,0 +1,2 @@
+/** Buildings this landmark stands in for, ids as in public/world/buildings/all.json: the pieces into which the height raster broke the hall, then the round building, KFC, the house of Amaha Telugu Kitchen and the bare frame behind it. */
+export const ids = ['g-374_-1494', 'v6c2fd5e534', 'v0e210a15c0', 'v522c9a18fa', 'v3a215d8e82', 'vd514a188aa', 'vbd53128160', 'w1113281333', 'w360990985', 'w360990986', 'w360989957']

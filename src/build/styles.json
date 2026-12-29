@@ -1,0 +1,1444 @@
+{
+ "it_glass_blue": {
+  "id": "it_glass_blue",
+  "name": "Blue-green glass IT block",
+  "note": "Unitised curtain wall, reflective blue or green glass, thin silver mullions, spandrel band at each slab. 2005 to today.",
+  "pattern": "curtain",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 5.4,
+  "floorH": 4,
+  "bay": 1.5,
+  "glass": 0.92,
+  "win": [
+   1.42,
+   2.9,
+   0.1
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.8,
+  "top": {
+   "tank": 0,
+   "stair": 1,
+   "solar": 0.1,
+   "mast": 0.4
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0,
+  "rough": 0.45,
+  "metal": 0.4,
+  "glassRough": 0.06,
+  "dirt": 0.2,
+  "lit": 0.55,
+  "litK": 4300,
+  "palettes": [
+   {
+    "wall": "#a9b4b8",
+    "trim": "#c9d0d2",
+    "glass": "#4f7f8c",
+    "accent": "#2e5566"
+   },
+   {
+    "wall": "#9fb0b5",
+    "trim": "#d3d8d9",
+    "glass": "#4a8a86",
+    "accent": "#275a57"
+   },
+   {
+    "wall": "#b8bec2",
+    "trim": "#dfe2e3",
+    "glass": "#5a86a6",
+    "accent": "#2f4f73"
+   },
+   {
+    "wall": "#8f9ea6",
+    "trim": "#b9c4c8",
+    "glass": "#3f6c80",
+    "accent": "#c98a2b"
+   },
+   {
+    "wall": "#c4c8c6",
+    "trim": "#e4e6e3",
+    "glass": "#6a9c98",
+    "accent": "#7c8a86"
+   }
+  ]
+ },
+ "it_glass_dark": {
+  "id": "it_glass_dark",
+  "name": "Dark glass tower with fins",
+  "note": "High-performance grey or bronze glass, vertical aluminium fins, tall lobby. The Knowledge City and Raidurg generation, 2017 on.",
+  "pattern": "fins",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 7.5,
+  "floorH": 4.2,
+  "bay": 3,
+  "glass": 0.9,
+  "win": [
+   2.8,
+   3.1,
+   0.1
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   1.5,
+   0.35
+  ],
+  "parapet": 2.4,
+  "top": {
+   "tank": 0,
+   "stair": 1,
+   "solar": 0,
+   "mast": 0.5
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0,
+  "rough": 0.35,
+  "metal": 0.6,
+  "glassRough": 0.05,
+  "dirt": 0.1,
+  "lit": 0.6,
+  "litK": 4000,
+  "palettes": [
+   {
+    "wall": "#8a8f93",
+    "trim": "#d6d8d8",
+    "glass": "#2f3b44",
+    "accent": "#b9bdbe"
+   },
+   {
+    "wall": "#6f7478",
+    "trim": "#a8adb0",
+    "glass": "#27323b",
+    "accent": "#4e6a7a"
+   },
+   {
+    "wall": "#9a948a",
+    "trim": "#cfc8bb",
+    "glass": "#3a3a38",
+    "accent": "#a8834f"
+   },
+   {
+    "wall": "#7d868c",
+    "trim": "#eceeee",
+    "glass": "#34454f",
+    "accent": "#dfe3e4"
+   }
+  ]
+ },
+ "it_acp_ribbon": {
+  "id": "it_acp_ribbon",
+  "name": "ACP panel and ribbon window",
+  "note": "Aluminium composite panel spandrels in white, silver or grey with a continuous window band; glass corner or entrance bay.",
+  "pattern": "ribbon",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 4.8,
+  "floorH": 3.8,
+  "bay": 3,
+  "glass": 0.5,
+  "win": [
+   3,
+   1.9,
+   0.9
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.4,
+  "top": {
+   "tank": 0.2,
+   "stair": 1,
+   "solar": 0.1,
+   "mast": 0.4
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0.1,
+  "rough": 0.4,
+  "metal": 0.3,
+  "glassRough": 0.08,
+  "dirt": 0.35,
+  "lit": 0.5,
+  "litK": 4500,
+  "palettes": [
+   {
+    "wall": "#d9dcdc",
+    "trim": "#b4babd",
+    "glass": "#3f5e6b",
+    "accent": "#1f4f82"
+   },
+   {
+    "wall": "#c3c8ca",
+    "trim": "#8c9498",
+    "glass": "#45606a",
+    "accent": "#b0392e"
+   },
+   {
+    "wall": "#e4e2dc",
+    "trim": "#a9a59b",
+    "glass": "#4b6a72",
+    "accent": "#5b6b3e"
+   },
+   {
+    "wall": "#9aa1a5",
+    "trim": "#d5d9da",
+    "glass": "#36505c",
+    "accent": "#d08a2a"
+   },
+   {
+    "wall": "#b9a98f",
+    "trim": "#e3dccd",
+    "glass": "#40565c",
+    "accent": "#7a5b3a"
+   }
+  ]
+ },
+ "it_beige": {
+  "id": "it_beige",
+  "name": "Beige and glass campus block",
+  "note": "The early Mindspace and Cyber Gateway look: cream or sandstone-coloured plaster and granite, blue-green glass bays, 6 to 12 floors, 1999 to 2010.",
+  "pattern": "ribbon",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 4.8,
+  "floorH": 3.9,
+  "bay": 4.2,
+  "glass": 0.45,
+  "win": [
+   3.6,
+   1.9,
+   0.9
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.5,
+  "top": {
+   "tank": 0.2,
+   "stair": 1,
+   "solar": 0.1,
+   "mast": 0.4
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0.05,
+  "rough": 0.75,
+  "metal": 0,
+  "glassRough": 0.1,
+  "dirt": 0.4,
+  "lit": 0.5,
+  "litK": 4300,
+  "palettes": [
+   {
+    "wall": "#d8c9ab",
+    "trim": "#b89f78",
+    "glass": "#4c7a80",
+    "accent": "#8d5f3e"
+   },
+   {
+    "wall": "#e2d8c3",
+    "trim": "#c2ae8c",
+    "glass": "#507c8a",
+    "accent": "#6d7f86"
+   },
+   {
+    "wall": "#cdb893",
+    "trim": "#efe6d3",
+    "glass": "#47707c",
+    "accent": "#94503a"
+   },
+   {
+    "wall": "#dcd4c6",
+    "trim": "#a88f72",
+    "glass": "#5b858a",
+    "accent": "#4d6a6e"
+   }
+  ]
+ },
+ "office_small": {
+  "id": "office_small",
+  "name": "Small commercial building",
+  "note": "Four to seven floors on a 300 to 800 sq m plot: tinted glass front in an ACP frame, plain plastered sides, name board over the door, cellar ramp.",
+  "pattern": "ribbon",
+  "ground": "shops",
+  "roof": "terrace",
+  "groundH": 3.8,
+  "floorH": 3.4,
+  "bay": 3.2,
+  "glass": 0.55,
+  "win": [
+   2.8,
+   1.7,
+   0.8
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.1,
+  "top": {
+   "tank": 0.7,
+   "stair": 0.95,
+   "solar": 0.1,
+   "mast": 0.35
+  },
+  "clutter": {
+   "ac": 0.18,
+   "wash": 0,
+   "grille": 0.05
+  },
+  "duct": 0.4,
+  "rough": 0.6,
+  "metal": 0.1,
+  "glassRough": 0.12,
+  "dirt": 0.5,
+  "lit": 0.4,
+  "litK": 5000,
+  "palettes": [
+   {
+    "wall": "#dcd9d1",
+    "trim": "#8b2f2a",
+    "glass": "#3c5a66",
+    "accent": "#c94f2d"
+   },
+   {
+    "wall": "#c9ccce",
+    "trim": "#3a4a56",
+    "glass": "#40616e",
+    "accent": "#2b6ca3"
+   },
+   {
+    "wall": "#e6dfcf",
+    "trim": "#6f6a60",
+    "glass": "#4a6468",
+    "accent": "#d79a2b"
+   },
+   {
+    "wall": "#b7bdbf",
+    "trim": "#e8eaea",
+    "glass": "#33505e",
+    "accent": "#4d8a57"
+   },
+   {
+    "wall": "#e9e6e0",
+    "trim": "#494f54",
+    "glass": "#476a78",
+    "accent": "#7b4a8c"
+   },
+   {
+    "wall": "#c8b79c",
+    "trim": "#5a4634",
+    "glass": "#3f5557",
+    "accent": "#b5552c"
+   }
+  ]
+ },
+ "apt_balcony": {
+  "id": "apt_balcony",
+  "name": "Five-floor apartment block",
+  "note": "Stilt parking and four or five floors, two-tone painted plaster, steel or brick balcony rails, utility duct with pipes, tanks on the roof.",
+  "pattern": "balcony",
+  "ground": "stilt",
+  "roof": "terrace",
+  "groundH": 2.9,
+  "floorH": 3,
+  "bay": 3.4,
+  "glass": 0.22,
+  "win": [
+   1.5,
+   1.25,
+   0.9
+  ],
+  "balcony": [
+   1.2,
+   0.4
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.05,
+  "top": {
+   "tank": 0.95,
+   "stair": 1,
+   "solar": 0.3,
+   "mast": 0.6
+  },
+  "clutter": {
+   "ac": 0.28,
+   "wash": 0.22,
+   "grille": 0.6
+  },
+  "duct": 0.9,
+  "rough": 0.85,
+  "metal": 0,
+  "glassRough": 0.18,
+  "dirt": 0.6,
+  "lit": 0.55,
+  "litK": 3600,
+  "palettes": [
+   {
+    "wall": "#e8dcc0",
+    "trim": "#b56a3c",
+    "glass": "#4d5a5e",
+    "accent": "#7d3f27"
+   },
+   {
+    "wall": "#eadfd0",
+    "trim": "#8c4a3a",
+    "glass": "#4a565a",
+    "accent": "#d9b48a"
+   },
+   {
+    "wall": "#dfe3df",
+    "trim": "#5f7f8a",
+    "glass": "#465458",
+    "accent": "#3c5b66"
+   },
+   {
+    "wall": "#f0e6b8",
+    "trim": "#c08a2e",
+    "glass": "#50595a",
+    "accent": "#8b5a2b"
+   },
+   {
+    "wall": "#e3c7b0",
+    "trim": "#a4543e",
+    "glass": "#4c5557",
+    "accent": "#f0e8dc"
+   },
+   {
+    "wall": "#d5dcc6",
+    "trim": "#6e8456",
+    "glass": "#475356",
+    "accent": "#efeee2"
+   },
+   {
+    "wall": "#ece9e2",
+    "trim": "#9a9a96",
+    "glass": "#434f54",
+    "accent": "#6b6f72"
+   },
+   {
+    "wall": "#dfc9d0",
+    "trim": "#8d5a72",
+    "glass": "#4a5458",
+    "accent": "#f2ebec"
+   }
+  ]
+ },
+ "apt_tower": {
+  "id": "apt_tower",
+  "name": "High-rise gated apartments",
+  "note": "Ten to forty floors, white and beige or grey bands, stacked balconies with glass or steel rails, crown frame at the top, podium parking.",
+  "pattern": "balcony",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 4.5,
+  "floorH": 3.15,
+  "bay": 3.8,
+  "glass": 0.35,
+  "win": [
+   2,
+   1.6,
+   0.6
+  ],
+  "balcony": [
+   1.7,
+   0.45
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.5,
+  "top": {
+   "tank": 0.2,
+   "stair": 1,
+   "solar": 0.2,
+   "mast": 0.5
+  },
+  "clutter": {
+   "ac": 0.12,
+   "wash": 0.1,
+   "grille": 0.05
+  },
+  "duct": 0.6,
+  "rough": 0.8,
+  "metal": 0,
+  "glassRough": 0.12,
+  "dirt": 0.35,
+  "lit": 0.55,
+  "litK": 3500,
+  "palettes": [
+   {
+    "wall": "#ebe6da",
+    "trim": "#b9a68a",
+    "glass": "#4a5f68",
+    "accent": "#8a6d4f"
+   },
+   {
+    "wall": "#e9e9e6",
+    "trim": "#8f979b",
+    "glass": "#48606c",
+    "accent": "#5b666c"
+   },
+   {
+    "wall": "#ded2be",
+    "trim": "#a07a56",
+    "glass": "#4c5d62",
+    "accent": "#f1ece2"
+   },
+   {
+    "wall": "#f0ece4",
+    "trim": "#c0785a",
+    "glass": "#50666e",
+    "accent": "#7f8a8e"
+   }
+  ]
+ },
+ "mixed_shop": {
+  "id": "mixed_shop",
+  "name": "Shops below, rooms above",
+  "note": "The Madhapur main-road building: roller shutters and flex boards on the ground floor, three to five floors of rooms, a hostel or an office above.",
+  "pattern": "punched",
+  "ground": "shops",
+  "roof": "terrace",
+  "groundH": 3.6,
+  "floorH": 3.05,
+  "bay": 3.2,
+  "glass": 0.28,
+  "win": [
+   1.6,
+   1.3,
+   0.9
+  ],
+  "balcony": [
+   1,
+   0.25
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1,
+  "top": {
+   "tank": 0.95,
+   "stair": 0.95,
+   "solar": 0.15,
+   "mast": 0.5
+  },
+  "clutter": {
+   "ac": 0.35,
+   "wash": 0.18,
+   "grille": 0.5
+  },
+  "duct": 0.8,
+  "rough": 0.85,
+  "metal": 0,
+  "glassRough": 0.18,
+  "dirt": 0.7,
+  "lit": 0.5,
+  "litK": 4500,
+  "palettes": [
+   {
+    "wall": "#e4d6b4",
+    "trim": "#a24a32",
+    "glass": "#48565a",
+    "accent": "#c43c2c"
+   },
+   {
+    "wall": "#d3dcd8",
+    "trim": "#4e7c86",
+    "glass": "#45545a",
+    "accent": "#1f6fa8"
+   },
+   {
+    "wall": "#efd9a2",
+    "trim": "#b5762c",
+    "glass": "#4b5658",
+    "accent": "#d8792a"
+   },
+   {
+    "wall": "#e7e3da",
+    "trim": "#6d6a64",
+    "glass": "#434f54",
+    "accent": "#2f8a4e"
+   },
+   {
+    "wall": "#dcb79c",
+    "trim": "#8a4030",
+    "glass": "#4a5356",
+    "accent": "#e0b030"
+   },
+   {
+    "wall": "#c6d3b4",
+    "trim": "#5d7546",
+    "glass": "#465254",
+    "accent": "#b8302c"
+   },
+   {
+    "wall": "#e8cdd0",
+    "trim": "#a0586a",
+    "glass": "#4a5558",
+    "accent": "#6a3f86"
+   },
+   {
+    "wall": "#bcd0da",
+    "trim": "#3f6a86",
+    "glass": "#42525a",
+    "accent": "#e06a2a"
+   }
+  ]
+ },
+ "house": {
+  "id": "house",
+  "name": "Independent house",
+  "note": "One to three floors with a brick parapet, stairs outside, black water tank, painted walls, iron gate and compound wall.",
+  "pattern": "punched",
+  "ground": "wall",
+  "roof": "terrace",
+  "groundH": 3.1,
+  "floorH": 3.05,
+  "bay": 3.3,
+  "glass": 0.18,
+  "win": [
+   1.3,
+   1.2,
+   0.95
+  ],
+  "balcony": [
+   1.1,
+   0.25
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0.95,
+  "top": {
+   "tank": 0.95,
+   "stair": 0.6,
+   "solar": 0.2,
+   "mast": 0.45
+  },
+  "clutter": {
+   "ac": 0.14,
+   "wash": 0.25,
+   "grille": 0.85
+  },
+  "duct": 0.5,
+  "rough": 0.88,
+  "metal": 0,
+  "glassRough": 0.2,
+  "dirt": 0.65,
+  "lit": 0.5,
+  "litK": 3800,
+  "palettes": [
+   {
+    "wall": "#efe3c6",
+    "trim": "#a5613b",
+    "glass": "#465155",
+    "accent": "#7a3b22"
+   },
+   {
+    "wall": "#cfe0dc",
+    "trim": "#4f8580",
+    "glass": "#445054",
+    "accent": "#e9efe9"
+   },
+   {
+    "wall": "#f2d79a",
+    "trim": "#bf7a2a",
+    "glass": "#485254",
+    "accent": "#8a4a22"
+   },
+   {
+    "wall": "#e9c3b0",
+    "trim": "#a84e3c",
+    "glass": "#475154",
+    "accent": "#f3e7dd"
+   },
+   {
+    "wall": "#dfe6c4",
+    "trim": "#7d9150",
+    "glass": "#465153",
+    "accent": "#5f6f3a"
+   },
+   {
+    "wall": "#f0eee8",
+    "trim": "#8b8d8c",
+    "glass": "#424d52",
+    "accent": "#a33a2c"
+   },
+   {
+    "wall": "#c9d2e4",
+    "trim": "#5a6f9c",
+    "glass": "#434e55",
+    "accent": "#eef0f4"
+   },
+   {
+    "wall": "#e6d0dc",
+    "trim": "#99608a",
+    "glass": "#465054",
+    "accent": "#f4ecf0"
+   }
+  ]
+ },
+ "villa": {
+  "id": "villa",
+  "name": "Jubilee Hills villa",
+  "note": "Two or three floors on a large plot, white or stone-clad, deep overhangs, some pitched tile roofs, big windows, trees and a high wall.",
+  "pattern": "punched",
+  "ground": "gate",
+  "roof": "tile",
+  "groundH": 3.5,
+  "floorH": 3.4,
+  "bay": 4,
+  "glass": 0.34,
+  "win": [
+   2.2,
+   1.8,
+   0.6
+  ],
+  "balcony": [
+   1.8,
+   0.35
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0.95,
+  "top": {
+   "tank": 0.6,
+   "stair": 0.7,
+   "solar": 0.5,
+   "mast": 0.2
+  },
+  "clutter": {
+   "ac": 0.12,
+   "wash": 0.02,
+   "grille": 0.3
+  },
+  "duct": 0.15,
+  "rough": 0.75,
+  "metal": 0,
+  "glassRough": 0.1,
+  "dirt": 0.25,
+  "lit": 0.45,
+  "litK": 3000,
+  "palettes": [
+   {
+    "wall": "#f1efe9",
+    "trim": "#8f8578",
+    "glass": "#46565c",
+    "accent": "#9c4f33"
+   },
+   {
+    "wall": "#e6dcc9",
+    "trim": "#7c5b40",
+    "glass": "#45535a",
+    "accent": "#a85a3a"
+   },
+   {
+    "wall": "#d9d6cf",
+    "trim": "#4f4d4a",
+    "glass": "#3e4c53",
+    "accent": "#8d6a48"
+   },
+   {
+    "wall": "#efe6da",
+    "trim": "#b08a5e",
+    "glass": "#4a5a5f",
+    "accent": "#7f3f2c"
+   }
+  ]
+ },
+ "brick_bare": {
+  "id": "brick_bare",
+  "name": "Unplastered brick and concrete",
+  "note": "Lived in but never finished: red brick or grey block infill between a concrete frame, reinforcing bars left standing on the roof.",
+  "pattern": "bare",
+  "ground": "wall",
+  "roof": "bare",
+  "groundH": 3.1,
+  "floorH": 3,
+  "bay": 3.4,
+  "glass": 0.12,
+  "win": [
+   1.1,
+   1.1,
+   1
+  ],
+  "balcony": [
+   0.9,
+   0.12
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0.6,
+  "top": {
+   "tank": 0.8,
+   "stair": 0.4,
+   "solar": 0.02,
+   "mast": 0.4
+  },
+  "clutter": {
+   "ac": 0.03,
+   "wash": 0.35,
+   "grille": 0.5
+  },
+  "duct": 0.4,
+  "rough": 0.95,
+  "metal": 0,
+  "glassRough": 0.3,
+  "dirt": 0.8,
+  "lit": 0.35,
+  "litK": 4500,
+  "palettes": [
+   {
+    "wall": "#a45a3f",
+    "trim": "#a39e95",
+    "glass": "#3f4648",
+    "accent": "#8f8a82"
+   },
+   {
+    "wall": "#9b9890",
+    "trim": "#8a867e",
+    "glass": "#3f4648",
+    "accent": "#a45a3f"
+   },
+   {
+    "wall": "#b46a4a",
+    "trim": "#b1aca2",
+    "glass": "#3f4648",
+    "accent": "#c9c3b7"
+   }
+  ]
+ },
+ "tin_shed": {
+  "id": "tin_shed",
+  "name": "Tin shed",
+  "note": "Corrugated steel or asbestos sheet on a light frame: labour huts, workshops, godowns, canteens.",
+  "pattern": "sheet",
+  "ground": "wall",
+  "roof": "sheet",
+  "groundH": 3.2,
+  "floorH": 3.2,
+  "bay": 3,
+  "glass": 0.03,
+  "win": [
+   0.9,
+   0.8,
+   1.2
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0,
+  "top": {
+   "tank": 0.15,
+   "stair": 0,
+   "solar": 0,
+   "mast": 0.1
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0.1,
+   "grille": 0.2
+  },
+  "duct": 0,
+  "rough": 0.55,
+  "metal": 0.6,
+  "glassRough": 0.3,
+  "dirt": 0.8,
+  "lit": 0.25,
+  "litK": 5500,
+  "palettes": [
+   {
+    "wall": "#4f7fa6",
+    "trim": "#8c9296",
+    "glass": "#3f4648",
+    "accent": "#a35a3a"
+   },
+   {
+    "wall": "#a9aeb0",
+    "trim": "#7d8386",
+    "glass": "#3f4648",
+    "accent": "#9a5a3c"
+   },
+   {
+    "wall": "#8a4b3a",
+    "trim": "#9a9a96",
+    "glass": "#3f4648",
+    "accent": "#6c4030"
+   },
+   {
+    "wall": "#5f8f6c",
+    "trim": "#8f9592",
+    "glass": "#3f4648",
+    "accent": "#a07048"
+   }
+  ]
+ },
+ "canopy": {
+  "id": "canopy",
+  "name": "Open canopy",
+  "note": "A roof on posts: petrol pumps, parking shade, bus bays, walkway covers. No walls.",
+  "pattern": "open",
+  "ground": "open",
+  "roof": "slab",
+  "groundH": 5,
+  "floorH": 5,
+  "bay": 6,
+  "glass": 0,
+  "win": [
+   0,
+   0,
+   0
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0,
+  "top": {
+   "tank": 0,
+   "stair": 0,
+   "solar": 0.1,
+   "mast": 0
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0,
+  "rough": 0.45,
+  "metal": 0.3,
+  "glassRough": 0.1,
+  "dirt": 0.4,
+  "lit": 1,
+  "litK": 5500,
+  "palettes": [
+   {
+    "wall": "#e8eaea",
+    "trim": "#c23a2e",
+    "glass": "#445056",
+    "accent": "#1f5fa0"
+   },
+   {
+    "wall": "#d6dadb",
+    "trim": "#e07a24",
+    "glass": "#445056",
+    "accent": "#2b7a46"
+   },
+   {
+    "wall": "#b9bec0",
+    "trim": "#8a9094",
+    "glass": "#445056",
+    "accent": "#6b7074"
+   }
+  ]
+ },
+ "hotel": {
+  "id": "hotel",
+  "name": "Hotel",
+  "note": "Stone or ACP frame, regular guest-room windows, glass base with a porte-cochere, lit crown.",
+  "pattern": "punched",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 5.4,
+  "floorH": 3.4,
+  "bay": 3.8,
+  "glass": 0.45,
+  "win": [
+   2.6,
+   1.9,
+   0.5
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.5,
+  "top": {
+   "tank": 0.2,
+   "stair": 1,
+   "solar": 0.4,
+   "mast": 0.4
+  },
+  "clutter": {
+   "ac": 0.02,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0.1,
+  "rough": 0.6,
+  "metal": 0.1,
+  "glassRough": 0.08,
+  "dirt": 0.25,
+  "lit": 0.5,
+  "litK": 3000,
+  "palettes": [
+   {
+    "wall": "#d8cbb6",
+    "trim": "#8a6b4a",
+    "glass": "#46606b",
+    "accent": "#b98a4a"
+   },
+   {
+    "wall": "#c9c7c3",
+    "trim": "#5e6266",
+    "glass": "#3f5864",
+    "accent": "#a07a4c"
+   },
+   {
+    "wall": "#e8e4dc",
+    "trim": "#9a8a74",
+    "glass": "#4a656e",
+    "accent": "#6a4a34"
+   }
+  ]
+ },
+ "hospital": {
+  "id": "hospital",
+  "name": "Hospital",
+  "note": "White and pale blue or green ACP with ribbon windows, glass atrium, ambulance porch, big red cross-type sign.",
+  "pattern": "ribbon",
+  "ground": "lobby",
+  "roof": "plant",
+  "groundH": 4.6,
+  "floorH": 3.8,
+  "bay": 3.6,
+  "glass": 0.48,
+  "win": [
+   3,
+   1.7,
+   0.9
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.4,
+  "top": {
+   "tank": 0.4,
+   "stair": 1,
+   "solar": 0.2,
+   "mast": 0.4
+  },
+  "clutter": {
+   "ac": 0.05,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0.3,
+  "rough": 0.45,
+  "metal": 0.2,
+  "glassRough": 0.08,
+  "dirt": 0.3,
+  "lit": 0.75,
+  "litK": 4800,
+  "palettes": [
+   {
+    "wall": "#e9ecec",
+    "trim": "#4a90a8",
+    "glass": "#4a6e7c",
+    "accent": "#c43530"
+   },
+   {
+    "wall": "#dfe6e2",
+    "trim": "#4f9a78",
+    "glass": "#4a6c70",
+    "accent": "#c43530"
+   },
+   {
+    "wall": "#e6e2da",
+    "trim": "#8a7ab0",
+    "glass": "#4c6672",
+    "accent": "#c43530"
+   }
+  ]
+ },
+ "mall": {
+  "id": "mall",
+  "name": "Shopping mall or multiplex",
+  "note": "Large blank ACP or stone panels, a glazed entrance bay, billboard faces, parking on top or below.",
+  "pattern": "big",
+  "ground": "shops",
+  "roof": "plant",
+  "groundH": 5.6,
+  "floorH": 5,
+  "bay": 8,
+  "glass": 0.28,
+  "win": [
+   6.5,
+   3.2,
+   0.4
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1.6,
+  "top": {
+   "tank": 0.2,
+   "stair": 1,
+   "solar": 0.3,
+   "mast": 0.3
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0
+  },
+  "duct": 0.1,
+  "rough": 0.5,
+  "metal": 0.2,
+  "glassRough": 0.07,
+  "dirt": 0.25,
+  "lit": 0.8,
+  "litK": 4000,
+  "palettes": [
+   {
+    "wall": "#d9d3c8",
+    "trim": "#8f8a82",
+    "glass": "#48626c",
+    "accent": "#c2452e"
+   },
+   {
+    "wall": "#c4c8ca",
+    "trim": "#50585e",
+    "glass": "#3f5a66",
+    "accent": "#d99a2a"
+   },
+   {
+    "wall": "#e3dccf",
+    "trim": "#a4672f",
+    "glass": "#4a636a",
+    "accent": "#7a2f52"
+   }
+  ]
+ },
+ "temple": {
+  "id": "temple",
+  "name": "Temple",
+  "note": "Small sanctum under a painted stepped tower (gopuram or vimana), open pillared hall, saffron flag.",
+  "pattern": "punched",
+  "ground": "open",
+  "roof": "shikhara",
+  "groundH": 4,
+  "floorH": 3.4,
+  "bay": 3,
+  "glass": 0.05,
+  "win": [
+   1,
+   1.4,
+   0.8
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0.8,
+  "top": {
+   "tank": 0.2,
+   "stair": 0,
+   "solar": 0,
+   "mast": 1
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0,
+   "grille": 0.4
+  },
+  "duct": 0,
+  "rough": 0.85,
+  "metal": 0,
+  "glassRough": 0.3,
+  "dirt": 0.4,
+  "lit": 0.7,
+  "litK": 3000,
+  "palettes": [
+   {
+    "wall": "#f1dfae",
+    "trim": "#c4552c",
+    "glass": "#4a4a44",
+    "accent": "#3f8a8c"
+   },
+   {
+    "wall": "#f4efe2",
+    "trim": "#d88a24",
+    "glass": "#4a4a44",
+    "accent": "#b33a52"
+   },
+   {
+    "wall": "#e9b98c",
+    "trim": "#a8402c",
+    "glass": "#4a4a44",
+    "accent": "#4d7f4a"
+   }
+  ]
+ },
+ "mosque": {
+  "id": "mosque",
+  "name": "Mosque or dargah",
+  "note": "White and green, pointed arches, one or more domes and slim minarets with speakers.",
+  "pattern": "arches",
+  "ground": "open",
+  "roof": "dome",
+  "groundH": 4.2,
+  "floorH": 3.6,
+  "bay": 3.2,
+  "glass": 0.12,
+  "win": [
+   1.3,
+   2.1,
+   0.5
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1,
+  "top": {
+   "tank": 0.4,
+   "stair": 0.2,
+   "solar": 0,
+   "mast": 1
+  },
+  "clutter": {
+   "ac": 0.02,
+   "wash": 0,
+   "grille": 0.4
+  },
+  "duct": 0,
+  "rough": 0.8,
+  "metal": 0,
+  "glassRough": 0.3,
+  "dirt": 0.4,
+  "lit": 0.6,
+  "litK": 4500,
+  "palettes": [
+   {
+    "wall": "#eff0ea",
+    "trim": "#3f8a5a",
+    "glass": "#45504c",
+    "accent": "#cfae4e"
+   },
+   {
+    "wall": "#e6ead9",
+    "trim": "#2f7a6a",
+    "glass": "#45504c",
+    "accent": "#f4f4ee"
+   }
+  ]
+ },
+ "institute": {
+  "id": "institute",
+  "name": "School, college or government block",
+  "note": "Long two to five-floor blocks with open corridors, sunshades over every window, cream, pink or brick-red paint.",
+  "pattern": "punched",
+  "ground": "wall",
+  "roof": "terrace",
+  "groundH": 3.8,
+  "floorH": 3.6,
+  "bay": 3.6,
+  "glass": 0.3,
+  "win": [
+   2,
+   1.5,
+   0.9
+  ],
+  "balcony": [
+   1.8,
+   0.35
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 1,
+  "top": {
+   "tank": 0.8,
+   "stair": 0.8,
+   "solar": 0.2,
+   "mast": 0.5
+  },
+  "clutter": {
+   "ac": 0.12,
+   "wash": 0,
+   "grille": 0.7
+  },
+  "duct": 0.4,
+  "rough": 0.88,
+  "metal": 0,
+  "glassRough": 0.18,
+  "dirt": 0.55,
+  "lit": 0.12,
+  "litK": 5000,
+  "palettes": [
+   {
+    "wall": "#ead9b8",
+    "trim": "#9c4a34",
+    "glass": "#475458",
+    "accent": "#f1ece0"
+   },
+   {
+    "wall": "#e6c4b0",
+    "trim": "#8f3f30",
+    "glass": "#475458",
+    "accent": "#f0e6d8"
+   },
+   {
+    "wall": "#e9e6dc",
+    "trim": "#4f7690",
+    "glass": "#455358",
+    "accent": "#c9a24a"
+   },
+   {
+    "wall": "#d9dcd2",
+    "trim": "#6a7f5a",
+    "glass": "#455254",
+    "accent": "#eeeadf"
+   }
+  ]
+ },
+ "site_net": {
+  "id": "site_net",
+  "name": "Under construction",
+  "note": "Bare slabs and columns, steel scaffolding, green safety net on some floors, tower crane or hoist, sheet fence around the plot.",
+  "pattern": "net",
+  "ground": "open",
+  "roof": "bare",
+  "groundH": 4.5,
+  "floorH": 3.8,
+  "bay": 6,
+  "glass": 0,
+  "win": [
+   0,
+   0,
+   0
+  ],
+  "balcony": [
+   0,
+   0
+  ],
+  "fins": [
+   0,
+   0
+  ],
+  "parapet": 0,
+  "top": {
+   "tank": 0.1,
+   "stair": 0.6,
+   "solar": 0,
+   "mast": 0.1
+  },
+  "clutter": {
+   "ac": 0,
+   "wash": 0.02,
+   "grille": 0
+  },
+  "duct": 0,
+  "rough": 0.95,
+  "metal": 0,
+  "glassRough": 0.4,
+  "dirt": 0.6,
+  "lit": 0.06,
+  "litK": 5500,
+  "palettes": [
+   {
+    "wall": "#a7a39b",
+    "trim": "#7a7670",
+    "glass": "#3f4648",
+    "accent": "#3f8a55"
+   },
+   {
+    "wall": "#b2ada3",
+    "trim": "#86817a",
+    "glass": "#3f4648",
+    "accent": "#2f7a68"
+   },
+   {
+    "wall": "#9f9b94",
+    "trim": "#a45a3f",
+    "glass": "#3f4648",
+    "accent": "#4a9460"
+   }
+  ]
+ }
+}

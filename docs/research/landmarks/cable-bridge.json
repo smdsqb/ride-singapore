@@ -1,0 +1,355 @@
+{
+ "id": "cable-bridge",
+ "osm": [
+  "way/852586032",
+  "way/852586035",
+  "way/761604461"
+ ],
+ "parts": [
+  {
+   "name": "deck, cable-stayed part",
+   "osm": "way/761604461",
+   "length": 425.85,
+   "width": 25.8,
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu_Bridge"
+  },
+  {
+   "name": "W pylon",
+   "local": [
+    632.3,
+    724.1
+   ],
+   "ll": "17.431457,78.388953",
+   "height_above_road": 37.9,
+   "evidence": "estimated",
+   "source": "solve: aer1+aer2 2026-08-21, +-1.5 m in plan, +-0.4 m in height"
+  },
+  {
+   "name": "E pylon",
+   "local": [
+    858.9,
+    666.4
+   ],
+   "ll": "17.431978,78.391086",
+   "height_above_road": 37.9,
+   "evidence": "estimated",
+   "source": "solve: aer1+aer2 2026-08-21, +-1.5 m in plan, +-0.4 m in height"
+  }
+ ],
+ "cables": {
+  "count": 52,
+  "per_side_per_pylon": 13,
+  "planes": 1,
+  "evidence": "counted",
+  "source": "aer1, aer2; published 52",
+  "deck_anchor_from_pylon_m": {
+   "main_span": [
+    18.1,
+    24.8,
+    31.5,
+    38.2,
+    44.9,
+    51.6,
+    58.3,
+    65,
+    71.7,
+    78.4,
+    85.1,
+    91.9,
+    98.6
+   ],
+   "back_span_W": [
+    18.1,
+    24.8,
+    31.5,
+    38.2,
+    44.9,
+    51.6,
+    58.3,
+    64.9,
+    68.2,
+    71.6,
+    74.9,
+    78.2,
+    81.5
+   ],
+   "back_span_E": [
+    18.1,
+    24.8,
+    31.5,
+    38.2,
+    44.9,
+    51.6,
+    58.3,
+    64.9,
+    68.2,
+    71.6,
+    74.9,
+    78.2,
+    81.5
+   ]
+  },
+  "pylon_anchor_height_above_road": {
+   "top": 24.1,
+   "bottom": 11.8,
+   "step": 1.03
+  },
+  "anchor_evidence": "estimated",
+  "anchor_source": "both Commons drone photos of 2026-08-21 at full size, cameras solved on the pylons (2.4 and 2.7 px), lines fitted to each stay; +-0.3 m"
+ },
+ "facts": [
+  {
+   "what": "main span",
+   "value": 233.85,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu_Bridge"
+  },
+  {
+   "what": "back span",
+   "value": 96,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "https://infra.global"
+  },
+  {
+   "what": "axis heading",
+   "value": 75.7,
+   "unit": "deg",
+   "evidence": "measured",
+   "source": "OSM 761604461 and solve"
+  },
+  {
+   "what": "deck width",
+   "value": 25.8,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu_Bridge",
+   "note": "OSM outline is 24.7 m; the published figure is used"
+  },
+  {
+   "what": "footpath width each side",
+   "value": 1.8,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu_Bridge",
+   "note": "Deccan Chronicle 2019 planned 2.5 m"
+  },
+  {
+   "what": "lanes per direction",
+   "value": 3,
+   "unit": "",
+   "evidence": "counted",
+   "source": "kv_3277305 frame 102"
+  },
+  {
+   "what": "lane width",
+   "value": 3.0,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv_3277305 frame 102, dash pitch 6 m, +-0.2"
+  },
+  {
+   "what": "median width",
+   "value": 2.7,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "pylon column fills the median, kv frame 102"
+  },
+  {
+   "what": "road above water",
+   "value": 19,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve: aer1+aer2 2026-08-21, 18-20"
+  },
+  {
+   "what": "girder depth typical",
+   "value": 5.2,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "durgam_cheruvu_97127.jpg, +-1"
+  },
+  {
+   "what": "girder depth at pier",
+   "value": 7.8,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "durgam_cheruvu_10764.jpg, +-1"
+  },
+  {
+   "what": "rib spacing under deck",
+   "value": 3.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "durgam_cheruvu_97127.jpg, two per cable bay"
+  },
+  {
+   "what": "column size along road",
+   "value": 4.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve: aer1+aer2 2026-08-21"
+  },
+  {
+   "what": "column size across road",
+   "value": 2.7,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv_3277305 frame 102"
+  },
+  {
+   "what": "leaf bottom above road",
+   "value": 19.2,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve: aer1+aer2 2026-08-21"
+  },
+  {
+   "what": "leaf half width max",
+   "value": 4.05,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve: aer1+aer2 2026-08-21"
+  },
+  {
+   "what": "leaf thickness",
+   "value": 3.1,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv_3277305 frame 102, W pylon end-on"
+  },
+  {
+   "what": "leaf panel rows",
+   "value": "11-13",
+   "unit": "",
+   "evidence": "counted",
+   "source": "durgam_cheruvu_97127.jpg, aer2"
+  },
+  {
+   "what": "kerb height",
+   "value": 0.33,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv_3277305 frame 102"
+  },
+  {
+   "what": "guard rail top",
+   "value": 1.0,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv_3277305 frame 102"
+  },
+  {
+   "what": "ripple rail crest above road",
+   "value": 1.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv_3277305 frame 102"
+  },
+  {
+   "what": "ripple rail lens length",
+   "value": 4.95,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "47.35 lenses counted between the pylons, drone photographs of 2026-08-21 at full size"
+  },
+  {
+   "what": "LED count",
+   "value": 40000,
+   "unit": "",
+   "evidence": "measured",
+   "source": "thehansindia.com 639735"
+  },
+  {
+   "what": "light themes",
+   "value": 25,
+   "unit": "",
+   "evidence": "measured",
+   "source": "thehansindia.com 643295"
+  },
+  {
+   "what": "published pylon height",
+   "value": 50,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu_Bridge",
+   "note": "not used: two aerials give 37.7 m above the road, ~56 m from pier foot"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg",
+   "ll": "17.428640,78.389397,9",
+   "pitch": -19.9,
+   "alt": 165,
+   "alt_note": "above the lake; 146 m above the bridge road, solved",
+   "fov": 75.0
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "ll": "17.429764,78.392304,320",
+   "pitch": -10.4,
+   "alt": 137,
+   "alt_note": "above the lake; 118 m above the bridge road, solved",
+   "fov": 72.9
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/kv_3277305_100.jpg",
+   "ll": "17.432092,78.391433,256",
+   "alt": 1.24,
+   "fov": 68,
+   "date": "2020-11-23",
+   "note": "phone GPS +-5 m; heading as logged"
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/kv_3277305_104.jpg",
+   "ll": "17.431975,78.390965,255",
+   "alt": 1.24,
+   "fov": 68,
+   "date": "2020-11-23",
+   "note": "phone GPS +-5 m; heading as logged"
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/kv_3277305_116.jpg",
+   "ll": "17.431568,78.389283,255",
+   "alt": 1.24,
+   "fov": 68,
+   "date": "2020-11-23",
+   "note": "phone GPS +-5 m; heading as logged"
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/kv_3277305_120.jpg",
+   "ll": "17.431381,78.388534,257",
+   "alt": 1.24,
+   "fov": 68,
+   "date": "2020-11-23",
+   "note": "phone GPS +-5 m; heading as logged"
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/kv_3322917_156.jpg",
+   "ll": "17.431496,78.388936,75",
+   "alt": 1.24,
+   "fov": 68,
+   "date": "2020-12-09",
+   "note": "phone GPS +-5 m; heading as logged"
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/kv_3322917_164.jpg",
+   "ll": "17.431914,78.390611,76",
+   "alt": 1.24,
+   "fov": 68,
+   "date": "2020-12-09",
+   "note": "phone GPS +-5 m; heading as logged"
+  }
+ ],
+ "unknown": [
+  "true carriageway and median widths",
+  "girder depth from a drawing",
+  "leaf thickness at its widest",
+  "approach span and pier positions",
+  "light programme order and timing",
+  "street-level view after 2020"
+ ]
+}

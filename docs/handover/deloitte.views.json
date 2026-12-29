@@ -1,0 +1,44 @@
+[
+ {
+  "out": "shots/deloitte/n-gate.png",
+  "ll": "17.442879,78.370082,205",
+  "pitch": 6,
+  "hour": 16
+ },
+ {
+  "out": "shots/deloitte/court.png",
+  "ll": "17.441976,78.369631,200",
+  "pitch": 6,
+  "hour": 16
+ },
+ {
+  "out": "shots/deloitte/s-road.png",
+  "ll": "17.440620,78.369160,20",
+  "pitch": 14,
+  "hour": 16
+ },
+ {
+  "out": "shots/deloitte/white-block.png",
+  "ll": "17.439084,78.368877,340",
+  "pitch": 14,
+  "hour": 16
+ },
+ {
+  "out": "shots/deloitte/phenom.png",
+  "ll": "17.440846,78.368030,215",
+  "pitch": 12,
+  "hour": 16
+ },
+ {
+  "out": "shots/deloitte/afar.png",
+  "ll": "17.441795,78.371890,275",
+  "pitch": 6,
+  "hour": 16
+ },
+ {
+  "out": "shots/deloitte/night-n-gate.png",
+  "ll": "17.442879,78.370082,205",
+  "pitch": 8,
+  "hour": 19.6
+ }
+]

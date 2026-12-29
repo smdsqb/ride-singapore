@@ -1,0 +1,10 @@
+[
+ {"ll":"17.429429,78.378460,97","pitch":20.2,"alt":1.6,"fov":69.2,"hour":15.5,"out":"shots/commerzone/v1-photo.png"},
+ {"ll":"17.428958,78.378571,79.9","pitch":15.3,"alt":2.6,"fov":91.4,"hour":15.5,"out":"shots/commerzone/v2-cliff.png"},
+ {"ll":"17.429863,78.381500,248.8","pitch":17.7,"alt":2.6,"fov":89.7,"hour":8.5,"out":"shots/commerzone/v3-ne.png"},
+ {"ll":"17.432697,78.386284,243.3","pitch":-26.7,"y":444.7,"fov":25.8,"hour":10,"out":"shots/commerzone/v4-court.png"},
+ {"ll":"17.434415,78.380453,189.6","pitch":-25.9,"y":301.3,"fov":30.3,"hour":15.5,"out":"shots/commerzone/v5-north.png"},
+ {"ll":"17.430318,78.381183,230","pitch":8,"alt":1.6,"fov":60,"hour":9,"out":"shots/commerzone/v6-gate.png"},
+ {"ll":"17.428300,78.380500,320","pitch":12,"alt":1.6,"fov":65,"hour":9,"out":"shots/commerzone/v7-south.png"},
+ {"ll":"17.429429,78.378460,97","pitch":20.2,"alt":1.6,"fov":69.2,"hour":19.6,"out":"shots/commerzone/v8-night.png"}
+]

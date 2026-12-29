@@ -1,0 +1,48 @@
+[
+ {
+  "file": "public/assets/people/people-mesh.bin.gz, people-color.webp, rider.glb",
+  "title": "MakeHuman base mesh, targets, rigs, skins, hair, eyes, eyebrows and system clothes",
+  "author": "MakeHuman Community (Manuel Bastioni, Jonas Hauquier, Marc Flerackers, Joel Palmius and others)",
+  "source": "https://github.com/makehumancommunity/makehuman",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "New bodies from the morph targets; clothes cut, recombined and recoloured to neutral cloth; skins neutralised and repainted; new 32-bone skeleton; simplified; packed into one atlas. MakeHuman's exported assets are CC0; none of its AGPL program code is used."
+ },
+ {
+  "file": "public/assets/people/people-anim.bin.gz, rider.glb",
+  "title": "Open Motion Project: walks, runs, stands, waiting and conversation gestures (Female1, Male1)",
+  "author": "Advanced Computing Center for the Arts and Design (ACCAD), The Ohio State University",
+  "source": "https://accad.osu.edu/research/motion-lab/mocap-system-and-data",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "changes": "Retargeted to another skeleton, cut to loops, feet locked to the ground, resampled, baked to dual quaternions."
+ },
+ {
+  "file": "public/assets/people/people-anim.bin.gz, rider.glb",
+  "title": "100STYLE",
+  "author": "Ian Mason, Sebastian Starke, Taku Komura",
+  "source": "https://zenodo.org/records/8127870",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Takes of nine styles retargeted to another skeleton, cut to loops, feet locked to the ground; arms replaced by inverse kinematics in some clips; baked to dual quaternions."
+ },
+ {
+  "file": "public/assets/people/animals-mesh.bin.gz, animals-color.webp",
+  "title": "VR Dingo Standing",
+  "author": "BeThere (betherevt)",
+  "source": "https://sketchfab.com/3d-models/vr-dingo-standing-35bd9d73e9384980ae7c748cb3909aff",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Taken from Objaverse 1.0. Reshaped into an Indian street dog, re-meshed, re-rigged, re-mapped and repainted; own animation."
+ },
+ {
+  "file": "public/assets/people/animals-mesh.bin.gz, animals-color.webp",
+  "title": "Cow",
+  "author": "Josué Boisvert",
+  "source": "https://sketchfab.com/3d-models/cow-99d333e3b4e4470a8d7d38436489c001",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Taken from Objaverse 1.0. Reshaped into a humped zebu, re-meshed, re-rigged, re-mapped and repainted; own animation."
+ },
+  {"file": "src/people/places.json", "title": "Overture Maps places: which kinds of places lie in which 64 m square", "author": "Overture Maps Foundation", "source": "https://docs.overturemaps.org/guides/places/", "licence": "CDLA-Permissive-2.0", "licenceUrl": "https://cdla.dev/permissive-2-0/", "changes": "Counted by kind for each 64 m square, together with OpenStreetMap (ODbL 1.0); no names or addresses kept."}
+]

@@ -1,0 +1,72 @@
+{
+  "id": "lakes",
+  "osm": [
+    "way/271680421",
+    "way/747900029"
+  ],
+  "parts": [],
+  "facts": [
+    {
+      "what": "Outlines",
+      "value": "As mapped.",
+      "evidence": "measured",
+      "source": "https://www.openstreetmap.org/way/271680421"
+    },
+    {
+      "what": "Miyapur Cheruvu, state",
+      "value": "A dug-out basin without water in the picture, with four pits ringed by spoil. The map tags it intermittent.",
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Fit of the picture on the map",
+      "value": "The shore traced in the picture was laid on the mapped outline: half of it within 1.9 m, nine tenths within 5.3 m.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Earth path",
+      "value": "Runs round the crest of the whole basin.",
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Western bank",
+      "value": "Faced with rubble stone, about 5 m wide, with white concrete chutes. Five of the nine were placed from the picture, the others fill the regular gaps.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Immersion tank",
+      "value": "About 31 by 28 m with twelve steps drawn, the upper half blue, a ramp 5.6 m wide from the north between white walls, paving towards the road and a small booth with a red pyramid roof.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Depth of the tank and of the basin",
+      "value": "3.4 m and 2.3 m.",
+      "evidence": "guess"
+    },
+    {
+      "what": "Patel Cheruvu",
+      "value": "Overgrown with green from bank to bank in three pictures, with three islands of earth whose outlines were computed from the camera solved at Cine Town.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Water",
+      "value": "The game shows the weeks after the monsoon, so the lowest part of the basin and one corner of the marsh hold some water.",
+      "evidence": "guess"
+    },
+    {
+      "what": "Kingfisher on a dead branch at Patel Cheruvu",
+      "value": "Life of the game.",
+      "evidence": "guess"
+    }
+  ],
+  "unknown": [
+    "Level through the year",
+    "What the plants on Patel Cheruvu are",
+    "Boards or railings at either lake: none are legible, so none are drawn"
+  ]
+}

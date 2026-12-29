@@ -1,0 +1,250 @@
+{
+ "id": "durgam-lake",
+ "osm": [
+  "way/28131043"
+ ],
+ "position_accuracy": "shore objects +-10-15 m",
+ "parts": [
+  {
+   "name": "park gate",
+   "local": [
+    568,
+    205
+   ],
+   "ll": "17.436148,78.388348",
+   "evidence": "measured",
+   "source": "OSM gate node 13361167062; data/raw/photos/durgam-lake/rayadurgam_cheruvu_lakefront.jpg"
+  },
+  {
+   "name": "gazebo island",
+   "local": [
+    651,
+    750.5
+   ],
+   "evidence": "estimated",
+   "source": "owner's aerials 03 and 04, 1 to 2 m; pavilion at 654.4,746.1",
+   "length": 45,
+   "ll": "17.431218,78.389129"
+  },
+  {
+   "name": "peninsula tank",
+   "local": [
+    922,
+    448
+   ],
+   "ll": "17.433952,78.391681",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "length": 38,
+   "width": 25
+  },
+  {
+   "name": "houseboat",
+   "local": [
+    918,
+    482
+   ],
+   "ll": "17.433645,78.391643",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "length": 18,
+   "windows": 6
+  },
+  {
+   "name": "covered jetty",
+   "local": [
+    942,
+    504
+   ],
+   "ll": "17.433446,78.391869",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg"
+  },
+  {
+   "name": "boat shed, blue roof, E pier",
+   "local": [
+    850,
+    678
+   ],
+   "ll": "17.431874,78.391003",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "length": 40
+  },
+  {
+   "name": "statue lawn",
+   "local": [
+    939,
+    418
+   ],
+   "ll": "17.434223,78.391841",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg"
+  },
+  {
+   "name": "floating frame, probably the fountain",
+   "local": [
+    922,
+    333
+   ],
+   "ll": "17.434991,78.391681",
+   "evidence": "guess",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "length": 55,
+   "width": 12
+  },
+  {
+   "name": "sand spit",
+   "local": [
+    628,
+    390
+   ],
+   "ll": "17.434476,78.388913",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg"
+  },
+  {
+   "name": "north culvert",
+   "local": [
+    805,
+    285
+   ],
+   "ll": "17.435425,78.390579",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg"
+  }
+ ],
+ "facts": [
+  {
+   "what": "water area",
+   "value": 370113,
+   "unit": "m2",
+   "evidence": "measured",
+   "source": "OSM way 28131043",
+   "note": "Wikipedia 83 acres = 336,000 m2; another source 63 acres; OSM outline used"
+  },
+  {
+   "what": "shoreline",
+   "value": 4721,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OSM way 28131043"
+  },
+  {
+   "what": "max depth",
+   "value": 8.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu"
+  },
+  {
+   "what": "walking track",
+   "value": 2,
+   "unit": "km",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu"
+  },
+  {
+   "what": "park opened",
+   "value": "2018-08-28",
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu"
+  },
+  {
+   "what": "amphitheatre capacity",
+   "value": 1500,
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://en.wikipedia.org/wiki/Durgam_Cheruvu",
+   "note": "place not found"
+  },
+  {
+   "what": "water below bridge road",
+   "value": 19,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve on two aerials",
+   "note": "18-20"
+  },
+  {
+   "what": "west bank stone pitching width",
+   "value": 12,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg"
+  },
+  {
+   "what": "pitching rib spacing",
+   "value": 15,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg"
+  },
+  {
+   "what": "west promenade width",
+   "value": 5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg"
+  }
+ ],
+ "colours": {
+  "water_south": "#61634a",
+  "water_north": "#8d9899",
+  "water_shore_view": "#3b5970",
+  "earth_path": "#ceb893",
+  "red_sandstone": "#a46450",
+  "tank_red_band": "#c45d60"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_cable_bridge.jpg",
+   "ll": "17.428640,78.389397,9",
+   "alt": 165,
+   "pitch": -19.9,
+   "fov": 75.0
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "ll": "17.429764,78.392304,320",
+   "alt": 137,
+   "pitch": -10.4,
+   "fov": 72.9
+  },
+  {
+   "photo": "data/raw/photos/durgam-lake/durgam_cheruvu_panorama.jpg",
+   "ll": "17.432073,78.391049,343",
+   "alt": 21,
+   "alt_note": "from the E end of the deck, above the lake; stitched panorama, heading and width fitted to the dome and the houseboat",
+   "fov": 162
+  },
+  {
+   "photo": "data/raw/photos/durgam-lake/a_jetty_in_durgam_cheruvu_hyderabad.jpg",
+   "ll": "17.431935,78.390806,25",
+   "alt": 21,
+   "alt_note": "from the deck; heading estimated",
+   "fov": 20
+  },
+  {
+   "photo": "data/raw/photos/durgam-lake/rayadurgam_cheruvu_lakefront.jpg",
+   "ll": "17.435967,78.388272,50",
+   "alt": 1.6,
+   "fov": 65,
+   "note": "placed by eye at the gate (guess)"
+  },
+  {
+   "photo": "data/raw/photos/durgam-lake/durgam_cheruvu_76782.jpg",
+   "ll": "17.432371,78.388630,117",
+   "alt": 1.6,
+   "fov": 67,
+   "note": "on Durgam Cheruvu Road; heading fitted to the E pylon, position by eye"
+  }
+ ],
+ "unknown": [
+  "amphitheatre, rock garden, waterfall, art gallery",
+  "south arm beyond z 900 at eye level",
+  "fountain programme and exact place",
+  "lamp spacing"
+ ]
+}

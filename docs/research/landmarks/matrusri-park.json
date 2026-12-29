@@ -1,0 +1,69 @@
+{
+  "id": "matrusri-park",
+  "iouGate": false,
+  "osm": [
+    "way/883215530",
+    "way/883215529"
+  ],
+  "parts": [],
+  "facts": [
+    {
+      "what": "Open ground just north of MDAV",
+      "value": "leisure=park, with leisure=playground on its north-western corner",
+      "evidence": "measured",
+      "source": "https://www.openstreetmap.org/way/883215530"
+    },
+    {
+      "what": "Extent and angle of the fitted rectangle",
+      "value": "101 m by 62.88 m, 3.7 degrees north of east",
+      "evidence": "estimated",
+      "source": "https://www.openstreetmap.org/way/883215530"
+    },
+    {
+      "what": "Name",
+      "value": "Matrusri Park",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Ground",
+      "value": "Bare red earth, greyer towards the north-east. No lawn, no paths, no beds, no benches, no lamps, no arch.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Low wall beside Road No 2, about 1 m high; the north side towards the lane is open",
+      "value": "one side",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Worn pale lines of two courts, about 11 by 13.4 m and 9 by 17 m",
+      "value": "positions good to about 2 m",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Trees",
+      "value": "One broad tree beside Road No 2, thin ones along the northern lane, a dense row along the western lane. Kinds are not known.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Cricket strip, stumps and the boundary line of dashes",
+      "value": "Belong to the batting game. Boys play on such grounds, but no pitch can be made out in the pictures.",
+      "evidence": "guess"
+    },
+    {
+      "what": "Kites over the roofs",
+      "value": "Part of the game.",
+      "evidence": "guess"
+    }
+  ],
+  "unknown": [
+    "ways in",
+    "what stands in the shade of the western trees",
+    "whether the eastern wall goes on behind the broad tree",
+    "kinds of the trees"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "miyapur-metro",
+  "solidAbove": 12.5,
+  "solidAboveWhy": "Way 635386172 is the elevated station hall. The plane below the rail slab includes the track under the ventilation slot and the full roof. The lower stairs, signs and access bridges are separate from the station outline.",
+  "osm": [
+    "way/635386172",
+    "node/11737669097",
+    "node/4343036182",
+    "node/10944314449",
+    "way/1410831810",
+    "way/1410831811",
+    "way/1410831812",
+    "way/1411063611",
+    "way/1411063612",
+    "way/1411063613"
+  ],
+  "parts": [
+    {"name": "Miyapur Metro", "osm": "way/635386172", "height": 22.32, "evidence": "estimated", "source": "Platform floor 1.32 m above the baked viaduct. Crown 7.3 m over the platform using the project's metro station section.", "by": "miyapur-metro"},
+    {"name": "White house SW", "ring": [[1148.04, -160.1], [1129.35, -160.25], [1129.26, -148.55], [1147.96, -148.4]], "ringWhy": "The houses are not on the map. Corners solved from three aerial pictures taken from the west, the south and the east (cameras fitted to mapped roads and buildings); a street photo shows the same boxes. The model was built from this same measurement, so the overlap here checks the building work, not the measurement.", "height": 13.5, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "miyapur-metro"},
+    {"name": "White house SE", "ring": [[1192.64, -159.77], [1211.34, -159.63], [1211.25, -147.93], [1192.56, -148.07]], "ringWhy": "The houses are not on the map. Corners solved from three aerial pictures taken from the west, the south and the east (cameras fitted to mapped roads and buildings); a street photo shows the same boxes. The model was built from this same measurement, so the overlap here checks the building work, not the measurement.", "height": 13.5, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "miyapur-metro"},
+    {"name": "White house NW", "ring": [[1148.2, -180.1], [1129.5, -180.24], [1129.59, -191.94], [1148.28, -191.8]], "ringWhy": "The houses are not on the map. Corners solved from three aerial pictures taken from the west, the south and the east (cameras fitted to mapped roads and buildings); a street photo shows the same boxes. The model was built from this same measurement, so the overlap here checks the building work, not the measurement.", "height": 13.5, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "miyapur-metro"},
+    {"name": "White house NE", "ring": [[1192.8, -179.77], [1211.49, -179.62], [1211.58, -191.32], [1192.88, -191.47]], "ringWhy": "The houses are not on the map. Corners solved from three aerial pictures taken from the west, the south and the east (cameras fitted to mapped roads and buildings); a street photo shows the same boxes. The model was built from this same measurement, so the overlap here checks the building work, not the measurement.", "height": 13.5, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "miyapur-metro"}
+  ],
+  "facts": [
+    {"what": "Street to station connections", "value": "Stairways on four arms, two external lifts at A and C, two external escalators at B and D. AB side to Miyapur X Roads, CD to JNTU.", "evidence": "counted", "source": "https://ltmetro.com/stations/miyapur/"},
+    {"what": "Roof", "value": "Two long curved ribbed halves with an open slot between them, crossed by white trusses; a small step at one joint about 28 m east of the middle.", "evidence": "counted", "source": "aerial pictures, December 2026"},
+    {"what": "Solar modules on the roof", "value": "Two rows on each half in two groups, 9.8 to 94.3 m and 104.4 to 130.6 m from the west end, to about 1 m.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "End walls", "value": "Plain light grey. West: small windows. East: two balconies with roller shutters.", "evidence": "counted", "source": "aerial pictures, December 2026"},
+    {"what": "White houses", "value": "Two on each side, 18.7 by 11.7 m, flat roofs with plant, roof 1.5 m under the platform level.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Aerial masts on the houses", "value": "Three, white: SW, SE and NW; none on the NE house. The foot of the drum stands 4 to 9 m over the platform level.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Covers over the stairs", "value": "Curved light sheets, about 5.2 m wide, level to 45 m from the middle, feet on the pavement at 68 to 76 m.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Height bar over the road", "value": "Exists east of the station: white bar with red blocks and discs, about 5.5 m, on two posts, with a green board. The inner post was measured 2 m south of the axis and stands 0.75 m nearer to it, clear of a carriageway of four lanes. The red and white signals and the red disc with an initial that stood here before are gone: no picture shows them.", "evidence": "counted", "source": "https://sripani.hatenablog.com/entry/2020/10/27/103830 and aerial pictures, December 2026"},
+    {"what": "Wall finish, proportions, planters", "value": "Off-white concrete, silver sheets, metal railings, palms and low hedges.", "evidence": "estimated", "source": "https://sripani.hatenablog.com/entry/2020/10/27/103830"},
+    {"what": "Roof underside and platform", "value": "Grey arched ribs, yellow-edged platforms, hanging blue signs.", "evidence": "estimated", "source": "https://files.yappe.in/place/full/miyapur-metro-station-8953430.webp"},
+    {"what": "Operating hours", "value": "6 am to 11 pm. Train intervals and turnaround compressed for the game.", "evidence": "measured", "source": "https://ltmetro.com/stations/miyapur/"},
+    {"what": "Row of stalls and brown railing south-west and north-west of the station", "value": "Their place is from the pictures; height, use and the western end of the railing are guesses.", "evidence": "guess"},
+    {"what": "Plant on the roofs, lamps, the number of flowers", "value": "Kind from the pictures, number and size guessed.", "evidence": "guess"}
+  ],
+  "unknown": [
+    "Exact roof height, vent and pier counts, paving and colour samples",
+    "Place of the blue inauguration arch with the black stone, seen in one street photo: left out",
+    "Individual gate letters within each pair",
+    "Static signage in the game does not show current tenants or service information."
+  ],
+  "viewpoints": [
+    {"what": "air, from the west", "ll": "17.495503,78.370873,59.59", "alt": 106, "pitch": -22.37, "fov": 29.17},
+    {"what": "air, from the south", "ll": "17.494349,78.372456,14.91", "alt": 125.8, "pitch": -21.69, "fov": 29.17},
+    {"what": "air, from the east", "ll": "17.495745,78.375296,285.74", "alt": 126.3, "pitch": -22, "fov": 29.17},
+    {"what": "street, from the east, height bar", "ll": "17.496445,78.373999,272", "alt": 1.6, "pitch": 11, "fov": 52},
+    {"what": "street, from the west", "ll": "17.496716,78.371899,96", "alt": 1.6, "pitch": 9, "fov": 50}
+  ]
+}

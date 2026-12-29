@@ -1,0 +1,72 @@
+{
+  "id": "cine-town",
+  "osm": [
+    "node/1344433412",
+    "way/1598059420"
+  ],
+  "parts": [
+    {
+      "name": "Hotel beside the cinema",
+      "osm": [
+        "way/1598059420"
+      ],
+      "height": 20.4,
+      "evidence": {
+        "outline": "measured",
+        "height": "estimated"
+      },
+      "heightNote": "From the camera solve named below; the roof rooms and the stair tower rise above it."
+    }
+  ],
+  "solidAbove": 5,
+  "iouGate": false,
+  "facts": [
+    {
+      "what": "Name and use",
+      "value": "Cine Town & Miraj Cinemas on Cine Town Lane",
+      "evidence": "measured",
+      "source": "https://www.openstreetmap.org/node/1344433412"
+    },
+    {
+      "what": "Outline and heights of the cinema",
+      "value": "Not on the map. The cameras of two pictures from opposite sides were solved with the hotel's mapped corners, NH 65 and Cine Town Lane as fixed points, then the corners seen in both were computed. The fixed points came out within about 3 m; plan about 3 m, heights about 1 m. The part along the lane was then moved 2.5 m west, half of what the lane's own middle line still asked for.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Halls",
+      "value": "Two side by side, each about 31 by 25 m, low gabled roofs of weathered grey ribbed sheet with the ridge running east-west, eaves about 11.7 m, ridge about 15 m, stained grey walls, a narrow flat roof with air conditioners and a blue sheet between them.",
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Front on the lane",
+      "value": "Beige panelled block about 15 m high: a high strip of windows in four parts with a pale frame, a low strip above an open undercroft, a bend with one more window, a dark rounded glass corner under a teal ribbed roof at its south end, a ramp up to an opening behind the glass corner, and a lower part with two strips of panes towards the hotel. A mast with aerials on the roof.",
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "West side",
+      "value": "Flat-roofed strip along the back with few openings and a stair head in the middle. A third picture, taken over Patel Cheruvu, agrees.",
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Hotel",
+      "value": "Five storeys, grid of windows between pale piers on the south side, shops under an awning, stair tower at the south-east corner, rooms and a lift tower on the roof, white arched front with black glass and a flat porch on the east side.",
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026"
+    },
+    {
+      "what": "Bar gate at the foot of the ramp",
+      "value": "Drawn so that nobody rides through the side of the ramp. The pictures are too coarse to show one.",
+      "evidence": "guess"
+    }
+  ],
+  "unknown": [
+    "Lettering on the cinema and on the hotel: nothing legible in the pictures, so the boards are blank",
+    "What is behind the glass corner",
+    "The painted advert on the hotel's west wall is left out on purpose",
+    "Doors and small windows on the north side"
+  ]
+}

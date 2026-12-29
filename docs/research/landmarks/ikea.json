@@ -1,0 +1,299 @@
+{
+ "id": "ikea",
+ "osm": [
+  "way/122796947"
+ ],
+ "iouGate": 0.9,
+ "parts": [
+  {
+   "name": "block 2, main hall",
+   "osm": "way/122796947",
+   "height": 15.9,
+   "roofY": 48.45,
+   "floors": 2,
+   "bays": {
+    "first_floor_glass_bays": 15,
+    "parking_pillars_seen": 3
+   },
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: ICESat-2 2024-01-30, 200 points",
+   "floors_evidence": "measured",
+   "floors_source": "published, over an open parking level",
+   "bays_note": "glass bays estimated from the 6 m module"
+  },
+  {
+   "name": "block 1, SW end",
+   "local": [
+    [
+     -842.4,
+     -19.1
+    ],
+    [
+     -760.9,
+     -92.5
+    ],
+    [
+     -777.7,
+     -111.1
+    ],
+    [
+     -859.3,
+     -37.5
+    ]
+   ],
+   "height": 19.5,
+   "roofY": 51.5,
+   "floors": 3,
+   "bays": {
+    "strip_windows": 2
+   },
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof; laser top 52.5",
+   "outline_evidence": "estimated",
+   "outline_source": "scaled from aerial view no. 19 with a solved camera, +-1 to 2 m, not a survey",
+   "note": "Outline corrected on 25 Dec 2026. It rests on the owner's aerial view no. 19 (docs/research/apple-views.md): its camera was solved on 15 points (corners of the OSM outline, road-photo heights), residual about 4 px, about 1 m; five corners of the tall roof then fall within 1 m of this ring, a strip 110 x 25 m along the front, and the hall behind it ends at the main roof's height. A measurement on an aerial view, not a survey, so +-1 to 2 m. The north-west limit used before was marked as a guess and was wrong; old ring: [-842.4,-19.1],[-812.3,-45.6],[-895,-135],[-930.2,-90.1]. Height and roofY are unchanged and still come from the road photos.",
+   "roof": true
+  },
+  {
+   "name": "stair recess",
+   "local": [
+    [
+     -806.7,
+     -39.2
+    ],
+    [
+     -812.3,
+     -45.6
+    ]
+   ],
+   "height": 14,
+   "bays": {
+    "landings": 5
+   },
+   "evidence": "counted",
+   "source": "photo 433"
+  },
+  {
+   "name": "pylon sign",
+   "local": [
+    [
+     -650,
+     -160
+    ]
+   ],
+   "height": 28,
+   "roofY": 65,
+   "bays": {
+    "sides": 3
+   },
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof, +-10 m in plan, +-2.5 m in height"
+  },
+  {
+   "name": "entrance canopy",
+   "local": [
+    [
+     -744,
+     -93
+    ],
+    [
+     -700,
+     -133
+    ]
+   ],
+   "height": 6,
+   "roofY": 39.1,
+   "bays": {},
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof; depth estimated"
+  }
+ ],
+ "facts": [
+  {
+   "what": "built-up area",
+   "value": 400000,
+   "unit": "sq ft",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "plot",
+   "value": 13,
+   "unit": "acres",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "opened",
+   "value": "2018-08-09",
+   "unit": "date",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "SE wall length",
+   "value": 132.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "NE wall length",
+   "value": 102,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OSM"
+  },
+  {
+   "what": "blue to yellow change on the SE wall",
+   "value": 52.5,
+   "unit": "m from v7",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "first-floor glass band",
+   "value": [
+    39.0,
+    43.7
+   ],
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "ground-floor glass",
+   "value": [
+    34.9,
+    38.6
+   ],
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "first-floor mullion module",
+   "value": 6.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof: s 65.0, 70.9, 77.5"
+  },
+  {
+   "what": "parking pillars at",
+   "value": [
+    15.5,
+    24.3,
+    34.1
+   ],
+   "unit": "m from v7",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "IKEA letters on block 1",
+   "value": [
+    15,
+    2.5
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "entrance sign",
+   "value": [
+    123,
+    132
+   ],
+   "unit": "m from v7",
+   "evidence": "measured",
+   "source": "KartaView 4379673, five frames solved together, hung on the laser roof"
+  },
+  {
+   "what": "arm lamps over the banner",
+   "value": 3,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "photo 435"
+  },
+  {
+   "what": "floodlights on the NE roof edge, at least",
+   "value": 6,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "KartaView 4379673"
+  },
+  {
+   "what": "laser roof",
+   "value": 48.45,
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: ICESat-2 2024-01-30, 200 points"
+  },
+  {
+   "what": "pylon sign panel, width and height",
+   "value": [
+    16.5,
+    4.7
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "three frames at 121 to 239 m, +-1 m"
+  }
+ ],
+ "colours": {
+  "blue_sampled": "#3a599d",
+  "blue_build_eye": "#0f4fa8",
+  "yellow_sampled": "#fbd632",
+  "yellow_build_eye": "#fbc900",
+  "glass": "#788693",
+  "boundary_wall": "#bcb8ab",
+  "stone_bank": "#bbac8e",
+  "pylon_blue": "#6e7a9e",
+  "mast": "#73777d"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/ikea/kv_4379673_431.jpg",
+   "ll": "17.437535,78.374905,42.8",
+   "alt": 1.9,
+   "pitch": 3.3,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "bundle of 5 frames, residuals up to 9 px of 3264"
+  },
+  {
+   "photo": "data/raw/photos/ikea/kv_4379673_433.jpg",
+   "ll": "17.437820,78.375220,44.8",
+   "alt": 1.6,
+   "pitch": 2.1,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "bundle of 5 frames, residuals up to 9 px of 3264"
+  },
+  {
+   "photo": "data/raw/photos/ikea/kv_4379673_435.jpg",
+   "ll": "17.437932,78.375377,44.9",
+   "alt": 1.6,
+   "pitch": 1.4,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "bundle of 5 frames, residuals up to 9 px of 3264"
+  },
+  {
+   "photo": "data/raw/photos/ikea/kv_4379673_437.jpg",
+   "ll": "17.438259,78.375782,45.8",
+   "alt": 1.3,
+   "pitch": 0.8,
+   "fov": 42.2,
+   "evidence": "measured",
+   "note": "bundle of 5 frames, residuals up to 9 px of 3264"
+  }
+ ],
+ "unknown": [
+  "NW back, docks, roof plant",
+  "canopy depth",
+  "letter heights on the NE wall",
+  "changes after January 2022 except sign and mast (seen Feb 2025)"
+ ]
+}

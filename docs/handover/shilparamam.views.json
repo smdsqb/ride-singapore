@@ -1,0 +1,82 @@
+[
+ {
+  "ll": "17.452909,78.379535,276",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 5,
+  "out": "shots/shilparamam-gate.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.452909,78.379450,276",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 12,
+  "out": "shots/shilparamam-gate-near.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.453217,78.379516,272",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 5,
+  "out": "shots/shilparamam-arch.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.453903,78.378951,225",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 4,
+  "out": "shots/shilparamam-moon-wall.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.453940,78.378829,232",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 4,
+  "out": "shots/shilparamam-bazaar-gate.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.453560,78.378613,330",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 6,
+  "out": "shots/shilparamam-plaza.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.452928,78.379752,165",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 4,
+  "out": "shots/shilparamam-village-wall.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.452458,78.379309,60",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 3,
+  "out": "shots/shilparamam-stalls.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.450126,78.382510,245",
+  "alt": 1.7,
+  "fov": 78,
+  "pitch": 9,
+  "out": "shots/shilparamam-broadridge.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.452277,78.379705,300",
+  "alt": 60,
+  "fov": 65,
+  "pitch": -25,
+  "out": "shots/shilparamam-above.png",
+  "hour": 10
+ }
+]

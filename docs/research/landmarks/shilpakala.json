@@ -1,0 +1,462 @@
+{
+ "id": "shilpakala",
+ "osm": [
+  "way/108237849",
+  "way/1113281333",
+  "way/360990985",
+  "way/360990986",
+  "way/360989957"
+ ],
+ "iouGate": false,
+ "solidAbove": 2.1,
+ "parts": [
+  {
+   "name": "Hall with stage house, wings and annexes",
+   "ring": [
+    [
+     -357.0,
+     -1453.6
+    ],
+    [
+     -355.9,
+     -1460.0
+    ],
+    [
+     -348.0,
+     -1466.6
+    ],
+    [
+     -352.7,
+     -1474.1
+    ],
+    [
+     -349.2,
+     -1493.5
+    ],
+    [
+     -343.0,
+     -1498.8
+    ],
+    [
+     -347.1,
+     -1505.4
+    ],
+    [
+     -347.9,
+     -1506.6
+    ],
+    [
+     -346.9,
+     -1512.5
+    ],
+    [
+     -362.0,
+     -1515.3
+    ],
+    [
+     -363.0,
+     -1509.8
+    ],
+    [
+     -379.0,
+     -1513.2
+    ],
+    [
+     -388.4,
+     -1514.5
+    ],
+    [
+     -386.3,
+     -1526.2
+    ],
+    [
+     -393.9,
+     -1527.6
+    ],
+    [
+     -395.3,
+     -1519.8
+    ],
+    [
+     -412.0,
+     -1522.9
+    ],
+    [
+     -414.3,
+     -1510.1
+    ],
+    [
+     -412.2,
+     -1509.7
+    ],
+    [
+     -418.1,
+     -1477.0
+    ],
+    [
+     -406.4,
+     -1474.9
+    ],
+    [
+     -405.8,
+     -1478.3
+    ],
+    [
+     -400.0,
+     -1475.7
+    ],
+    [
+     -401.7,
+     -1466.3
+    ],
+    [
+     -390.9,
+     -1465.0
+    ],
+    [
+     -381.2,
+     -1463.6
+    ],
+    [
+     -381.8,
+     -1460.1
+    ],
+    [
+     -372.3,
+     -1458.4
+    ],
+    [
+     -372.7,
+     -1456.4
+    ]
+   ],
+   "ringWhy": "Map way/108237849 (measured in OSM, 32 corners) is wider at the back and south-west than the building in the owner's aerial view 27, where a drive passes; this ring is the ground outline read from view 27 with its solved camera, front corners from the map",
+   "height": 21,
+   "roofY": 47,
+   "evidence": "measured",
+   "source": "view 27, camera solved on points of the hall, the round building and the KFC block: drum rim 46.5, stage house 47.3, terrace parapet 42, wings 35.4 (world y); height raster 45 to 46.6"
+  },
+  {
+   "name": "Entrance front",
+   "ring": [
+    [
+     -352.4,
+     -1474.0
+    ],
+    [
+     -348.9,
+     -1493.5
+    ],
+    [
+     -353.9,
+     -1494.4
+    ],
+    [
+     -357.4,
+     -1474.9
+    ]
+   ],
+   "ringWhy": "The pavilion is part of map way/108237849; its own corners (piers at 9.9 m each side of the axis) are measured in the CC0 photo of 6 February 2025 and in view 27",
+   "height": 16,
+   "roofY": 42.6,
+   "evidence": "measured",
+   "source": "three photos agree within 0.3 m: eaves 13.4 m over the sill, hips 15.6 m; sill 28.2"
+  },
+  {
+   "name": "Round building",
+   "osm": "way/1113281333",
+   "height": 3.8,
+   "roofY": 27.9,
+   "floors": 1,
+   "evidence": "measured",
+   "source": "view 27: wall foot 24.2, roof deck 27.9, parapet 28.7, top of the little dome 29.6; height raster 5.2",
+   "ring": [
+    [
+     -307.3,
+     -1554.4
+    ],
+    [
+     -304.9,
+     -1552.1
+    ],
+    [
+     -302.9,
+     -1549.5
+    ],
+    [
+     -301.3,
+     -1546.6
+    ],
+    [
+     -300.1,
+     -1543.5
+    ],
+    [
+     -299.4,
+     -1540.3
+    ],
+    [
+     -299.2,
+     -1537.0
+    ],
+    [
+     -299.5,
+     -1533.7
+    ],
+    [
+     -300.2,
+     -1530.5
+    ],
+    [
+     -297.9,
+     -1529.8
+    ],
+    [
+     -299.4,
+     -1526.2
+    ],
+    [
+     -301.4,
+     -1522.8
+    ],
+    [
+     -303.8,
+     -1519.8
+    ],
+    [
+     -306.8,
+     -1517.3
+    ],
+    [
+     -310.1,
+     -1515.2
+    ],
+    [
+     -313.6,
+     -1513.7
+    ],
+    [
+     -317.4,
+     -1512.7
+    ],
+    [
+     -321.3,
+     -1512.3
+    ],
+    [
+     -325.2,
+     -1512.6
+    ],
+    [
+     -329.0,
+     -1513.5
+    ],
+    [
+     -332.6,
+     -1514.9
+    ],
+    [
+     -335.9,
+     -1516.9
+    ],
+    [
+     -338.9,
+     -1519.4
+    ],
+    [
+     -341.5,
+     -1522.3
+    ],
+    [
+     -343.6,
+     -1525.6
+    ],
+    [
+     -345.1,
+     -1529.2
+    ],
+    [
+     -342.3,
+     -1530.1
+    ],
+    [
+     -343.2,
+     -1533.3
+    ],
+    [
+     -343.5,
+     -1536.6
+    ],
+    [
+     -343.3,
+     -1539.9
+    ],
+    [
+     -342.7,
+     -1543.2
+    ],
+    [
+     -341.5,
+     -1546.3
+    ],
+    [
+     -339.9,
+     -1549.2
+    ],
+    [
+     -337.8,
+     -1551.9
+    ],
+    [
+     -340.6,
+     -1554.3
+    ],
+    [
+     -337.7,
+     -1557.0
+    ],
+    [
+     -334.5,
+     -1559.2
+    ],
+    [
+     -331.0,
+     -1561.0
+    ],
+    [
+     -327.3,
+     -1562.1
+    ],
+    [
+     -323.4,
+     -1562.7
+    ],
+    [
+     -319.5,
+     -1562.6
+    ],
+    [
+     -315.6,
+     -1562.0
+    ],
+    [
+     -311.9,
+     -1560.8
+    ],
+    [
+     -308.4,
+     -1559.1
+    ],
+    [
+     -305.2,
+     -1556.8
+    ]
+   ],
+   "ringWhy": "The map draws one plain circle of 26 m radius; the owner's aerial view 27 shows a parapet that steps in to about 22 m on the side of the Kondapur road and on the side of the hall's north yard, 19 edge points measured with the solved camera"
+  },
+  {
+   "name": "KFC",
+   "osm": "way/360990985",
+   "height": 8.3,
+   "roofY": 35.6,
+   "floors": 2,
+   "evidence": "measured",
+   "source": "view 27: foot 27.4, top 34.9 to 35.6; height raster 8.3"
+  },
+  {
+   "name": "House of Amaha Telugu Kitchen",
+   "osm": "way/360990986",
+   "height": 11.4,
+   "roofY": 39.8,
+   "floors": 3,
+   "evidence": "estimated",
+   "source": "view 27: foot 28, top of the walls 38.6 measured, sheet roofs on posts 1.5 to 2.7 m above that by eye; three storeys counted in views 27 and 29; height raster 8.9"
+  },
+  {
+   "name": "Bare concrete frame",
+   "osm": "way/360989957",
+   "height": 9.8,
+   "roofY": 42.4,
+   "floors": 3,
+   "evidence": "counted",
+   "source": "view 29: two storeys, the southern part three; storey height 3.25 is estimated; height raster 9.3"
+  }
+ ],
+ "facts": [
+  {
+   "what": "seats",
+   "value": 2500,
+   "unit": "seats",
+   "evidence": "counted",
+   "source": "https://en.wikipedia.org/wiki/Shilpakala_Vedika"
+  },
+  {
+   "what": "entrance eaves over the door sill",
+   "value": 13.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "three front photos, cameras solved"
+  },
+  {
+   "what": "width of the entrance pavilion between the outer edges of the piers",
+   "value": 19.8,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "map corners and photo"
+  },
+  {
+   "what": "red panels under the eaves",
+   "value": 13,
+   "unit": "panels, 3 + 7 + 3",
+   "evidence": "counted",
+   "source": "CC0 photo of 6 February 2025"
+  },
+  {
+   "what": "door opening",
+   "value": 6.2,
+   "unit": "m wide and high",
+   "evidence": "measured",
+   "source": "CC0 photo of 6 February 2025"
+  },
+  {
+   "what": "steps before the door",
+   "value": 14,
+   "unit": "risers",
+   "evidence": "estimated",
+   "source": "13 counted on the photos, one more to reach the sloping ground"
+  },
+  {
+   "what": "roof lights on the round building",
+   "value": 8,
+   "unit": "in four pairs",
+   "evidence": "counted",
+   "source": "view 27"
+  },
+  {
+   "what": "radial beams on the round building",
+   "value": 16,
+   "unit": "beams",
+   "evidence": "counted",
+   "source": "view 27"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/apple/27",
+   "ll": [
+    17.4521287,
+    78.3833371
+   ],
+   "alt": 253.0,
+   "fov": 28.6,
+   "heading": 251.9,
+   "pitch": -26.9
+  }
+ ],
+ "unknown": [
+  "Height and shape of the stage house's back wall and doors: no picture",
+  "Rise of the oval roof and the direction of its sheets",
+  "South side of the hall below the terrace",
+  "Inside of the hall"
+ ]
+}

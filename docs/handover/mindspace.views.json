@@ -1,0 +1,106 @@
+[
+ {
+  "ll": "17.441089,78.377604,90",
+  "alt": 1.65,
+  "pitch": 3,
+  "fov": 60,
+  "hour": 16,
+  "out": "shots/mindspace/n_gate_10.png"
+ },
+ {
+  "ll": "17.440523,78.379149,166.6",
+  "alt": 1.65,
+  "pitch": 7.2,
+  "fov": 56.8,
+  "hour": 11,
+  "out": "shots/mindspace/n_pA_30932.png"
+ },
+ {
+  "ll": "17.440367,78.379272,190",
+  "alt": 1.65,
+  "pitch": 6,
+  "fov": 60,
+  "hour": 20,
+  "out": "shots/mindspace/n_social_night.png"
+ },
+ {
+  "ll": "17.442066,78.380533,350",
+  "alt": 1.65,
+  "pitch": 9,
+  "fov": 75,
+  "hour": 16,
+  "out": "shots/mindspace/n_club_ring.png"
+ },
+ {
+  "ll": "17.442428,78.380411,15",
+  "alt": 1.65,
+  "pitch": 12,
+  "fov": 80,
+  "hour": 16,
+  "out": "shots/mindspace/n_club_court.png"
+ },
+ {
+  "ll": "17.442428,78.380411,15",
+  "alt": 1.65,
+  "pitch": 12,
+  "fov": 80,
+  "hour": 20,
+  "out": "shots/mindspace/n_club_court_night.png"
+ },
+ {
+  "ll": "17.442879,78.379968,105",
+  "alt": 1.65,
+  "pitch": 5,
+  "fov": 75,
+  "hour": 16,
+  "out": "shots/mindspace/n_club_drop.png"
+ },
+ {
+  "ll": "17.441958,78.380976,185",
+  "alt": 1.65,
+  "pitch": 22,
+  "fov": 75,
+  "hour": 11,
+  "out": "shots/mindspace/n_b9_north.png"
+ },
+ {
+  "ll": "17.441976,78.379752,330",
+  "alt": 1.65,
+  "pitch": 14,
+  "fov": 75,
+  "hour": 16,
+  "out": "shots/mindspace/n_b4_b6.png"
+ },
+ {
+  "ll": "17.440367,78.379686,75",
+  "alt": 1.65,
+  "pitch": 8,
+  "fov": 75,
+  "hour": 16,
+  "out": "shots/mindspace/n_b8_foot.png"
+ },
+ {
+  "ll": "17.443919,78.381074,47",
+  "alt": 1.7,
+  "pitch": 22,
+  "fov": 90,
+  "hour": 16,
+  "out": "shots/mindspace/f_b1_hoarding.png"
+ },
+ {
+  "ll": "17.444032,78.379054,40",
+  "alt": 1.7,
+  "pitch": 14,
+  "fov": 80,
+  "hour": 16,
+  "out": "shots/mindspace/f_b2b_porch.png"
+ },
+ {
+  "ll": "17.440205,78.378970,135",
+  "alt": 1.7,
+  "pitch": 4,
+  "fov": 80,
+  "hour": 16,
+  "out": "shots/mindspace/f_social_hedge.png"
+ }
+]

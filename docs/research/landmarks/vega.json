@@ -1,0 +1,234 @@
+{
+ "id": "vega",
+ "iouGate": 0.9,
+ "solidAbove": 4,
+ "solidAboveWhy": "fences and the small canopy stand outside the building outlines",
+ "parts": [
+  {
+   "name": "Vega Block",
+   "osm": "way/68875336",
+   "height": 54.4,
+   "roofY": 76.7,
+   "floors": 7,
+   "parking": 6,
+   "evidence": "measured",
+   "source": "ICESat-2 laser in public/world/buildings/all.json, 54.4 over 22.3; the point of the parapet at the tip solved at 76.7 too, main roof 72.9: owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m. 7 office floors over 6 parking levels: CapitaLand listing of International Tech Park Hyderabad"
+  },
+  {
+   "name": "Atria",
+   "osm": "way/747200716",
+   "ring": [
+    [
+     190.5,
+     306.2
+    ],
+    [
+     238.6,
+     318.9
+    ],
+    [
+     253.8,
+     258.3
+    ],
+    [
+     216.3,
+     243.9
+    ]
+   ],
+   "ringWhy": "Two sources against the map: four pictures from solved cameras show a plain four-sided plan, and the open height raster of 2023 (cells over 30 m, inside against a 5 m band round it) overlaps the map outline by 0.64 and this one by 0.73. The W corner lies 7.8 m further out than mapped, the S corner 2.0 m, and the notch of up to 5.7 m in the N side is not there.",
+   "height": 55.2,
+   "roofY": 83.4,
+   "floors": 12,
+   "evidence": "measured",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m; 82.8 to 84.6 solved; 12 office floors: CapitaLand listing of International Tech Park Hyderabad, counted too"
+  },
+  {
+   "name": "Capella",
+   "osm": "way/68875332",
+   "height": 31.6,
+   "roofY": 56.1,
+   "floors": 7,
+   "evidence": "measured",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m; 55.8 to 56.5 solved. The raster value 50.4 m in all.json is wrong"
+  },
+  {
+   "name": "NCC House",
+   "osm": "way/68907601",
+   "height": 54.3,
+   "roofY": 56,
+   "evidence": "measured",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m; W half 56, frame over the terrace of the E half 54.6 to 56"
+  },
+  {
+   "name": "Sumukhi Orbit",
+   "osm": "way/356201447",
+   "height": 23,
+   "roofY": 28,
+   "floors": 6,
+   "evidence": "estimated",
+   "source": "open height raster of 2023: four fifths of its cells up to 23 m, stair heads 26 to 28.5 m (all.json has 27.3); six floors of flats from letting pages and the map, the stilt floor below is a guess"
+  },
+  {
+   "name": "Orion, demolished 2025: empty plot",
+   "osm": "way/68879527",
+   "outline": false,
+   "ring": [
+    [
+     199.2,
+     435
+    ],
+    [
+     203.9,
+     426.7
+    ],
+    [
+     215.8,
+     402.4
+    ],
+    [
+     231.5,
+     382.1
+    ],
+    [
+     243.8,
+     371.8
+    ],
+    [
+     253.6,
+     372.8
+    ],
+    [
+     270.9,
+     385.3
+    ],
+    [
+     289,
+     398.4
+    ],
+    [
+     272,
+     423.4
+    ],
+    [
+     241.4,
+     470.4
+    ],
+    [
+     236.2,
+     478.6
+    ],
+    [
+     222.9,
+     466.4
+    ],
+    [
+     209.1,
+     454.4
+    ]
+   ],
+   "ringWhy": "Not a corrected building: the building is gone, and this is the bare ground inside the fences, solved from picture 07. It lies 11 m above the ground at the centre of the model, so the tool would count the soil as a building.",
+   "evidence": "measured",
+   "source": "CapitaLand India Trust slides of July 2025 (demolition under way); bare earth in aerial of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at only) and in data/raw/apple/07"
+  }
+ ],
+ "facts": [
+  {
+   "what": "storey of Vega offices",
+   "value": 3.97,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m"
+  },
+  {
+   "what": "parking levels of Vega",
+   "value": 6,
+   "evidence": "counted",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m and CapitaLand listing of International Tech Park Hyderabad"
+  },
+  {
+   "what": "parking level of Vega",
+   "value": 2.9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m"
+  },
+  {
+   "what": "storey of Atria",
+   "value": 3.95,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial views data/raw/apple/07, 16, 03, 04 (looked at and measured only), four cameras solved together with one focal length, about +-1.5 m"
+  },
+  {
+   "what": "storey of Capella",
+   "value": 3.6,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "seven rows between y 30.9 and 56"
+  },
+  {
+   "what": "storey of NCC House",
+   "value": 3.87,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "staggered windows, aerial of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at only)"
+  },
+  {
+   "what": "storey of Sumukhi Orbit",
+   "value": 3.15,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "height over six floors"
+  },
+  {
+   "what": "fence of the plot",
+   "value": 2.6,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "by eye"
+  },
+  {
+   "what": "round stair tower in the front of Vega",
+   "value": 1,
+   "evidence": "counted",
+   "source": "two listing photos from before the repainting; its place +-2 m"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "picture 07",
+   "photo": "data/raw/apple/07",
+   "x": 343.2,
+   "y": 265.1,
+   "z": 840.6,
+   "heading": -16.76,
+   "pitch": -25.2,
+   "fov": 29.7
+  },
+  {
+   "name": "picture 16",
+   "photo": "data/raw/apple/16",
+   "x": 1059.7,
+   "y": 793.7,
+   "z": -65.6,
+   "heading": -117.71,
+   "pitch": -28.94,
+   "fov": 29.7
+  },
+  {
+   "name": "plot from Inorbit Mall Road",
+   "ll": "17.433708,78.384845,45",
+   "alt": 1.7,
+   "fov": 62,
+   "pitch": 10
+  }
+ ],
+ "unknown": [
+  "N side and W end of NCC House",
+  "NW walls of Vega and Capella",
+  "facades of Sumukhi Orbit",
+  "colour of the stair tower and lobby of Vega after the repainting",
+  "whether VEGA still hangs on the front",
+  "what lies in the heaps of the plot"
+ ]
+}

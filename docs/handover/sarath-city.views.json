@@ -1,0 +1,58 @@
+[
+ {
+  "ll": "17.456840,78.364753,285",
+  "fov": 75,
+  "pitch": 12,
+  "out": "shots/sarath-city-road.png",
+  "hour": 16,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.457229,78.365055,282",
+  "fov": 75,
+  "pitch": 6,
+  "out": "shots/sarath-city-flyover.png",
+  "hour": 16,
+  "alt": 11
+ },
+ {
+  "ll": "17.457084,78.364753,318",
+  "fov": 75,
+  "pitch": 10,
+  "out": "shots/sarath-city-doors-night.png",
+  "hour": 20,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.457034,78.363469,50",
+  "fov": 75,
+  "pitch": 10,
+  "out": "shots/sarath-city-south.png",
+  "hour": 10,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.456542,78.364593,300",
+  "fov": 75,
+  "pitch": 14,
+  "out": "shots/sarath-city-corner.png",
+  "hour": 10,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.457084,78.362852,60",
+  "fov": 75,
+  "pitch": 10,
+  "out": "shots/sarath-city-south-west.png",
+  "hour": 16,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.459054,78.365111,215",
+  "fov": 75,
+  "pitch": -22,
+  "out": "shots/sarath-city-roof.png",
+  "hour": 16,
+  "alt": 70
+ }
+]

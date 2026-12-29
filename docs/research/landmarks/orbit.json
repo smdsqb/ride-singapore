@@ -1,0 +1,252 @@
+{
+ "id": "orbit",
+ "osm": [
+  "way/940530591",
+  "way/940530590",
+  "way/940530592",
+  "way/1206817965",
+  "way/1206817964"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Orbit",
+   "osm": [
+    "way/940530591",
+    "way/940530590"
+   ],
+   "height": 106,
+   "roofY": 121.2,
+   "floors": 25,
+   "evidence": "measured",
+   "source": "25 levels counted on the frontal photo of the east face, scale 8.79 px/m gives 106 m; picture 09 solved with the height free gives 105.9, picture 20 gives 108.9; developer: G+24 at 4.2 m; published list 105 m. The height raster's 127.8 is wrong"
+  },
+  {
+   "name": "My Home Twitza",
+   "osm": "way/940530592",
+   "height": 92.9,
+   "roofY": 104.25,
+   "floors": 21,
+   "evidence": "measured",
+   "source": "ICESat-2 laser in public/world/buildings/all.json; picture 20 gives 86.7"
+  },
+  {
+   "name": "Cafe Niloufer",
+   "osm": "way/1206817965",
+   "height": 22.3,
+   "roofY": 38.3,
+   "floors": 4,
+   "evidence": "estimated",
+   "source": "data/raw/apple/09, 11 and 20 (owner's aerial views), cameras solved: 22.3 m to the rim of the louvred screen; the raster has 18.1"
+  },
+  {
+   "name": "Pump house",
+   "osm": "way/1206817964",
+   "height": 8,
+   "roofY": 25.6,
+   "floors": 1,
+   "evidence": "estimated",
+   "source": "data/raw/apple/09, 11 and 20 (owner's aerial views), cameras solved (11), +-2 m; the raster has 10.5"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Orbit storey height",
+   "value": 4.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "developer: 4.2 m floor to floor; agrees with the photo"
+  },
+  {
+   "what": "Orbit champagne strips at each corner",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frontal photo of the east face (Orbit_by_Auro_Realty_Hitech_City.jpg)"
+  },
+  {
+   "what": "Orbit distance between strips",
+   "value": 3.35,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "same photo"
+  },
+  {
+   "what": "Orbit bend of the strips",
+   "value": 33,
+   "unit": "degrees",
+   "evidence": "measured",
+   "source": "same photo"
+  },
+  {
+   "what": "Orbit pane width in the middle field",
+   "value": 1.117,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "same photo, about 30 panes on 34 m"
+  },
+  {
+   "what": "Orbit depth of the west notch",
+   "value": 19,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OpenStreetMap ways 940530591 and 940530590; the slot they leave on the east side is not real, the photo shows that face closed"
+  },
+  {
+   "what": "Twitza waist of the hourglass, share of the height above the ground floor",
+   "value": 0.36,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "pictures 09 and 20"
+  },
+  {
+   "what": "Niloufer panes between the strips, road side",
+   "value": "5, 24, 5",
+   "unit": "",
+   "evidence": "counted",
+   "source": "street photo of the cafe"
+  },
+  {
+   "what": "Control building roof y",
+   "value": 31.2,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/09, 11 and 20 (owner's aerial views), cameras solved (11), +-2 m"
+  },
+  {
+   "what": "220 kV GIS hall roof y",
+   "value": 37.6,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/09, 11 and 20 (owner's aerial views), cameras solved (11), +-2 m"
+  },
+  {
+   "what": "Block labelled Storable: storeys",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 11"
+  },
+  {
+   "what": "Block labelled Storable roof y",
+   "value": 35.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/09, 11 and 20 (owner's aerial views), cameras solved (11), +-2 m"
+  },
+  {
+   "what": "fire walls in the yard",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 11"
+  },
+  {
+   "what": "fire wall height",
+   "value": 10.9,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/09, 11 and 20 (owner's aerial views), cameras solved (11), 8.8 to 11.3 m"
+  },
+  {
+   "what": "height of the two lattice masts",
+   "value": 44,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "stand over the control building in street frames of 2022, foot and top never in one frame"
+  },
+  {
+   "what": "Twitza east side",
+   "value": 0,
+   "unit": "",
+   "evidence": "guess",
+   "source": "no picture shows it; drawn like the west side without the sign"
+  },
+  {
+   "what": "Orbit south and west ground floor doors",
+   "value": 0,
+   "unit": "",
+   "evidence": "guess",
+   "source": "not seen"
+  },
+  {
+   "what": "Orbit louvred tower on the north edge of the roof, height over the roof",
+   "value": 10,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m; the height raster has 127.8 there"
+  },
+  {
+   "what": "Niloufer cooling units that can be seen on the roof",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m"
+  },
+  {
+   "what": "Niloufer fans that can be seen on the roof",
+   "value": 14,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m"
+  },
+  {
+   "what": "Niloufer big line of the sign, height",
+   "value": 3,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m"
+  },
+  {
+   "what": "Niloufer paved strip south, pitch of the slabs",
+   "value": 5.9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m"
+  },
+  {
+   "what": "teal sunshades at the way in",
+   "value": 3,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m"
+  },
+  {
+   "what": "Orbit solar tables on the roof",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/apple/24 (owner's aerial view), camera solved, 1 to 3 m"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/apple/11",
+   "ll": [
+    17.4351205,
+    78.3778372
+   ],
+   "alt": 133,
+   "fov": 30.6,
+   "heading": 272.2,
+   "pitch": -28.2
+  },
+  {
+   "photo": "data/raw/apple/24",
+   "ll": [
+    17.4347567,
+    78.3795096
+   ],
+   "alt": 162,
+   "fov": 32,
+   "heading": 254.5,
+   "pitch": -24.8
+  }
+ ],
+ "unknown": [
+  "names on the unreadable tenant boards of Orbit",
+  "what the height raster saw at v93ed371944, va423f735c3, v13eef97b7a, v46da039b93, v5ae45db662, v368c59dc30, vcd1a77c072: nothing stands there in picture 11",
+  "east side of Twitza",
+  "state in December 2026"
+ ]
+}

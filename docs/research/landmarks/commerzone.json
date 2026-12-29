@@ -1,0 +1,265 @@
+{
+ "id": "commerzone",
+ "osm": [
+  "way/1133460476"
+ ],
+ "yNote": "height is metres above own ground (y 37.5); roofY is world y (m above 560 m asl)",
+ "parts": [
+  {
+   "name": "L-shaped tower",
+   "osm": "way/1133460476",
+   "height": 100.0,
+   "roofY": 138,
+   "floors": 22,
+   "floorsAbovePodium": 20,
+   "floorPitch": 4.15,
+   "bays": {
+    "NW": {
+     "fins": 9,
+     "windowColumns": [
+      1,
+      6,
+      6,
+      6,
+      6,
+      2,
+      1
+     ],
+     "windowRows": 19
+    },
+    "SW": {
+     "windowColumns": [
+      1,
+      7,
+      11
+     ],
+     "note": "outer bay seen at a flat angle, +-1"
+    },
+    "NE": {
+     "terraceStack": 4,
+     "balconyLevels": 19,
+     "windowColumns": 5
+    },
+    "SE": {
+     "terraceStack": 4,
+     "balconyLevels": 19,
+     "windowColumns": 4,
+     "note": "guess: columns"
+    }
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "measured",
+    "floorsAbovePodium": "counted",
+    "floorPitch": "estimated",
+    "bays": "counted"
+   },
+   "source": "OSM height=100 levels=22; e-architect.com; photo commerzone/raheja_commerzone_office_building_hyderabad.jpg; Street View Apr and Oct 2026 (looked at)"
+  },
+  {
+   "name": "fins above roof",
+   "height": 104.0,
+   "evidence": "estimated",
+   "source": "resection, 2 to 6 m above the parapet"
+  },
+  {
+   "name": "granite cliff, south-west",
+   "height": 28.0,
+   "evidence": "estimated",
+   "source": "Street View Apr 2026; height over Dallas Centre Road, 25 to 30"
+  },
+  {
+   "name": "podium with garden",
+   "height": 16.5,
+   "roofY": 55.4,
+   "ring": [
+    [
+     -231,
+     899
+    ],
+    [
+     -193.4,
+     930
+    ],
+    [
+     -214.3,
+     953.3
+    ],
+    [
+     -219.6,
+     953.1
+    ],
+    [
+     -226.2,
+     947.9
+    ],
+    [
+     -255.4,
+     982.6
+    ],
+    [
+     -262,
+     990.5
+    ],
+    [
+     -267.3,
+     998
+    ],
+    [
+     -276,
+     1010.6
+    ],
+    [
+     -302.9,
+     986.2
+    ]
+   ],
+   "ringWhy": "no outline in OpenStreetMap; corners from camera solves of the owner's aerial pictures 14 and 15 against the mapped tower corners and lanes, +-1.5 m",
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures 14 and 15; deck at y 53, roof of the glazed lift y 55.3"
+  },
+  {
+   "name": "white service building, west",
+   "height": 18.0,
+   "roofY": 48.5,
+   "ring": [
+    [
+     -425.1,
+     957.1
+    ],
+    [
+     -410.2,
+     955.4
+    ],
+    [
+     -407.2,
+     982.4
+    ],
+    [
+     -422.1,
+     984.0
+    ]
+   ],
+   "ringWhy": "no outline in OpenStreetMap; corners from camera solves of the owner's aerial pictures 14 and 15 against the mapped tower corners and lanes, +-1.5 m; its front also from a street view of April 2026",
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "box top y 46 by resection; chillers on it guess 2.5 m"
+  }
+ ],
+ "facts": [
+  {
+   "what": "leasable area",
+   "value": 2631000,
+   "unit": "sq ft",
+   "evidence": "measured",
+   "source": "https://www.e-architect.com"
+  },
+  {
+   "what": "storeys of superstructure",
+   "value": 20,
+   "unit": "storeys",
+   "evidence": "measured",
+   "source": "https://www.e-architect.com"
+  },
+  {
+   "what": "podium garden",
+   "value": 4.5,
+   "unit": "acre",
+   "evidence": "measured",
+   "source": "https://www.e-architect.com"
+  },
+  {
+   "what": "NW facade fin rhythm",
+   "value": 35,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "three camera solves averaged"
+  },
+  {
+   "what": "window column spacing",
+   "value": 3.65,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve of the Commons photo and of one aerial picture"
+  },
+  {
+   "what": "Qualcomm sign NW, from W corner",
+   "value": [
+    3,
+    27
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "resection of the Commons photo"
+  },
+  {
+   "what": "Qualcomm sign SW, from W corner",
+   "value": [
+    65,
+    91
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "Street View Apr 2026, looked at"
+  },
+  {
+   "what": "pale wall colour, shade",
+   "value": "#8b959f",
+   "unit": "sRGB",
+   "evidence": "estimated",
+   "source": "median of Commons photo"
+  },
+  {
+   "what": "fin colour, shade",
+   "value": "#2e3d4d",
+   "unit": "sRGB",
+   "evidence": "estimated",
+   "source": "median of Commons photo"
+  },
+  {
+   "what": "service podium colour",
+   "value": "#e1eaf3",
+   "unit": "sRGB",
+   "evidence": "estimated",
+   "source": "median of Commons photo"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/commerzone/raheja_commerzone_office_building_hyderabad.jpg",
+   "ll": "17.429439,78.378445,97.9",
+   "alt": 1.6,
+   "fov": 69.2,
+   "pitch": 20.2,
+   "note": "solved; fov is vertical, portrait 3:4"
+  },
+  {
+   "photo": null,
+   "ll": "17.428958,78.378571,79.9",
+   "alt": 2.6,
+   "fov": 91.4,
+   "pitch": 15.3,
+   "note": "Street View Apr 2026: W corner, cliff, service building; look only"
+  },
+  {
+   "photo": null,
+   "ll": "17.429863,78.381500,248.8",
+   "alt": 2.6,
+   "fov": 89.7,
+   "pitch": 17.7,
+   "note": "Street View Oct 2026: NE end with four terraces, Sattva T2 behind; look only"
+  }
+ ],
+ "unknown": [
+  "podium plan on the east side",
+  "gate positions",
+  "columns in the last two NW bays and outer SW bay",
+  "night lighting",
+  "paint colours (camera values only)"
+ ],
+ "iouGate": false,
+ "iouNote": "the landmark also draws podium, yard, rock and sheds that have no mapped outline; the tower alone covers its outline (IoU 0.949 before they were added)"
+}

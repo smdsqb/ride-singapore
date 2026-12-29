@@ -1,0 +1,2 @@
+/** Buildings of the shared city that this row replaces: N Heights (OSM calls it Cyient), DivyaSree Solitaire, CtrlS (Pioneer Towers), Centific (ICSA), the classical house, the white Cyient box, Cyient Ltd behind, Intellect, the block behind it, the shed beside Solitaire. */
+export const ids = ['w68907571', 'w292769248', 'w296969037', 'w68907599', 'w68907564', 'va91e35fd50', 'w356200229', 'w356200020', 'w356200056', 'vc1db16c242']

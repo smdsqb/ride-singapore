@@ -1,0 +1,2 @@
+/** Buildings this folder stands in for, ids as in public/world/buildings/all.json: the double house of Sameer Clinic and Sachdev Sports, and its neighbours up to the lane bend. */
+export const ids = ['w356252850', 'w356510545', 'w416900598', 'w416900720', 'w416900568', 'w356510585', 'vb7a7b324b8', 'w416900638', 'w356510617', 'w356510632', 'w356510634', 'w416900529', 'w416900547', 'w356510652', 'w356252836', 'w356252888', 'w356253018', 'w356252737', 'w357959331', 'w356510648', 'w356510572', 'w416900576', 'v7d45a6287d', 'v7da2e46232']

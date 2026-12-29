@@ -1,0 +1,10 @@
+{
+ "id": "dallas-cut",
+ "osm": [],
+ "iouGate": false,
+ "parts": [],
+ "facts": [
+  { "what": "rock faces along Dallas Centre Road", "value": 15, "unit": "m", "evidence": "estimated", "source": "owner's aerials 33 and 34 of 25 December 2026 (looked at and measured, nothing copied), cameras solved on the gates of DivyaSree Orion; 10 to 16 m on the west side, up to 12.6 m on the east side near the mouth, +-3 m" },
+  { "what": "foot bridge, distance of the towers", "value": 36.6, "unit": "m", "evidence": "estimated", "source": "the same: 29.5 m measured, made longer so that both towers stand clear of the lanes in roads.json" }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "highway",
+ "osm": [
+  "way/1446745419",
+  "way/1446745420",
+  "way/1446745418"
+ ],
+ "parts": [],
+ "facts": [
+  {
+   "what": "Footbridge at Miyapur X Roads",
+   "value": "Deck from (-141.5,-149.8) to (-149.3,-189.0), stairs to (-159.0,-147.0) and (-164.9,-185.9), in metres of the district.",
+   "evidence": "measured",
+   "source": "https://www.openstreetmap.org/way/1446745419"
+  },
+  {
+   "what": "Southern stair foot",
+   "value": "The southern end of the deck stands 1.6 m and the stair foot 3.3 m south of their mapped points, because the four lanes and the footpath of the game reach that far.",
+   "evidence": "estimated"
+  },
+  {
+   "what": "Footbridge at Allwyn X Roads",
+   "value": "Deck from (-1216.3,125.5) to (-1222,84.2), stairs to (-1201.8,124) and (-1204.9,80.5). Not on the map. Place solved from five aerial pictures against mapped roads and houses, to about 2 m; the northern end and its stair were then moved by 4 m so that they clear the slip road of the game.",
+   "evidence": "estimated",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Look of both",
+   "value": "Covered steel walkway with lattice sides, light roof, concrete stairs with a landing, hoarding frames above both sides, one support in the median.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Clearance over the lanes",
+   "value": "5.8 m. The usual minimum is 5.5 m; not measured on the spot.",
+   "evidence": "estimated"
+  },
+  {
+   "what": "Heights of lattice, roof and frames",
+   "value": "3 m, 3.2 m and 8.2 m above the lowest steel.",
+   "evidence": "estimated",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Hoardings",
+   "value": "Empty frames and plain faded sheets. Real advertisements are not shown; which field is empty is not known.",
+   "evidence": "guess"
+  },
+  {
+   "what": "Lamps under the roof",
+   "value": "Four tubes on each bridge.",
+   "evidence": "guess"
+  },
+  {
+   "what": "Flyover works",
+   "value": "Digging for the 1.79 km six-lane flyover from Allwyn to Miyapur began in December 2026: dug-up median behind blue sheets, piers in blue formwork with scaffold, bare and wrapped reinforcement, earth heaps, tarpaulins, a yellow site box, arrow boards.",
+   "evidence": "counted",
+   "source": "Telangana Today, 17 December 2026, https://telanganatoday.com/excavation-begins-for-allwyn-miyapur-flyover"
+  },
+  {
+   "what": "Where each pier stands",
+   "value": "The report does not say. They are set where the median of the game is wide enough: full works from x -905 to -488, small ones to -368, only a line of sheets to -228.",
+   "evidence": "guess"
+  },
+  {
+   "what": "Pits",
+   "value": "The photo shows open pits. The ground of the game is not dug: frames and heaps stand on it.",
+   "evidence": "counted",
+   "source": "Telangana Today, 17 December 2026, https://telanganatoday.com/excavation-begins-for-allwyn-miyapur-flyover"
+  },
+  {
+   "what": "Traffic",
+   "value": "All lanes of the game stay open; everything stands on the median, at least 0.4 m inside its kerb.",
+   "evidence": "measured",
+   "source": "src/districts/miyapur/landmarks/highway/median.json"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "aerial pictures, December 2026 (not in the repository)",
+   "ll": "17.496373,78.360211,70",
+   "alt": 14,
+   "pitch": -4,
+   "fov": 50
+  },
+  {
+   "photo": "aerial pictures, December 2026 (not in the repository)",
+   "ll": "17.494386,78.350965,235",
+   "alt": 38,
+   "pitch": -22,
+   "fov": 42
+  },
+  {
+   "photo": "Telangana Today, 17 December 2026, https://telanganatoday.com/excavation-begins-for-allwyn-miyapur-flyover",
+   "ll": "17.495560,78.356728,285",
+   "alt": 30,
+   "pitch": -32,
+   "fov": 55
+  }
+ ],
+ "unknown": [
+  "height of the footbridges",
+  "number of steps",
+  "exact places of the piers of the flyover",
+  "real width of the median, which the pictures show narrower than the game at Allwyn"
+ ]
+}

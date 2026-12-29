@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/raw/
+data/build/
+data/.venv/
+.run/
+shots/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.wrangler/

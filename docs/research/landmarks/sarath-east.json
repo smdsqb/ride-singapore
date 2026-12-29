@@ -1,0 +1,320 @@
+{
+ "id": "sarath-east",
+ "osm": [
+  "way/814833548",
+  "way/356253026",
+  "way/1500229722",
+  "way/356252745",
+  "way/814837648",
+  "way/1067895341"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Silver showroom",
+   "osm": "way/814833548",
+   "height": 16.6,
+   "roofY": 51.4,
+   "floors": 5,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; wall top 50, ridge of the sheet roof 51.4"
+  },
+  {
+   "name": "Glass house of Barbeque Nation",
+   "ring": [
+    [
+     -1864.9,
+     -2108.8
+    ],
+    [
+     -1881.7,
+     -2079.6
+    ],
+    [
+     -1848.9,
+     -2060.4
+    ],
+    [
+     -1831.9,
+     -2089.9
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 14.1,
+   "roofY": 45.5,
+   "floors": 5,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "Al Taza",
+   "osm": "way/356253026",
+   "height": 7.1,
+   "roofY": 40,
+   "floors": 2,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "White office row",
+   "osm": "way/1500229722",
+   "height": 21.5,
+   "roofY": 51.7,
+   "floors": 5,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "Grey house",
+   "osm": "way/356252745",
+   "height": 12.4,
+   "roofY": 44,
+   "floors": 4,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "Dark house, Wah Mandi",
+   "ring": [
+    [
+     -1806.5,
+     -2199.2
+    ],
+    [
+     -1834.0,
+     -2157.8
+    ],
+    [
+     -1802.3,
+     -2136.6
+    ],
+    [
+     -1774.7,
+     -2178.1
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 17.6,
+   "roofY": 47,
+   "floors": 4,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "Shed of the car dealers",
+   "osm": "way/814837648",
+   "height": 7.1,
+   "roofY": 41.4,
+   "floors": 1,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "Trendset Jayabheri",
+   "osm": "way/1067895341",
+   "height": 58.1,
+   "roofY": 86,
+   "floors": 13,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "name": "White tower 1",
+   "ring": [
+    [
+     -1789.4,
+     -2106.3
+    ],
+    [
+     -1755.6,
+     -2091.3
+    ],
+    [
+     -1738.6,
+     -2129.7
+    ],
+    [
+     -1772.4,
+     -2144.7
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 59.0,
+   "roofY": 87.8,
+   "floors": 19,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; 19 storeys counted, roof 58 m over the highest ground at its foot"
+  },
+  {
+   "name": "White tower 2",
+   "ring": [
+    [
+     -1812.4,
+     -2062.3
+    ],
+    [
+     -1778.6,
+     -2047.3
+    ],
+    [
+     -1761.6,
+     -2085.7
+    ],
+    [
+     -1795.4,
+     -2100.7
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 60.2,
+   "roofY": 89,
+   "floors": 19,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; 19 storeys counted, roof 58 m over the highest ground at its foot"
+  },
+  {
+   "name": "White tower 3",
+   "ring": [
+    [
+     -1833.9,
+     -2017.3
+    ],
+    [
+     -1800.1,
+     -2002.3
+    ],
+    [
+     -1783.1,
+     -2040.7
+    ],
+    [
+     -1816.9,
+     -2055.7
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 62.1,
+   "roofY": 90.9,
+   "floors": 19,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; 19 storeys counted, roof 58 m over the highest ground at its foot"
+  },
+  {
+   "name": "White tower 4",
+   "ring": [
+    [
+     -1747.6,
+     -1979.7
+    ],
+    [
+     -1713.8,
+     -1964.7
+    ],
+    [
+     -1696.8,
+     -2003.1
+    ],
+    [
+     -1730.6,
+     -2018.1
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 61.7,
+   "roofY": 90.5,
+   "floors": 19,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; 19 storeys counted, roof 58 m over the highest ground at its foot"
+  },
+  {
+   "name": "White tower 5",
+   "ring": [
+    [
+     -1723.4,
+     -2022.8
+    ],
+    [
+     -1689.6,
+     -2007.8
+    ],
+    [
+     -1672.6,
+     -2046.2
+    ],
+    [
+     -1706.4,
+     -2061.2
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 60.0,
+   "roofY": 88.8,
+   "floors": 19,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; 19 storeys counted, roof 58 m over the highest ground at its foot"
+  },
+  {
+   "name": "White tower 6",
+   "ring": [
+    [
+     -1700.4,
+     -2084.3
+    ],
+    [
+     -1666.6,
+     -2069.3
+    ],
+    [
+     -1649.6,
+     -2107.7
+    ],
+    [
+     -1683.4,
+     -2122.7
+    ]
+   ],
+   "ringWhy": "height raster, moved up to 6 m after the solved cameras and the mapped lanes",
+   "height": 58.9,
+   "roofY": 87.7,
+   "floors": 19,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks; 19 storeys counted, roof 58 m over the highest ground at its foot"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Storeys of the white towers",
+   "value": 19,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks (hoods of the window column)"
+  },
+  {
+   "what": "Storey height of the white towers",
+   "value": 3.05,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  },
+  {
+   "what": "Hidden sides of all houses",
+   "value": "as the visible sides",
+   "unit": "",
+   "evidence": "guess",
+   "source": "in no picture"
+  }
+ ],
+ "notBuilt": [
+  {
+   "id": "v71551da94d",
+   "at": [
+    -1682,
+    -2055
+   ],
+   "rasterHeight": 29,
+   "why": "Stands where the middle tower of the east row stands; its outline mixes tower and yard.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/38.png and 41.png, looked at for facts only; cameras solved from OpenStreetMap way 1067895341 and the raster blocks"
+  }
+ ]
+}

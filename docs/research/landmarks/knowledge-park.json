@@ -1,0 +1,291 @@
+{
+ "id": "knowledge-park",
+ "osm": [
+  "way/1133269186",
+  "way/1133460475",
+  "way/1299545984",
+  "way/630932401",
+  "way/630932400",
+  "way/630932398",
+  "way/297099095",
+  "way/715656771"
+ ],
+ "yNote": "height is metres over own ground (T1, T2) or over Old Bombay Road (Wells Fargo); roofY is world y",
+ "parts": [
+  {
+   "name": "Tower 1 Sphereo",
+   "osm": "way/1133269186",
+   "height": 88.9,
+   "roofY": 113.4,
+   "floors": 22,
+   "floorsAbovePodium": 19,
+   "floorPitch": 4.07,
+   "bays": {
+    "N corner": {
+     "louvreColumns": 2,
+     "rows": 18
+    },
+    "S corner": {
+     "skyTerraces": 5
+    }
+   },
+   "evidence": {
+    "height": "estimated",
+    "floors": "measured",
+    "floorsAbovePodium": "counted",
+    "floorPitch": "estimated"
+   },
+   "source": "joint camera solve of three aerial views 114.1; four storeys fewer than Tower 2 (jssl.in G+21 against G+25): 130 - 4 x 4.07 = 113.7; 19 storeys over the deck counted in an aerial view; the older reading of 81 m came from one photo with +-10 m. jssl.in G+21; photo knowledge-park/sattva_knowledge_park_hyderabad_telanagana.jpg; photo knowledge-park/sattva_knowledge_park_tower_1_hyderabad.jpg"
+  },
+  {
+   "name": "Tower 1 glasshouse, south-west",
+   "roof": true,
+   "local": [
+    [
+     -434.3,
+     775.8
+    ],
+    [
+     -406.0,
+     799.5
+    ],
+    [
+     -415.3,
+     810.6
+    ],
+    [
+     -443.6,
+     786.9
+    ]
+   ],
+   "height": 93.0,
+   "roofY": 117.5,
+   "evidence": "estimated",
+   "source": "aerial views of 2026 (looked at): two long glasshouses of steel ribs under shade net, about 5.5 m high"
+  },
+  {
+   "name": "Tower 1 glasshouse, north-east",
+   "roof": true,
+   "local": [
+    [
+     -411.0,
+     749.4
+    ],
+    [
+     -384.1,
+     771.9
+    ],
+    [
+     -393.4,
+     783.0
+    ],
+    [
+     -420.3,
+     760.5
+    ]
+   ],
+   "height": 93.0,
+   "roofY": 117.5,
+   "evidence": "estimated",
+   "source": "same"
+  },
+  {
+   "name": "Tower 2 Organic",
+   "osm": "way/1133460475",
+   "height": 105.0,
+   "roofY": 130,
+   "floors": 26,
+   "floorPitch": 4.07,
+   "bays": {
+    "SW": {
+     "slotColumns": 2,
+     "slots": "7 to 8"
+    },
+    "NE": {
+     "slotPairs": 7
+    }
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "measured",
+    "bays": "counted"
+   },
+   "source": "sattvagroup.com 105 m; jssl.in G+25; photo knowledge-park/sattva_knowledge_park_tower_2_hyderabad.jpg",
+   "floorsAboveDeck": 23
+  },
+  {
+   "name": "podium",
+   "floors": 3,
+   "evidence": "estimated",
+   "source": "joint camera solve of three aerial views: deck y 34.5 +-1.5, coping 35.4, crest of the wave 41 to 43 between z 830 and 845; jssl.in: ground, bus bay, amenities, garden deck",
+   "deckY": 34.5,
+   "waveY": 41.7,
+   "copingY": 35.5
+  },
+  {
+   "name": "Wells Fargo Tower 4",
+   "osm": "way/1299545984",
+   "height": 127.0,
+   "floors": 28,
+   "bays": {
+    "NE": 2
+   },
+   "glassBlocks": [
+    [
+     106,
+     124
+    ],
+    [
+     93,
+     103
+    ],
+    [
+     76,
+     90
+    ],
+    [
+     60,
+     73
+    ],
+    [
+     47,
+     56
+    ]
+   ],
+   "parkingDecks": 9,
+   "evidence": {
+    "height": "estimated",
+    "floors": "estimated",
+    "bays": "counted",
+    "parkingDecks": "counted"
+   },
+   "source": "two calibrated Street View positions, Oct 2026, looked at",
+   "by": "orion"
+  },
+  {
+   "name": "Wells Fargo Tower 3",
+   "osm": "way/630932401",
+   "height": 72.0,
+   "floors": 14,
+   "evidence": "estimated",
+   "source": "Open Buildings 2023 raster; strips counted in Street View",
+   "by": "orion"
+  }
+ ],
+ "facts": [
+  {
+   "what": "leasable area Knowledge Park",
+   "value": 3300000,
+   "unit": "sq ft",
+   "evidence": "measured",
+   "source": "https://www.sattvagroup.com"
+  },
+  {
+   "what": "fin spacing on blue glass",
+   "value": 3.0,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo knowledge-park/sattva_knowledge_park_tower_1_hyderabad.jpg"
+  },
+  {
+   "what": "glass pane width",
+   "value": 1.45,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "same"
+  },
+  {
+   "what": "T2 mosaic tints",
+   "value": [
+    "#2b445c",
+    "#5b789b",
+    "#a7c1cd",
+    "#b4cedb"
+   ],
+   "unit": "sRGB",
+   "evidence": "estimated",
+   "source": "clustered pixels of the Tower 2 photo"
+  },
+  {
+   "what": "T1 glass with sky",
+   "value": "#316bb5",
+   "unit": "sRGB",
+   "evidence": "estimated",
+   "source": "median, Tower 1 photo"
+  },
+  {
+   "what": "podium panel",
+   "value": "#c7d0da",
+   "unit": "sRGB",
+   "evidence": "estimated",
+   "source": "median, Tower 2 photo"
+  },
+  {
+   "what": "tenant boards Tower 2, front, top to bottom",
+   "value": [
+    "SANDOZ",
+    "LLOYDS TECHNOLOGY CENTRE",
+    "Swiss Re",
+    "HCA Healthcare",
+    "EVERNORTH HEALTH SERVICES"
+   ],
+   "evidence": "counted",
+   "source": "aerial view of 2026 (looked at); photo sattva_knowledge_park_tower_2_hyderabad.jpg shows it without HCA"
+  },
+  {
+   "what": "second white line on Tower 2",
+   "value": "from the roof at (-347,796) to the deck at (-324,791)",
+   "evidence": "estimated",
+   "source": "aerial view of 2026"
+  },
+  {
+   "what": "name on the north hill",
+   "value": "24 m long, from (-457,722) to (-470,743), 30 m from the camera",
+   "evidence": "estimated",
+   "source": "photo sattva_knowledge_park_hyderabad_telanagana.jpg, camera from its GPS"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/knowledge-park/sattva_knowledge_park_hyderabad_telanagana.jpg",
+   "ll": "17.431524,78.378413,133.3",
+   "alt": 1.6,
+   "fov": 60.4,
+   "pitch": 25.7,
+   "note": "solved; vertical fov; image is cropped wide 1600x738"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-park/sattva_knowledge_park_tower_1_hyderabad.jpg",
+   "ll": "17.429905,78.378534,29",
+   "alt": 1.6,
+   "fov": 66.4,
+   "pitch": 18,
+   "note": "position within 30 m, pitch estimated"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-park/sattva_knowledge_park_tower_2_hyderabad.jpg",
+   "ll": "17.429578,78.378237,64.8",
+   "alt": 1.6,
+   "fov": 73.1,
+   "pitch": 21.3,
+   "note": "solved; portrait 3:4"
+  },
+  {
+   "photo": null,
+   "ll": "17.43044,78.378347,95",
+   "alt": 2.6,
+   "fov": 90,
+   "pitch": 12,
+   "note": "Street View Oct 2026: both towers and podium wave; look only"
+  }
+ ],
+ "unknown": [
+  "back of both towers",
+  "exact line of the podium (+-3 m)",
+  "night lighting",
+  "what the folded north canopy looks like finished",
+  "height of the shed at (-440,957)"
+ ],
+ "solidAbove": 24,
+ "solidAboveWhy": "OpenStreetMap has only the two towers: podium, wave, portal, relief block and plant buildings are not on the map and end below 24 m over the base; only what stands higher is judged as footprint"
+}

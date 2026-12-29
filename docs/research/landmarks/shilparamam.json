@@ -1,0 +1,119 @@
+{
+ "id": "shilparamam",
+ "osm": [
+  "way/331358731",
+  "relation/5167105",
+  "way/1229612477",
+  "way/29251806"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Broadridge",
+   "osm": "relation/5167105",
+   "height": 24.1,
+   "roofY": 44.5,
+   "floors": 5,
+   "evidence": "measured",
+   "floors_evidence": "estimated",
+   "source": "height raster 2023 (public/world/height*, data/raw), storeys a guess"
+  }
+ ],
+ "facts": [
+  {
+   "what": "village opened",
+   "value": 1998,
+   "unit": "",
+   "evidence": "sourced",
+   "source": "Wikipedia (21 June 1998); Telangana Today says established 1992"
+  },
+  {
+   "what": "bazaar stalls on ground and first floor",
+   "value": 106,
+   "unit": "",
+   "evidence": "sourced",
+   "source": "Telangana Today, 6 October 2023"
+  },
+  {
+   "what": "bazaar reopened as Indira Mahila Shakti Bazaar",
+   "value": "2024-12-05",
+   "unit": "",
+   "evidence": "sourced",
+   "source": "Deccan Chronicle; Siasat"
+  },
+  {
+   "what": "main gate width, opening at the foot, soffit, eaves, ridge",
+   "value": [
+    14.3,
+    7.3,
+    4.8,
+    6.9,
+    8
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Wikimedia Commons pictures of 2019, 2023 and Nov 2025, data/raw/photos/shilparamam/sources.json, scaled on people and the lattice of the way in, 5 %"
+  },
+  {
+   "what": "horse with rider and pedestal, height",
+   "value": 5.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Wikimedia Commons pictures of 2019, 2023 and Nov 2025, data/raw/photos/shilparamam/sources.json"
+  },
+  {
+   "what": "parking arch width, opening, wing top, ridge",
+   "value": [
+    7.9,
+    4.9,
+    4.45,
+    6.2
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Wikimedia Commons pictures of 2019, 2023 and Nov 2025, data/raw/photos/shilparamam/sources.json"
+  },
+  {
+   "what": "moon wall: module, plinth, top of big post, tip of gabled post",
+   "value": [
+    8.25,
+    1.02,
+    2.75,
+    3
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView 3050926, 11587753, 1580445, 3048282, 2436386 (CC BY-SA 4.0, looked at only); Wikimedia Commons pictures of 2019, 2023 and Nov 2025, data/raw/photos/shilparamam/sources.json"
+  },
+  {
+   "what": "wings of the bazaar, height over the plaza",
+   "value": [
+    6,
+    9
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "height raster 2023 (public/world/height*, data/raw)"
+  },
+  {
+   "what": "rows of stalls beside the hall",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "two strips in the height raster, the second a double row; two more under trees in the owner's aerial picture 27 (facts only)"
+  },
+  {
+   "what": "Broadridge storeys",
+   "value": 5,
+   "unit": "",
+   "evidence": "guess",
+   "source": "no picture shows a whole front"
+  }
+ ],
+ "unknown": [
+  "fronts of Broadridge away from the main road, its entrance",
+  "names of the shops in the bazaar",
+  "exact places of canopy, skylights and lamps in the plaza",
+  "ways the statue faces"
+ ]
+}

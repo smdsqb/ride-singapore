@@ -1,0 +1,2 @@
+/** Buildings this folder stands in for, ids as in public/world/buildings/all.json: six white towers, the club house, Trendset Jayabheri, and the row on the flyover road from the silver showroom to the dark house of Wah Mandi. */
+export const ids = ['g-1763_-2131', 'g-1786_-2080', 'g-1810_-2025', 'g-1730_-1986', 'g-1674_-2101', 'v71551da94d', 'w793742564', 've5d8a94030', 'w1067895341', 'g-1857_-2085', 'w356253026', 'w1500229722', 'w356252745', 'g-1804_-2168', 'w814833548', 'w814837648', 'w413287669']

@@ -1,0 +1,90 @@
+[
+ {
+  "ll": "17.433310,78.388197,292",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 8,
+  "out": "shots/inorbit-east-akan.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.433310,78.388197,292",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 8,
+  "out": "shots/inorbit-east-akan-night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.433708,78.388169,300",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 12,
+  "out": "shots/inorbit-east-glass.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434160,78.388225,300",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 12,
+  "out": "shots/inorbit-east-tanvi.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434160,78.388225,300",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 12,
+  "out": "shots/inorbit-east-tanvi-night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.434530,78.388272,300",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 12,
+  "out": "shots/inorbit-east-brown.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434024,78.387689,245",
+  "alt": 1.7,
+  "fov": 80,
+  "pitch": 18,
+  "out": "shots/inorbit-east-lane-south.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434819,78.387783,280",
+  "alt": 1.7,
+  "fov": 80,
+  "pitch": 14,
+  "out": "shots/inorbit-east-lane-warehouse.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434991,78.387821,262",
+  "alt": 1.7,
+  "fov": 80,
+  "pitch": 14,
+  "out": "shots/inorbit-east-lane-flats.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.432940,78.389591,306.6",
+  "alt": 70,
+  "fov": 45,
+  "pitch": -14,
+  "out": "shots/inorbit-east-air.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.434299,78.388109,272",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 4,
+  "out": "shots/inorbit-east-two-metres.png",
+  "hour": 10
+ }
+]

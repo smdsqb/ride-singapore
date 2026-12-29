@@ -1,0 +1,47 @@
+{
+ "id": "miyapur-x",
+ "osm": [
+  "node/1344080569",
+  "node/8386557382"
+ ],
+ "parts": [],
+ "facts": [
+  {
+   "what": "Intersection",
+   "value": "Miyapur X Roads, where Bollaram Road meets NH 65. Wide open asphalt, thin medians, no monument and no place letters.",
+   "evidence": "measured",
+   "source": "https://www.openstreetmap.org/node/1344080569; aerial pictures, December 2026"
+  },
+  {
+   "what": "Police booth",
+   "value": "Small footprint vf71f50c0ca beside the mapped traffic police post. Height, windows and colours are not known.",
+   "evidence": "guess",
+   "source": "place: https://www.openstreetmap.org/node/8386557382"
+  },
+  {
+   "what": "Plot south-west of the crossing",
+   "value": "Open ground overgrown with trees and bushes, with a small bare clearing. No fenced yard.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Which trees stand there",
+   "value": "Prosopis, neem, pongamia, peepal, castor and lantana. The picture shows crowns, not kinds.",
+   "evidence": "guess"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "aerial pictures, December 2026 (not in the repository)",
+   "ll": "17.495361,78.360211,25",
+   "alt": 85,
+   "pitch": -30,
+   "fov": 50
+  }
+ ],
+ "unknown": [
+  "look of the police booth",
+  "kinds of trees",
+  "stalls and people on the corners"
+ ]
+}

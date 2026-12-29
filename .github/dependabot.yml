@@ -1,0 +1,6 @@
+# Keeps the building blocks of the automatic check up to date. The packages of the game itself are raised by hand: a new three.js needs a look at the picture.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }

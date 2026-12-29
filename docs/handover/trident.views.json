@@ -1,0 +1,16 @@
+[
+ {"ll":"17.450152,78.379469,235","alt":1.7,"fov":65,"pitch":14,"out":"shots/trident-road-north.png","hour":10},
+ {"ll":"17.450152,78.379469,235","alt":1.7,"fov":65,"pitch":14,"out":"shots/trident-road-north-night.png","hour":19.8},
+ {"ll":"17.450055,78.379351,267","alt":1.7,"fov":65,"pitch":12,"out":"shots/trident-gate.png","hour":10},
+ {"ll":"17.449789,78.379120,309","alt":1.7,"fov":75,"pitch":14,"out":"shots/trident-box.png","hour":10},
+ {"ll":"17.449286,78.379201,330","alt":1.7,"fov":70,"pitch":20,"out":"shots/trident-road-middle.png","hour":16},
+ {"ll":"17.448648,78.378958,341","alt":1.7,"fov":65,"pitch":16,"out":"shots/trident-south.png","hour":10},
+ {"ll":"17.450307,78.378891,198","alt":1.7,"fov":65,"pitch":14,"out":"shots/trident-garden-road.png","hour":16},
+ {"ll":"17.450930,78.378515,166","alt":60,"fov":50,"pitch":-12,"out":"shots/trident-garden-air.png","hour":16},
+ {"ll":"17.450165,78.380480,250","alt":70,"fov":50,"pitch":-14,"out":"shots/trident-air-east.png","hour":10},
+ {"ll":"17.449187,78.379874,234","alt":1.7,"fov":65,"pitch":14,"out":"shots/trident-maritan.png","hour":10},
+ {"ll":"17.451989,78.380626,216","alt":1.7,"fov":40,"pitch":6,"out":"shots/trident-far.png","hour":10},
+ {"ll":"17.446783,78.377841,100","alt":1.7,"fov":70,"pitch":14,"out":"shots/trident-clinic.png","hour":16},
+ {"ll":"17.447090,78.378066,162","alt":1.7,"fov":70,"pitch":14,"out":"shots/trident-clinic-north.png","hour":10},
+ {"ll":"17.446783,78.377841,100","alt":1.7,"fov":70,"pitch":14,"out":"shots/trident-clinic-night.png","hour":19.8}
+]

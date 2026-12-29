@@ -1,0 +1,197 @@
+{
+ "id": "galaxy",
+ "osm": [
+  "way/852979203",
+  "way/1160420176"
+ ],
+ "iouGate": 0.9,
+ "parts": [
+  {
+   "name": "Galaxy",
+   "osm": "way/852979203",
+   "height": 105.2,
+   "roofY": 131.85,
+   "floors": 23,
+   "bays": {
+    "half diamonds on the south-west face": 60,
+    "pale strips on the south-west face": 2,
+    "terraces on the south-west face": 12
+   },
+   "evidence": "measured",
+   "source": "roof by laser: ICESat-2, 54 photons of 2021-02-04, 691.85 m above the sea; the 105.2 m of the building list count from the low south corner; 23 glazed storeys of 4.2 m counted on the south-east end, the developer states G+24 with floors of 4.2 m"
+  },
+  {
+   "name": "LTIMindtree",
+   "osm": "way/1160420176",
+   "roofY": 97.2,
+   "height": 65,
+   "floors": 12,
+   "bays": {
+    "window columns on the south-east side": 2
+   },
+   "evidence": "measured",
+   "source": "camera solved from the photo by iMahesh of 8 August 2024 (CC BY-SA 4.0), residuals up to 2.5 px: roof edge 97.2, top slab 94.5, twelve glazed storeys of 4.17 m; the height raster gives 59.2 m with a spread of 5.2 m"
+  },
+  {
+   "name": "Bare frame 1 of the building site",
+   "ring": [
+    [
+     -662,
+     36
+    ],
+    [
+     -634,
+     -13
+    ],
+    [
+     -647,
+     -54
+    ],
+    [
+     -712,
+     -21
+    ]
+   ],
+   "ringWhy": "the building site is not on the map; foot read from the owner's picture 08 with its solved camera, about 4 m, squared up to four corners; storeys over street level from the street survey of October 2026",
+   "height": 27.3,
+   "roofY": 63.5,
+   "floors": 7,
+   "evidence": "guess",
+   "source": "street survey of October 2026: two frames of 7 to 8 floors under green nets; guess: 3.9 m a storey, which of the two is lower"
+  },
+  {
+   "name": "Bare frame 2 of the building site",
+   "ring": [
+    [
+     -625,
+     -26
+    ],
+    [
+     -584,
+     -28
+    ],
+    [
+     -606,
+     -75
+    ],
+    [
+     -636,
+     -60
+    ]
+   ],
+   "ringWhy": "the building site is not on the map; foot read from the owner's picture 08 with its solved camera, about 4 m, squared up to four corners; storeys over street level from the street survey of October 2026",
+   "height": 23.4,
+   "roofY": 59.8,
+   "floors": 6,
+   "evidence": "guess",
+   "source": "street survey of October 2026: two frames of 7 to 8 floors under green nets; guess: 3.9 m a storey, which of the two is lower"
+  }
+ ],
+ "facts": [
+  {
+   "what": "width of a diamond of the lattice",
+   "value": 6.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "60 halves of 3.25 m on the mapped 195.01 m, rectified view"
+  },
+  {
+   "what": "pale strips on the south-west face",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's pictures 19 and 20; the task text said three"
+  },
+  {
+   "what": "top of the perforated screen",
+   "value": 136.3,
+   "unit": "m, world height",
+   "evidence": "measured",
+   "source": "rectified view, 4.45 m above the glass"
+  },
+  {
+   "what": "platform of the podium",
+   "value": 28,
+   "unit": "m, world height",
+   "evidence": "estimate",
+   "source": "solved view, 26.85 to 28"
+  },
+  {
+   "what": "crossings left out of the north-east lattice",
+   "value": "two half diamonds in eight, moved by four every two storeys",
+   "unit": "",
+   "evidence": "counted",
+   "source": "photo of August 2024, storeys 1 to 17 from the top on the southern 33 half diamonds; between halves 39 and 49 every odd bar could not be told from the glass; guess: the lower storeys go on like that"
+  },
+  {
+   "what": "storeys of the bare frames over the hoarding",
+   "value": "7 to 8",
+   "unit": "",
+   "evidence": "counted",
+   "source": "street survey of October 2026, station 300; guess: 3.9 m a storey, 7 and 6 drawn"
+  },
+  {
+   "what": "crane at (-636, 130), top",
+   "value": 70.9,
+   "unit": "m, world height",
+   "evidence": "measured",
+   "source": "owner's picture 08, camera solved"
+  },
+  {
+   "what": "hoarding of the building site",
+   "value": "5 to 6.5",
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "street survey of October 2026, stations 300 and 900"
+  },
+  {
+   "what": "cooling units on the roof",
+   "value": 5,
+   "unit": "each with two by two fans, 8.9 m apart from 70 m on",
+   "evidence": "counted",
+   "source": "owner's picture 19, camera solved, about 2 m"
+  },
+  {
+   "what": "dark lattice fields on the south-west face",
+   "value": 3,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 20: three dark fields with two pale strips between them"
+  },
+  {
+   "what": "red formwork deck, top",
+   "value": 31.2,
+   "unit": "m, world height",
+   "evidence": "guess",
+   "source": "seen in the owner's pictures 08 and 19 in the pit at y 17 to 19; drawn one storey over our ground and up to 12 m nearer to Dallas Road, where the height raster made six sheds of the machines"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "street, Hitech City Main Road, 2024-07-12",
+   "file": "data/raw/photos/galaxy/Knowledge_city_road_towards_Kondapur.jpg",
+   "x": -512.4,
+   "z": 498.9,
+   "y": 18.9,
+   "heading": 302.7,
+   "credit": "iMahesh, CC BY-SA 4.0"
+  },
+  {
+   "name": "Raidurg metro station, 2024-08-08",
+   "file": "data/raw/photos/galaxy/Buildings_in_HiTech_city_from_Raidurg_Metro_station.jpg",
+   "x": -589.9,
+   "z": -374.9,
+   "y": 47,
+   "heading": 183.2,
+   "credit": "iMahesh, CC BY-SA 4.0"
+  }
+ ],
+ "unknown": [
+  "south-west face of the pale tower (drawn like its north-west face)",
+  "lattice of the north-east face below storey 17",
+  "four tenant names on the first pale strip",
+  "which storeys are lit",
+  "exact place and size of entrance canopy, name wall and car-park entrance (stations of the survey, about 8 m)",
+  "tops of the two northern cranes in October 2026"
+ ]
+}

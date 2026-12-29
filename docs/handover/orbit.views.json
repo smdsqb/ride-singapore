@@ -1,0 +1,82 @@
+[
+ {
+  "ll": "17.434584,78.377464,231",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 10,
+  "out": "shots/orbit-cafe.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434584,78.377464,231",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 10,
+  "out": "shots/orbit-cafe-night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.434115,78.377765,278",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 20,
+  "out": "shots/orbit-corner.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.434115,78.377765,278",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 20,
+  "out": "shots/orbit-corner-night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.433789,78.376673,311",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 24,
+  "out": "shots/orbit-south.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.433916,78.374583,68",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 20,
+  "out": "shots/orbit-twitza-road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.435289,78.374592,61",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 10,
+  "out": "shots/orbit-transco-road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.435768,78.375986,220",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 8,
+  "out": "shots/orbit-transco-gate.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.435416,78.376504,232",
+  "alt": 1.7,
+  "fov": 65,
+  "pitch": 10,
+  "out": "shots/orbit-storable.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.435120,78.377838,268",
+  "alt": 133,
+  "fov": 42,
+  "pitch": -28,
+  "out": "shots/orbit-yard-air.png",
+  "hour": 10
+ }
+]

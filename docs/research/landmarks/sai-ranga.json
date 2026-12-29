@@ -1,0 +1,122 @@
+{
+ "id": "sai-ranga",
+ "osm": [
+  "way/355958976",
+  "node/2705349440"
+ ],
+ "parts": [
+  {
+   "name": "theatre",
+   "osm": "way/355958976",
+   "height": 16.4,
+   "evidence": "estimated",
+   "source": "Open Buildings Temporal 2.5D (2023), https://sites.research.google/gr/open-buildings/temporal/"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Outline",
+   "value": "47.7 m by 22.42 m, long axis 15.8 degrees west of north.",
+   "evidence": "measured",
+   "source": "https://www.openstreetmap.org/way/355958976"
+  },
+  {
+   "what": "Name and use",
+   "value": "Sai Ranga cinema",
+   "evidence": "measured",
+   "source": "https://www.openstreetmap.org/node/2705349440"
+  },
+  {
+   "what": "Roof",
+   "value": "Low gable of light ribbed metal sheets, ridge along the long axis, shallow arched wall at the south end. Hall wall about 14.6 m, ridge about 17.1 m.",
+   "evidence": "estimated",
+   "source": "aerial pictures, December 2026; heights scaled from https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "North end of the roof",
+   "value": "The ridge stops 2 m short of the north wall, because the photo from the lane shows only sky above the course there. How far it really stands back is not known.",
+   "evidence": "guess"
+  },
+  {
+   "what": "Walls",
+   "value": "Cream render, nearly blank. Three stepped brown courses, ribs on the wall of the hall 3.35 m apart, one sliding window and one small window towards the lane, niches in the north wall.",
+   "evidence": "counted",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "Ground floor",
+   "value": "Open car park on pillars 3.35 m apart, one bay to drive through under the sign CAR PARKING. Forecourt in the north under the upper floors, on dark green pillars, with an open stair to the balcony.",
+   "evidence": "counted",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "Pillars of the forecourt",
+   "value": "Seven in a row, 3.4 m apart. The photo shows the first ones.",
+   "evidence": "estimated",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "Signs",
+   "value": "Roof sign SAI RANGA, red on white with a green edge, and a small blue \"dts\" beside it. Over the car park సాయిరంగ ఎ/సి, red on white. Red boards WAY TO BALCONY & DRESS CIRCLE with an arrow to the left, and CAR PARKING. Drawn in plain letters.",
+   "evidence": "counted",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "Fence",
+   "value": "Cream wall and piers with brown caps, dark blue bars and sliding gates, one tall pier clad in dark stone, broken red paving before the long gate.",
+   "evidence": "counted",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "Place of gates and piers along the lane",
+   "value": "Read off the photo to about half a metre.",
+   "evidence": "estimated",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  },
+  {
+   "what": "West side",
+   "value": "Not seen from the street. Plain wall with five small windows.",
+   "evidence": "guess"
+  },
+  {
+   "what": "Planting",
+   "value": "Palms and bushes along the lane and trees behind the building; kinds and places are not known.",
+   "evidence": "guess"
+  },
+  {
+   "what": "Yard",
+   "value": "Stained concrete. Its surface was changed in the baked world by pipeline/miyapur/crossroads_patch.py.",
+   "evidence": "counted",
+   "source": "https://sairanga70mm.com/images/slider/img_slider-05.jpg"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "https://sairanga70mm.com/images/slider/img_slider-05.jpg (left half)",
+   "ll": "17.495745,78.359857,212",
+   "alt": 1.65,
+   "pitch": 14,
+   "fov": 84
+  },
+  {
+   "photo": "https://sairanga70mm.com/images/slider/img_slider-05.jpg (right half)",
+   "ll": "17.495304,78.359963,254.2",
+   "alt": 1.65,
+   "pitch": 19,
+   "fov": 75
+  },
+  {
+   "photo": "aerial pictures, December 2026 (not in the repository)",
+   "ll": "17.494639,78.358893,40",
+   "alt": 75,
+   "pitch": -32,
+   "fov": 34
+  }
+ ],
+ "unknown": [
+  "heights measured on the spot",
+  "west side and the yard behind",
+  "whether the signs are lit at night, and how",
+  "inside of the building"
+ ]
+}

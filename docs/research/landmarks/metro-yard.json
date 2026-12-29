@@ -1,0 +1,47 @@
+{
+  "id": "metro-yard",
+  "osm": [
+    "way/230593448",
+    "way/1178108643",
+    "way/1178108644",
+    "way/1178115894",
+    "way/1178115969",
+    "way/1178128901",
+    "way/436410991",
+    "way/436410994"
+  ],
+  "parts": [
+    {"name": "Workshop", "osm": "way/1178115894", "height": 13.7, "evidence": "estimated", "source": "aerial pictures, December 2026; height from the solved cameras of two pictures", "bays": {"south": 18}, "by": "metro-yard"},
+    {"name": "Annex", "osm": "way/1178115969", "height": 7.2, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "metro-yard"},
+    {"name": "Stabling shed", "osm": "way/1178108643", "height": 8.8, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "metro-yard"},
+    {"name": "Washing shed", "osm": "way/1178108644", "height": 7.7, "evidence": "estimated", "source": "aerial pictures, December 2026", "by": "metro-yard"}
+  ],
+  "facts": [
+    {"what": "Use", "value": "The Miyapur depot is a site for light maintenance and stabling.", "evidence": "measured", "source": "https://www.ltmetro.in/about-us/project-highlights/depots"},
+    {"what": "Outlines", "value": "Four mapped sheds in one frame turned by 15.35 degrees.", "evidence": "measured", "source": "https://www.openstreetmap.org/way/1178115894"},
+    {"what": "Tracks", "value": "Every mapped yard track, with the fan of points; points are drawn as crossing rails.", "evidence": "measured", "source": "https://www.openstreetmap.org/way/1178128901"},
+    {"what": "Workshop, east front", "value": "Seven white pillars, six openings, blue-grey sheet above 5.8 m.", "evidence": "counted", "source": "aerial pictures, December 2026"},
+    {"what": "Workshop, south wall", "value": "18 bays of 10.04 m, brick-red plinth; roof ridge 13.7 m, eaves 13.1 and 11.6 m; roof vents every 10.1 m in three rows.", "evidence": "counted", "source": "aerial pictures, December 2026"},
+    {"what": "Workshop, west gable", "value": "White, two roller doors and one small door.", "evidence": "counted", "source": "aerial pictures, December 2026"},
+    {"what": "Solar tables on the ground, girders, cable drums, internal roads, kerbs, garden, paved yards", "value": "Places from a plan rectified from four aerial pictures, to about 1 m.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Boundary wall", "value": "About 2.6 m high; the white wall by the wood 2.3 to 2.4 m.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Substation", "value": "White fire walls about 7.8 m high (length of fall in the rectified picture) and a low white house.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Land around", "value": "Open dry scrub, red earth, foot tracks, an old plot marked by rows of low kerbs, bus and car park north of the station. The dense wood drawn here before is not in any picture.", "evidence": "counted", "source": "aerial pictures, December 2026"},
+    {"what": "Naineni Kunta", "value": "Outline from one aerial picture, name from the map label in it.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Water level and depth of Naineni Kunta, which weeds float on it", "value": "Level from the lowest bank, depth 1 m, water hyacinth.", "evidence": "guess"},
+    {"what": "Settlement west of the scrub", "value": "One-storey huts under white, grey and blue sheets instead of the two- to eight-storey houses of the data set; which hut has which colour is a guess.", "evidence": "estimated", "source": "aerial pictures, December 2026"},
+    {"what": "Trains", "value": "Number and place of those under the stabling roof; one extra three-car train that moves in the game.", "evidence": "guess"},
+    {"what": "Annex windows, tanks and coolers, number of girders and drums, number of posts in the substation, colours of the parked vehicles, wall where trees hide it, gates shut", "value": "Kind from the pictures, the rest guessed.", "evidence": "guess"}
+  ],
+  "unknown": [
+    "Interior of the sheds",
+    "Service operation and train assignments",
+    "Outlines of the poles and wires in detail; anything beyond 200 m from a road is simple on purpose"
+  ],
+  "viewpoints": [
+    {"what": "air, sheds from the east", "ll": "17.500972,78.373950,301.07", "alt": 139.1, "pitch": -21.77, "fov": 29.17},
+    {"what": "air, sheds from the west", "ll": "17.501851,78.367463,81.26", "alt": 161.2, "pitch": -21.81, "fov": 29.17},
+    {"what": "air, the depot line leaves the main viaduct", "ll": "17.499855,78.368460,155.46", "alt": 151.5, "pitch": -18.56, "fov": 29.17},
+    {"what": "bus park, from the ground", "ll": "17.497223,78.371707,325", "alt": 1.8, "pitch": -2, "fov": 60}
+  ]
+}

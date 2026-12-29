@@ -1,0 +1,7 @@
+{
+  // The site itself. Only /live runs code (_routes.json, written when publishing); everything else is plain files and costs nothing.
+  "name": "ride-hyderabad",
+  "pages_build_output_dir": "../site",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "PLAYERS", "class_name": "Players", "script_name": "ride-hyderabad-live" }] }
+}

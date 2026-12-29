@@ -1,0 +1,82 @@
+[
+ {
+  "ll": "17.443476,78.377304,33",
+  "alt": 1.7,
+  "fov": 50,
+  "pitch": 7,
+  "out": "shots/raidurg-north-tcs-gate.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.443476,78.377304,33",
+  "alt": 1.7,
+  "fov": 50,
+  "pitch": 7,
+  "out": "shots/raidurg-north-tcs-gate-night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.444641,78.377144,75",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 8,
+  "out": "shots/raidurg-north-tcs-road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.445635,78.377144,250",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 10,
+  "out": "shots/raidurg-north-pearl-road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.442572,78.377040,315",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 18,
+  "out": "shots/raidurg-north-hotel-corner.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.442572,78.377040,315",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 18,
+  "out": "shots/raidurg-north-hotel-corner-night.png",
+  "hour": 20
+ },
+ {
+  "ll": "17.441117,78.377351,290",
+  "alt": 1.7,
+  "fov": 55,
+  "pitch": 8,
+  "out": "shots/raidurg-north-station-lane.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.440910,78.376974,320",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 8,
+  "out": "shots/raidurg-north-pump.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.443620,78.376409,215",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 12,
+  "out": "shots/raidurg-north-frame-lane.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.442518,78.373961,350",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 18,
+  "out": "shots/raidurg-north-trinity.png",
+  "hour": 10
+ }
+]

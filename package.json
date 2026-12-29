@@ -1,0 +1,48 @@
+{
+  "name": "sg-3d",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Ride a cycle, a scooter or a motorbike around Marina Bay and the Downtown Core of Singapore, in your browser",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saimanish123/ride-hyderabad.git"
+  },
+  "bugs": "https://github.com/Saimanish123/ride-hyderabad/issues",
+  "homepage": "https://ride-hyderabad.pages.dev",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=24"
+  },
+  "type": "module",
+  "scripts": {
+    "miyapur": "vite --port 5199 --strictPort --host 127.0.0.1 --open '/?district=miyapur'",
+    "dev": "vite --port 5199 --strictPort --host 127.0.0.1",
+    "build": "node tools/heavy.mjs cpu -- npx vite build --logLevel warn && node tools/heavy.mjs cpu -- node tools/pack-dist.mjs dist",
+    "try-build": "node tools/serve-dist.mjs dist -- npm run -s shot -- --ll 17.4357,78.382439,126 --settle 3 --out shots/dist.png",
+    "preview": "vite preview --port 5198 --strictPort --host 127.0.0.1",
+    "shot": "node tools/shot.mjs",
+    "perf": "node tools/perf.mjs",
+    "probe": "node tools/probe.mjs",
+    "accuracy": "node tools/accuracy.mjs",
+    "types": "node tools/types.mjs",
+    "test": "node --test --test-concurrency=3 \"tests/**/*.test.ts\"",
+    "check": "npm run types && npm test",
+    "bake": "zsh tools/bake-next.sh"
+  },
+  "dependencies": {
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.188.0",
+    "earcut": "^3.3.0",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5"
+  }
+}

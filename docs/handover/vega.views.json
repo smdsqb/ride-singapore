@@ -1,0 +1,106 @@
+[
+ {
+  "ll": "17.433663,78.384930,29",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 8,
+  "hour": 16,
+  "out": "shots/vega/plot-road.png"
+ },
+ {
+  "ll": "17.433663,78.384930,29",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 8,
+  "hour": 19.6,
+  "out": "shots/vega/plot-road-night.png"
+ },
+ {
+  "ll": "17.433608,78.385316,335",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 6,
+  "hour": 16,
+  "out": "shots/vega/plot-gate.png"
+ },
+ {
+  "ll": "17.434331,78.385975,341",
+  "alt": 1.7,
+  "fov": 64,
+  "pitch": 16,
+  "hour": 16,
+  "out": "shots/vega/vega-tip.png"
+ },
+ {
+  "ll": "17.434837,78.385241,58",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 18,
+  "hour": 16,
+  "out": "shots/vega/vega-front.png"
+ },
+ {
+  "ll": "17.434837,78.385241,58",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 18,
+  "hour": 19.6,
+  "out": "shots/vega/vega-front-night.png"
+ },
+ {
+  "ll": "17.435127,78.386408,280",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 16,
+  "hour": 16,
+  "out": "shots/vega/vega-e-side.png"
+ },
+ {
+  "ll": "17.434819,78.385184,352",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 18,
+  "hour": 16,
+  "out": "shots/vega/atria-s.png"
+ },
+ {
+  "ll": "17.435614,78.385504,318",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 20,
+  "hour": 16,
+  "out": "shots/vega/capella-sw.png"
+ },
+ {
+  "ll": "17.435904,78.387755,356",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 18,
+  "hour": 16,
+  "out": "shots/vega/ncc-s.png"
+ },
+ {
+  "ll": "17.435904,78.387755,356",
+  "alt": 1.7,
+  "fov": 66,
+  "pitch": 18,
+  "hour": 19.6,
+  "out": "shots/vega/ncc-s-night.png"
+ },
+ {
+  "ll": "17.436148,78.388555,290",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 16,
+  "hour": 16,
+  "out": "shots/vega/ncc-e-end.png"
+ },
+ {
+  "ll": "17.436843,78.387839,272",
+  "alt": 1.7,
+  "fov": 62,
+  "pitch": 10,
+  "hour": 16,
+  "out": "shots/vega/sumukhi.png"
+ }
+]

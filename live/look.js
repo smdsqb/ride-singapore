@@ -1,0 +1,60 @@
+// The page at /live. Plain HTML, no library; the numbers come as JSON from the same address every 5 s while somebody looks.
+/** The names of the places in the game (src/game/places.ts); tests/live.test.ts compares them. */
+export const NAMES = {"sattva": "Sattva Knowledge City", "inorbit": "Inorbit Mall Cyberabad", "bridge": "Durgam Cheruvu Cable Bridge", "lake": "Durgam Cheruvu", "boats": "Durgam Cheruvu boat jetty", "rocks": "Rocks of the Secret Lake", "itc": "ITC Kohenur", "vpark": "The V, Ascendas IT Park", "thub": "T-Hub", "tworks": "T-Works", "raidurg": "Raidurg metro station", "ikea": "IKEA Hyderabad", "mindspace-flyover": "Mindspace Junction Flyover", "mindspace": "Mindspace, Madhapur", "bajji": "Mindspace bus stop", "qualcomm": "Commerzone, Raidurg", "towers": "Cyber Towers", "crossroads": "HITEC City crossroads", "hitec-flyover": "HITEC City Flyover", "gateway": "Cyber Gateway", "chai-gateway": "Cyber Gateway bus stop", "hitec-metro": "HITEC City metro station", "nift": "NIFT Hyderabad", "shilparamam": "Shilparamam", "shilpakala": "Shilpakala Vedika", "night-bazaar": "Shilparamam Night Bazaar", "bus-bay": "Shilparamam bus bay", "hitex": "HITEX", "green": "CII Green Business Centre", "ccrt": "Centre for Cultural Resources and Training", "timmidi": "Timmidikunta Lake", "kothaguda": "Kothaguda Flyover", "botanical": "Botanical Garden", "sarath": "Sarath City Capital Mall", "amb": "AMB Cinemas", "aig": "AIG Hospitals", "pjr": "PJR Flyover", "gachibowli": "Gachibowli Circle", "shilpa": "Shilpa Layout Flyover", "police": "Cyberabad Police Commissionerate", "telecom": "Telecom Nagar Park", "care": "Care Hospitals", "biopark": "Biodiversity Park", "bio-flyover": "Biodiversity Flyover", "khajaguda": "Khajaguda Lake", "esci": "Engineering Staff College of India", "manuu": "Maulana Azad National Urdu University", "malkam": "Malkam Cheruvu", "haleem": "Khajaguda X Roads", "fddi": "Footwear Design Institute", "dc-metro": "Durgam Cheruvu metro station", "mcrhrd": "Dr MCR HRD Institute", "bonalu": "Mahankali temple, Madhapur", "autos": "Madhapur auto stand", "biryani": "Madhapur petrol pump", "ayyappa": "Ayyappa Society Park", "meher": "Avatar Meher Baba Centre", "lvp": "L V Prasad Eye Institute, Madhapur", "art": "State Gallery of Art", "madhapur-metro": "Madhapur metro station", "jubilee": "Road No. 36, Jubilee Hills", "braou": "Dr B.R. Ambedkar Open University"}
+export const PAGE = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Players: Ride Hyderabad</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff3e2,#1c1019);--ink:light-dark(#26142b,#ffe9d2);--soft:light-dark(#6b5566,#c9aeb0);--line:light-dark(#e3cfb8,#3c2836);--bar:light-dark(#c4501b,#d9722f);--lift:light-dark(#9c3b0e,#f0a062)}
+*{box-sizing:border-box}body{margin:0;padding:clamp(20px,4vw,48px);background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}main{max-width:1060px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+h1,h2,p,dl,dd,figure{margin:0}h1{font-size:18px;font-weight:600}h2{font-size:22px;line-height:1.2;font-weight:650;margin-bottom:16px}.soft,dt,figcaption,th,.axis{color:var(--soft)}figcaption{margin-bottom:12px}
+#n{display:block;font-size:clamp(84px,17vw,150px);font-weight:750;line-height:1;letter-spacing:-.03em}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}label{display:grid;gap:6px;color:var(--soft)}select{font:inherit;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--soft);border-radius:8px;padding:10px 12px;min-width:190px}
+dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 24px}dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}dd{font-size:28px;font-weight:650;line-height:1.15}dt{font-size:15px;line-height:1.35;margin-top:3px}
+.two>*{min-width:0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:44px 56px}
+.bars{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:168px;border-bottom:1px solid var(--soft)}.bars>button{all:unset;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 1px;cursor:default;height:100%}.bars>button::after{content:"";width:100%;max-width:64px;height:calc(var(--h)*1px);background:var(--bar);border-radius:4px 4px 0 0}.bars>button:is(:hover,:focus-visible)::after{background:var(--lift)}.bars>button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}.bars b{font-weight:600;font-size:15px;margin-bottom:4px}
+.axis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);font-size:13px;margin-top:6px}.axis span{white-space:nowrap}.len .axis{text-align:center}
+.wide{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px 0 9px 20px;border-top:1px solid var(--line);white-space:nowrap}th{font-weight:500;font-size:14px;border:0;vertical-align:bottom}td:first-child,th:first-child{text-align:left;padding-left:0}
+#tip{position:fixed;z-index:2;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:6px;font-size:14px;transform:translate(-50%,calc(-100% - 8px))}
+</style>
+<main>
+<header><div><h1>Playing Ride Hyderabad right now</h1><b id="n">…</b><p id="t" class="soft" role="status"></p></div><label>Day<select id="day"></select></label></header>
+<section><h2>How long people play</h2><dl id="time"></dl><p id="few" class="soft" style="margin-top:14px"></p></section>
+<div class="two">
+<section class="len"><h2>Length of a play</h2><figure><figcaption>Plays that have ended</figcaption><div class="bars" id="len"></div><div class="axis" id="lenx"></div></figure></section>
+<section><h2>When they start</h2><figure><figcaption>Plays by hour of the day, Indian time</figcaption><div class="bars" id="hrs"></div><div class="axis" id="hrsx"></div></figure></section>
+</div>
+<section><h2>Does the game run well for them?</h2><dl id="well"></dl><div class="wide" style="margin-top:26px"><table><thead><tr><th>Device<th>Opened<th>Got into the game<th>Median play<th>Median loading<th>Median frames per second</thead><tbody id="kinds"></tbody></table></div></section>
+<div class="two">
+<section><h2>What they do</h2><dl id="does"></dl></section>
+<section><h2>Places reached most</h2><table><tbody id="places"></tbody></table></section>
+</div>
+<section><h2>The last 14 days</h2><div class="wide"><table><thead><tr><th>Day<th>Plays<th>Most at once<th>Average<th>Median<th>Longest<th>Shortest<th>Played in all<th>Got in</thead><tbody id="d"></tbody></table></div></section>
+<p class="soft">Every play counts by itself: somebody who comes back is a new play. The clock runs only while the game is on the screen and somebody is playing. Average, median and shortest leave out games that are still going on. No names, addresses or cookies are kept.</p>
+</main><div id="tip" hidden></div>
+<script>
+const NAMES=${JSON.stringify(NAMES)}
+const $=i=>document.getElementById(i),el=(t,s='',...k)=>{const e=document.createElement(t);e.textContent=s;e.append(...k);return e},no='–'
+const span=s=>{if(s==null)return no;s=Math.round(s);if(s<60)return s+' s';const m=Math.floor(s/60);if(m<60)return m+' min'+(m<10&&s%60?' '+s%60+' s':'');return Math.floor(m/60)+' h '+m%60+' min'}
+const pc=v=>v==null?no:Math.round(v*100)+' %',int=v=>v==null?no:Math.round(v).toLocaleString('en-IN'),one=v=>v==null?no:(v<10?Math.round(v*10)/10:Math.round(v)).toLocaleString('en-IN'),name=d=>new Date(d+'T00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'})
+const tiles=(id,L)=>$(id).replaceChildren(...L.map(([v,k])=>el('div','',el('dt',k),el('dd',v)))),row=(...c)=>el('tr','',...c.map(x=>el('td',x)))
+const tip=(e,text)=>{const r=e.currentTarget.getBoundingClientRect(),h=parseFloat(e.currentTarget.style.getPropertyValue('--h'));$('tip').textContent=text;$('tip').hidden=false;$('tip').style.left=Math.min(innerWidth-90,Math.max(90,r.left+r.width/2))+'px';$('tip').style.top=r.bottom-h+'px'},off=()=>{$('tip').hidden=true}
+// drawn again only when something changed, so that a bar under the pointer keeps its label
+const bars=(id,V,says,label)=>{const key=JSON.stringify(V);if($(id).dataset.v===key)return;$(id).dataset.v=key;off();const top=Math.max(...V,1),best=V.indexOf(top);$(id).replaceChildren(...V.map((v,i)=>{const b=el('button');b.type='button';b.style.setProperty('--h',v?Math.max(3,Math.round(v/top*140)):0);if(label==='all'?true:v&&i===best)b.append(el('b',int(v)));const s=says(i,v);b.setAttribute('aria-label',s);b.onpointerenter=b.onfocus=e=>tip(e,s);b.onpointerleave=b.onblur=off;return b}))}
+const LEN=['under 30 s','30 s to 2 min','2 to 5 min','5 to 15 min','over 15 min'],SHORT=['< 30 s','to 2 min','to 5 min','to 15 min','longer'],KIND={computer:'Computer',phone:'Phone',tablet:'Tablet'},plays=n=>int(n)+(n===1?' play':' plays')
+$('lenx').append(...SHORT.map(t=>el('span',t)));$('hrsx').append(...Array.from({length:24},(_,i)=>el('span',i%6?'':i+':00')))
+let S,pick=''
+const show=()=>{
+ const d=S.days.find(x=>x.day===pick)??S.days[0];$('n').textContent=S.now;$('t').textContent=S.loading?S.loading+' more loading':'';if(!d)return
+ tiles('time',[[int(d.plays),'plays'],[int(d.peak),'most at once'],[span(d.average),'average play'],[span(d.median),'median play'],[span(d.longest),'longest play'],[span(d.shortest),'shortest play'],[span(d.seconds||null),'played in all'],[pc(d.quick),'left within 30 s']])
+ const m=d.hours.reduce((a,b)=>a+b,0);$('few').hidden=m>=d.plays||d.day>'2026-12-26';$('few').textContent='Times are known for '+int(m)+' of the '+int(d.plays)+' plays of this day. The others were opened before times were measured (26 December 2026).'
+ bars('len',d.spread,(i,v)=>plays(v)+', '+LEN[i],'all');bars('hrs',d.hours,(i,v)=>plays(v)+' from '+i+':00 to '+(i+1)+':00')
+ tiles('well',[[pc(d.inside),'of those who opened the page got into the game'],[span(d.load),'median loading time'],[one(d.fps),'median frames per second'],[pc(d.slow),'of plays run below 30 frames per second'],[pc(d.lean),'of plays use the lighter picture for small machines'],[int(d.lost),d.lost===1?'time the graphics gave up':'times the graphics gave up']])
+ $('kinds').replaceChildren(...Object.entries(d.kinds).map(([k,v])=>row(KIND[k],int(v.opened),pc(v.inside),span(v.median),span(v.load),one(v.fps))));if(!$('kinds').children.length)$('kinds').append(row('Nothing measured on this day'))
+ tiles('does',[[one(d.km)+' km','ridden and walked'],[pc(d.walked),'got off the bike'],[int(d.jobs),'jobs done'],[int(d.booms),'vehicles blown up']])
+ $('places').replaceChildren(...d.places.map(p=>row(NAMES[p.place]??p.place,int(p.n))));if(!d.places.length)$('places').append(row('None yet'))
+ $('d').replaceChildren(...S.days.map(x=>row(name(x.day),int(x.plays),int(x.peak),span(x.average),span(x.median),span(x.longest),span(x.shortest),span(x.seconds||null),pc(x.inside))))
+}
+const days=()=>{const L=S.days.map(d=>d.day);if([...$('day').options].map(o=>o.value).join()===L.join())return;$('day').replaceChildren(...L.map((d,i)=>{const o=el('option',(d===S.day?'Today, ':'')+name(d));o.value=d;return o}));if(!L.includes(pick))pick=L[0]??'';$('day').value=pick}
+$('day').onchange=e=>{pick=e.target.value;show()}
+const see=async()=>{if(document.hidden)return;try{const r=await fetch('/live',{headers:{accept:'application/json'}});if(!r.ok)throw 0;S=await r.json();days();show()}catch{$('t').textContent='No connection, trying again'}}
+see();setInterval(see,5000);addEventListener('visibilitychange',see)
+</script></html>`

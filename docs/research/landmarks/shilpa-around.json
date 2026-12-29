@@ -1,0 +1,70 @@
+{
+ "id": "shilpa-around",
+ "osm": [
+  "way/361360310",
+  "way/626551304",
+  "way/356283169",
+  "way/361360308"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Service block",
+   "osm": "way/361360310",
+   "height": 11.7,
+   "roofY": 36.3,
+   "floors": 2,
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/27.png, looked at for facts only; camera solved by the Shilpakala builder, +-4 m here; raster 11.6 m"
+  },
+  {
+   "name": "Medicover main block",
+   "osm": "way/626551304",
+   "height": 18.1,
+   "roofY": 34.7,
+   "floors": 5,
+   "evidence": "estimated",
+   "source": "height raster 18.1 m; no picture found"
+  },
+  {
+   "name": "Building site beside Hotel Maritan",
+   "osm": "way/356283169",
+   "height": 25.0,
+   "roofY": 52.6,
+   "floors": 7,
+   "evidence": "estimated",
+   "source": "owner's aerial picture data/raw/apple/28.png, looked at for facts only; near roof corner against the mapped corner, +-4 m; the raster (15.8 m) is older. The top is the stair house"
+  },
+  {
+   "name": "Hotel Supraja Cyber View",
+   "osm": "way/361360308",
+   "height": 18.4,
+   "roofY": 42.1,
+   "floors": 5,
+   "evidence": "estimated",
+   "source": "height raster 16.3 m to the terrace; stair houses on top from picture 27; name read on picture 27"
+  }
+ ],
+ "facts": [
+  {
+   "what": "peaks of the white tent roof beside the main road",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures 27 and 28, looked at for facts only"
+  }
+ ],
+ "notBuilt": [
+  "fence, small white cabin and trees round the service block",
+  "houses north of Hotel Supraja"
+ ],
+ "leftGeneric": [
+  "w360990984",
+  "w1113281332",
+  "w752913553",
+  "w416944907",
+  "v5951d79d6e",
+  "w116231133",
+  "w116231135"
+ ]
+}

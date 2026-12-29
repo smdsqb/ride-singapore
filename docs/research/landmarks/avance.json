@@ -1,0 +1,317 @@
+{
+ "id": "avance",
+ "osm": [
+  "way/793742580",
+  "way/1152313426",
+  "way/356283322",
+  "way/356283101",
+  "way/793742579",
+  "way/1152313423",
+  "way/1152313429",
+  "way/1152313420"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "South tower",
+   "ring": [
+    [
+     -1115.5,
+     -859.9
+    ],
+    [
+     -1050.2,
+     -827.4
+    ],
+    [
+     -1028.7,
+     -873.3
+    ],
+    [
+     -1095.5,
+     -906.3
+    ]
+   ],
+   "ringWhy": "in no open map; corners read off picture 44 in the frame of the mapped neighbours, +-3 m, corrected for the lean of the roofs",
+   "height": 85.3,
+   "roofY": 123.8,
+   "floors": 20,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7"
+  },
+  {
+   "name": "East tower",
+   "ring": [
+    [
+     -1087.6,
+     -913.8
+    ],
+    [
+     -1010.8,
+     -883
+    ],
+    [
+     -986.7,
+     -937.3
+    ],
+    [
+     -1066,
+     -966.6
+    ]
+   ],
+   "ringWhy": "in no open map; corners read off picture 44 in the frame of the mapped neighbours, +-3 m, corrected for the lean of the roofs",
+   "height": 77.8,
+   "roofY": 123.8,
+   "floors": 20,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7"
+  },
+  {
+   "name": "West tower (Phoenix H10 on the map)",
+   "ring": [
+    [
+     -1139.4,
+     -963.9
+    ],
+    [
+     -1091,
+     -944.5
+    ],
+    [
+     -1078.6,
+     -970.6
+    ],
+    [
+     -1129,
+     -990
+    ]
+   ],
+   "ringWhy": "in no open map; corners read off picture 44 in the frame of the mapped neighbours, +-3 m, corrected for the lean of the roofs",
+   "height": 77.6,
+   "roofY": 123.8,
+   "floors": 21,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7"
+  },
+  {
+   "name": "Wavy house (Tshc on the map)",
+   "ring": [
+    [
+     -1027,
+     -823
+    ],
+    [
+     -1022.9,
+     -817.1
+    ],
+    [
+     -1016,
+     -814
+    ],
+    [
+     -1008.6,
+     -817.2
+    ],
+    [
+     -1000,
+     -826
+    ],
+    [
+     -989.2,
+     -842.6
+    ],
+    [
+     -979,
+     -862
+    ],
+    [
+     -971.3,
+     -881.1
+    ],
+    [
+     -967,
+     -897
+    ],
+    [
+     -968.4,
+     -904.6
+    ],
+    [
+     -973,
+     -907
+    ],
+    [
+     -979,
+     -906.5
+    ],
+    [
+     -986,
+     -900
+    ],
+    [
+     -992.5,
+     -882.3
+    ],
+    [
+     -1000,
+     -862
+    ],
+    [
+     -1011,
+     -846.3
+    ],
+    [
+     -1021,
+     -834
+    ],
+    [
+     -1026,
+     -827.3
+    ]
+   ],
+   "ringWhy": "in no open map; corners read off picture 44 in the frame of the mapped neighbours, +-3 m, corrected for the lean of the roofs",
+   "height": 24.9,
+   "roofY": 68.9,
+   "floors": 5,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7; roof +-2 m"
+  },
+  {
+   "name": "H04, Cognizant",
+   "osm": "way/793742580",
+   "height": 46.6,
+   "roofY": 83.9,
+   "floors": 10,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7"
+  },
+  {
+   "name": "H02",
+   "osm": "way/1152313426",
+   "height": 34.3,
+   "roofY": 78.6,
+   "floors": 8,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7; laser 78.6"
+  },
+  {
+   "name": "H01A",
+   "osm": "way/356283322",
+   "height": 39.6,
+   "roofY": 80,
+   "floors": 9,
+   "evidence": "estimated",
+   "source": "raster 78.1, picture 43 82.7"
+  },
+  {
+   "name": "Avance Business Hub",
+   "osm": "way/356283101",
+   "height": 42.3,
+   "roofY": 84.5,
+   "floors": 10,
+   "evidence": "measured",
+   "source": "laser 84.5, picture 43 87"
+  },
+  {
+   "name": "Quest Diagnostics",
+   "osm": "way/793742579",
+   "height": 48.7,
+   "roofY": 86.7,
+   "floors": 10,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7"
+  },
+  {
+   "name": "Optum",
+   "osm": "way/1152313423",
+   "height": 41.4,
+   "roofY": 82.3,
+   "floors": 9,
+   "evidence": "estimated",
+   "source": "height raster; name from picture 44"
+  },
+  {
+   "name": "Technip",
+   "osm": "way/1152313429",
+   "height": 38.3,
+   "roofY": 73.5,
+   "floors": 9,
+   "evidence": "estimated",
+   "source": "laser; name from pictures 42 and 44"
+  },
+  {
+   "name": "Tech Mahindra, white house at the gate",
+   "osm": "way/1152313420",
+   "height": 37.4,
+   "roofY": 84,
+   "floors": 8,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7; name from picture 42"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Car park deck, height over the datum (ground 36 to 47)",
+   "value": 50,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/42.png, 43.png, 44.png, looked at for facts only (docs/research/apple-views.md); cameras solved on 21 mapped roof corners of H02, H04, Quest and Tech Mahindra, residual about 6 px or 3 m (one corner of Quest left out by the robust fit); height datum tied to H04 83.9 = raster 83.1, Quest 86.7 = raster 86.7"
+  },
+  {
+   "what": "Open decks of the car park",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 43"
+  },
+  {
+   "what": "Tower storey height",
+   "value": 3.69,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "73.8 m over the deck, 20 storeys counted, +-1"
+  },
+  {
+   "what": "White ledges at the corners: rows on each wall",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "pictures 42 and 43"
+  },
+  {
+   "what": "Gate roof, oval",
+   "value": "23 x 30",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "picture 44"
+  },
+  {
+   "what": "Gate roof, clear height and posts; cabin on the median",
+   "value": 6.5,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "not visible from above"
+  },
+  {
+   "what": "North walls of the towers; PHOENIX sign: height of letters and exact place; heaps of rubble one by one; use of the wavy house",
+   "value": "guess",
+   "unit": "",
+   "evidence": "guess",
+   "source": "not or barely visible in the pictures"
+  }
+ ],
+ "notBuilt": [
+  {
+   "id": "v055882fbc9",
+   "at": [
+    -1212,
+    -907
+   ],
+   "rasterHeight": 5.1,
+   "why": "cleared rubble plot between H04 and the podium in pictures 42 to 44; the building must go, nothing stands there",
+   "evidence": "seen",
+   "source": "pictures 42 to 44"
+  }
+ ],
+ "leftGeneric": []
+}

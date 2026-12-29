@@ -1,0 +1,90 @@
+[
+ {
+  "ll": "17.434982,78.388517,300",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/kca-ratnadeep.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.434982,78.388517,300",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/kca-ratnadeep-night.png",
+  "hour": 19.6
+ },
+ {
+  "ll": "17.436644,78.388630,290",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 10,
+  "out": "shots/kca-psr.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.437458,78.388574,235",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 10,
+  "out": "shots/kca-ribbon.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.436283,78.388649,310",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 14,
+  "out": "shots/kca-flats.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.435515,78.386182,20",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 14,
+  "out": "shots/kca-parking.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.436283,78.387067,320",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 16,
+  "out": "shots/kca-plant.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.431764,78.382641,20",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 20,
+  "out": "shots/kca-loft.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.437096,78.378743,300",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/kca-site-road.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.438361,78.378950,265",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 2,
+  "out": "shots/kca-site-flyover.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.435289,78.388273,270",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 12,
+  "out": "shots/kca-ratnadeep-2m.png",
+  "hour": 10
+ }
+]

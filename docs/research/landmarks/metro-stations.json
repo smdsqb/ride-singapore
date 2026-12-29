@@ -1,0 +1,2249 @@
+{
+ "id": "metro-stations",
+ "osm": [
+  "way/854204711",
+  "way/635428041",
+  "way/744820508",
+  "way/754218436",
+  "way/750404647",
+  "way/754214103"
+ ],
+ "yNote": "y is world y (m above 560 m asl). height is metres over the street at the middle of the station.",
+ "levelsFromPlatform": [
+  {
+   "what": "platform railing top",
+   "dy": 1.1,
+   "evidence": "E"
+  },
+  {
+   "what": "platform floor (top of the box wall)",
+   "dy": 0,
+   "evidence": "E"
+  },
+  {
+   "what": "rail top",
+   "dy": -1.1,
+   "evidence": "G, usual Indian value; 1.1 to 1.5 read at Tarnaka"
+  },
+  {
+   "what": "viaduct box girder soffit",
+   "dy": -3.8,
+   "evidence": "E: 0.6 track + 2.1 published girder under the rail"
+  },
+  {
+   "what": "concourse floor = footbridge floor",
+   "dy": -7.3,
+   "evidence": "E: 7.4 measured by the height of people at Raidurg"
+  },
+  {
+   "what": "bottom edge of the box side wall",
+   "dy": -7.5,
+   "evidence": "E: 7.4, 7.6, 7.7, 7.5 at HITEC, Raidurg, Tarnaka, Durgam Cheruvu"
+  },
+  {
+   "what": "underside of the middle spine",
+   "dy": -10.3,
+   "evidence": "E +-0.6"
+  },
+  {
+   "what": "roof eave, outer edge",
+   "dy": 3.8,
+   "evidence": "E +-0.5"
+  },
+  {
+   "what": "roof crown, outside",
+   "dy": 7.3,
+   "evidence": "E +-0.6"
+  }
+ ],
+ "parts": [
+  {
+   "name": "Raidurg station",
+   "osm": "way/854204711",
+   "height": 24.4,
+   "roofY": 57.3,
+   "ring": [
+    [
+     -607.6,
+     -536.3
+    ],
+    [
+     -605.2,
+     -397.3
+    ],
+    [
+     -628.2,
+     -396.9
+    ],
+    [
+     -630.6,
+     -535.9
+    ]
+   ],
+   "ringWhy": "OSM outline is 17 m too short (121.6 m) and lies 3.6 m west of the middle of the road. Street View Oct 2026: one camera stands exactly in line with the N end wall, two cameras straddle the S end wall, 138.9 m apart, end piers flush with both ends; two CC0 photos (72999, 29584) solved by the builder give 139 m; the other three stations measure 137.9 to 139.3 m; the mapped stair way/1095373407 then starts at the middle of the S footbridge",
+   "evidence": "estimated",
+   "source": "Street View Oct and Nov 2026 looked at from both ends, scaled by the 20 m box and by the 7.5 m side wall; photos in data/raw/photos/metro"
+  },
+  {
+   "name": "HITEC City station",
+   "osm": "way/635428041",
+   "height": 24.7,
+   "roofY": 44.7,
+   "ring": [
+    [
+     -11.9,
+     -1272.7
+    ],
+    [
+     74.4,
+     -1164.8
+    ],
+    [
+     56.4,
+     -1150.4
+    ],
+    [
+     -29.9,
+     -1258.3
+    ]
+   ],
+   "ringWhy": "OSM outline lies about 4 m north-east of the middle of the road and is 24.8 m wide; Street View solve gives box 20.0 m and roof 23.1 m, published width is 20 m; piers stand in the median",
+   "evidence": "estimated",
+   "source": "Street View Oct and Nov 2026 looked at from both ends, scaled by the 20 m box and by the 7.5 m side wall; photos in data/raw/photos/metro"
+  },
+  {
+   "name": "Durgam Cheruvu station",
+   "osm": [
+    "way/744820508",
+    "way/754218436"
+   ],
+   "height": 24.6,
+   "roofY": 34.3,
+   "ring": [
+    [
+     475.6,
+     -607.7
+    ],
+    [
+     527.9,
+     -478.6
+    ],
+    [
+     506.5,
+     -470.0
+    ],
+    [
+     454.2,
+     -599.1
+    ]
+   ],
+   "ringWhy": "OSM has the two roofs as separate strips 4 m west of the middle of the road; Street View from both ends puts the box over the median; one ring covers both roofs",
+   "evidence": "estimated",
+   "source": "Street View Oct and Nov 2026 looked at from both ends, scaled by the 20 m box and by the 7.5 m side wall; photos in data/raw/photos/metro"
+  },
+  {
+   "name": "Madhapur station",
+   "osm": [
+    "way/750404647",
+    "way/754214103"
+   ],
+   "height": 23.1,
+   "roofY": 39.6,
+   "ring": [
+    [
+     1819.9,
+     2.9
+    ],
+    [
+     1889.8,
+     121.8
+    ],
+    [
+     1869.8,
+     133.6
+    ],
+    [
+     1799.9,
+     14.7
+    ]
+   ],
+   "ringWhy": "OSM has the two roofs as separate strips 2 m west of the middle of the road; Street View from both ends puts the box over the median; one ring covers both roofs",
+   "evidence": "estimated",
+   "source": "Street View Oct and Nov 2026 looked at from both ends, scaled by the 20 m box and by the 7.5 m side wall; photos in data/raw/photos/metro"
+  },
+  {
+   "name": "Raidurg N footbridge with link",
+   "ring": [
+    [
+     -603.3,
+     -545.6
+    ],
+    [
+     -603.2,
+     -540.8
+    ],
+    [
+     -613.0,
+     -540.6
+    ],
+    [
+     -612.9,
+     -536.2
+    ],
+    [
+     -616.1,
+     -536.2
+    ],
+    [
+     -616.2,
+     -540.6
+    ],
+    [
+     -635.2,
+     -540.2
+    ],
+    [
+     -635.3,
+     -545.0
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; two photos solved by the builder put its outer face 8 to 9.5 m from the box, Street View 8 to 10 m. Edges +-1 m.",
+   "evidence": "estimated",
+   "plusMinus": 1,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Raidurg S footbridge with link",
+   "ring": [
+    [
+     -600.6,
+     -393.1
+    ],
+    [
+     -600.5,
+     -388.3
+    ],
+    [
+     -632.5,
+     -387.7
+    ],
+    [
+     -632.6,
+     -392.5
+    ],
+    [
+     -613.6,
+     -392.9
+    ],
+    [
+     -613.7,
+     -397.2
+    ],
+    [
+     -610.5,
+     -397.2
+    ],
+    [
+     -610.4,
+     -392.9
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; the mapped stair way/1095373407 starts at its middle line. Edges +-1 m.",
+   "evidence": "estimated",
+   "plusMinus": 1,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Raidurg NE arm and lift tower",
+   "ring": [
+    [
+     -598.3,
+     -575.5
+    ],
+    [
+     -597.7,
+     -540.0
+    ],
+    [
+     -603.4,
+     -539.9
+    ],
+    [
+     -604.0,
+     -575.4
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; tower and flight measured, N end of the entrance mirrored from the NW arm. Edges +-3 m.",
+   "evidence": "estimated",
+   "plusMinus": 3,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Raidurg NW arm",
+   "ring": [
+    [
+     -635.6,
+     -574.8
+    ],
+    [
+     -634.9,
+     -538.8
+    ],
+    [
+     -640.6,
+     -538.7
+    ],
+    [
+     -641.3,
+     -574.7
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; triangulated from two cameras; back edge from the mapped line of the SW stair. Edges +-2 m.",
+   "evidence": "estimated",
+   "plusMinus": 2,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Raidurg SW arm and tower",
+   "ring": [
+    [
+     -633.0,
+     -427.2
+    ],
+    [
+     -632.3,
+     -384.8
+    ],
+    [
+     -638.0,
+     -384.8
+    ],
+    [
+     -638.7,
+     -427.1
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; line and N end are the mapped stair way/1095373407; S edge of the tower read from its columns. Edges +-3 m.",
+   "evidence": "estimated",
+   "plusMinus": 3,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Raidurg SE walkway and landing",
+   "ring": [
+    [
+     -600.3,
+     -393.5
+    ],
+    [
+     -599.9,
+     -368.2
+    ],
+    [
+     -596.8,
+     -364.6
+    ],
+    [
+     -588.2,
+     -375.2
+    ],
+    [
+     -592.7,
+     -379.2
+    ],
+    [
+     -593.4,
+     -393.6
+    ]
+   ],
+   "ringWhy": "not on the map. Roof edges of the covered walkway from the E end of the S footbridge to the head of the stair and the brown skywalk, read off the picture, not off the model. This part was called \"Raidurg SE tower\" before: it had been read from the feet of its columns on Street View and misread as a tower; the columns carry this walkway, there is no tower on this side. Edges +-1 m.",
+   "evidence": "estimated",
+   "plusMinus": 1,
+   "source": "aerial picture data/raw/apple/19.png (map imagery seen in 2026, looked at only, no pixel used). Camera solved on 4 roof corners of IKEA (way/122796947, roof y 48.45) and 2 corners of the station box: residuals 0.5 to 2.3 px at the box, up to 11.6 px at IKEA, 1 px = 0.4 m here; then shifted 1.6 m along and 1.8 m across so that the box corners fit. Check: both edges of the stair roof come out at the same height (45.5 to 46.1) and parallel to the mapped steps, way/1095373410, within 1 m"
+  },
+  {
+   "name": "Raidurg SE stair",
+   "ring": [
+    [
+     -593.6,
+     -368.2
+    ],
+    [
+     -569.1,
+     -349.5
+    ],
+    [
+     -565.7,
+     -354.0
+    ],
+    [
+     -590.2,
+     -372.6
+    ]
+   ],
+   "ringWhy": "the map has only the line (steps, way/1095373410). Roof over the stair, 5.6 m wide, level over head and foot, read off the same picture, not off the model. Edges +-1 m.",
+   "evidence": "estimated",
+   "plusMinus": 1,
+   "source": "aerial picture data/raw/apple/19.png (map imagery seen in 2026, looked at only, no pixel used). Camera solved on 4 roof corners of IKEA (way/122796947, roof y 48.45) and 2 corners of the station box: residuals 0.5 to 2.3 px at the box, up to 11.6 px at IKEA, 1 px = 0.4 m here; then shifted 1.6 m along and 1.8 m across so that the box corners fit. Check: both edges of the stair roof come out at the same height (45.5 to 46.1) and parallel to the mapped steps, way/1095373410, within 1 m"
+  },
+  {
+   "name": "HITEC City N corner arm",
+   "ring": [
+    [
+     -22.8,
+     -1294.7
+    ],
+    [
+     -4.7,
+     -1272.1
+    ],
+    [
+     -8.7,
+     -1268.8
+    ],
+    [
+     -11.8,
+     -1272.7
+    ],
+    [
+     -10.6,
+     -1273.7
+    ],
+    [
+     -25.6,
+     -1292.5
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; kerb, fence and flight seen from 6 to 12 m away. Edges +-2 m.",
+   "evidence": "estimated",
+   "plusMinus": 2,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "HITEC City W corner arm",
+   "ring": [
+    [
+     -44.9,
+     -1274.4
+    ],
+    [
+     -31.2,
+     -1257.3
+    ],
+    [
+     -30.0,
+     -1258.3
+    ],
+    [
+     -26.8,
+     -1254.3
+    ],
+    [
+     -30.9,
+     -1251.1
+    ],
+    [
+     -47.8,
+     -1272.2
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; mirrored from the N corner, seen with the same four roofs. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "HITEC City lower floor",
+   "ring": [
+    [
+     40.8,
+     -1209.8
+    ],
+    [
+     75.9,
+     -1165.9
+    ],
+    [
+     55.0,
+     -1149.2
+    ],
+    [
+     19.9,
+     -1193.1
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; half width 13.4 m solved at the SE end wall, one outer column at 13.7 m; NE side by symmetry. Edges +-3 m.",
+   "evidence": "estimated",
+   "plusMinus": 3,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "HITEC City E side stair",
+   "ring": [
+    [
+     43.4,
+     -1212.0
+    ],
+    [
+     58.4,
+     -1193.2
+    ],
+    [
+     55.8,
+     -1191.1
+    ],
+    [
+     40.8,
+     -1209.8
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; foot solved, upper end a guess. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "HITEC City S side stair",
+   "ring": [
+    [
+     30.5,
+     -1179.8
+    ],
+    [
+     46.7,
+     -1159.5
+    ],
+    [
+     43.1,
+     -1156.6
+    ],
+    [
+     26.9,
+     -1176.9
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; lower landing solved, upper end a guess. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "HITEC City skywalk to the mall",
+   "ring": [
+    [
+     61.2,
+     -1154.1
+    ],
+    [
+     66.5,
+     -1148.2
+    ],
+    [
+     81.1,
+     -1135.5
+    ],
+    [
+     99.9,
+     -1117.5
+    ],
+    [
+     124.8,
+     -1129.2
+    ],
+    [
+     123.5,
+     -1131.9
+    ],
+    [
+     100.3,
+     -1120.5
+    ],
+    [
+     83.2,
+     -1137.7
+    ],
+    [
+     68.6,
+     -1150.4
+    ],
+    [
+     63.4,
+     -1156.1
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; route from Street View and two photos of 2019; ends at the mapped front of the mall (way/626552618); width a guess. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Durgam Cheruvu NW arm",
+   "ring": [
+    [
+     453.8,
+     -600.0
+    ],
+    [
+     463.9,
+     -574.9
+    ],
+    [
+     458.9,
+     -572.9
+    ],
+    [
+     448.8,
+     -597.9
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; flight and entrance seen from 6 m away. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Durgam Cheruvu SW arm",
+   "ring": [
+    [
+     495.5,
+     -497.1
+    ],
+    [
+     507.1,
+     -468.4
+    ],
+    [
+     502.3,
+     -466.4
+    ],
+    [
+     490.6,
+     -495.1
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; upper part seen, foot mirrored from the SE arm. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Durgam Cheruvu SE arm",
+   "ring": [
+    [
+     522.5,
+     -503.7
+    ],
+    [
+     532.7,
+     -478.7
+    ],
+    [
+     528.6,
+     -477.1
+    ],
+    [
+     518.5,
+     -502.1
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; foot solved from 10 m away. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Madhapur NE arm",
+   "ring": [
+    [
+     1822.7,
+     -3.9
+    ],
+    [
+     1836.6,
+     19.8
+    ],
+    [
+     1831.6,
+     22.7
+    ],
+    [
+     1817.6,
+     -1.0
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; entrance and flight seen from 6 m away. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Madhapur NW arm",
+   "ring": [
+    [
+     1794.6,
+     5.6
+    ],
+    [
+     1811.6,
+     34.5
+    ],
+    [
+     1806.7,
+     37.3
+    ],
+    [
+     1789.8,
+     8.5
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; entrance roof seen across the road, upper end mirrored from NE. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Madhapur SW arm",
+   "ring": [
+    [
+     1854.6,
+     107.8
+    ],
+    [
+     1868.6,
+     131.5
+    ],
+    [
+     1863.7,
+     134.3
+    ],
+    [
+     1849.8,
+     110.6
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; entrance and flight seen from 6 m away. Edges +-4 m.",
+   "evidence": "estimated",
+   "plusMinus": 4,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  },
+  {
+   "name": "Madhapur SE arm",
+   "ring": [
+    [
+     1879.5,
+     93.2
+    ],
+    [
+     1893.4,
+     116.9
+    ],
+    [
+     1888.6,
+     119.7
+    ],
+    [
+     1874.6,
+     96.0
+    ]
+   ],
+   "ringWhy": "not on the map. Outline from Street View of 2026 solved against the box ends, as listed under arms and bridges of this station; only the railing seen, the rest mirrored from SW. Edges +-5 m.",
+   "evidence": "estimated",
+   "plusMinus": 5,
+   "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+  }
+ ],
+ "stations": {
+  "raidurg": {
+   "name": "Raidurg",
+   "axis": [
+    [
+     -619.1,
+     -536.1
+    ],
+    [
+     -616.7,
+     -397.1
+    ]
+   ],
+   "bearing": 179.0,
+   "length": 139.0,
+   "boxWidth": 20.0,
+   "roofWidth": 23.1,
+   "boxRing": [
+    [
+     -609.1,
+     -536.3
+    ],
+    [
+     -606.7,
+     -397.3
+    ],
+    [
+     -626.7,
+     -396.9
+    ],
+    [
+     -629.1,
+     -535.9
+    ]
+   ],
+   "streetY": {
+    "first end": 34.2,
+    "middle": 32.92,
+    "second end": 32.6
+   },
+   "platformY": 50.0,
+   "plusMinus": 1.0,
+   "railY": 48.9,
+   "viaductSoffitY": 46.2,
+   "concourseY": 42.7,
+   "boxBottomY": 42.5,
+   "spineUndersideY": 39.7,
+   "eaveY": 53.8,
+   "crownY": 57.3,
+   "railOverStreet": [
+    14.7,
+    16.0,
+    16.3
+   ],
+   "evidence": "estimated",
+   "arms": [
+    {
+     "name": "NW, W footpath",
+     "letter": null,
+     "foot": {
+      "along": -26,
+      "across": 18.7,
+      "xz": [
+       -638.2,
+       -561.8
+      ],
+      "y": 36.6
+     },
+     "top": {
+      "along": -14,
+      "across": 18.7,
+      "xz": [
+       -638.0,
+       -549.8
+      ],
+      "y": 42.7
+     },
+     "width": {
+      "value": 5.2,
+      "evidence": "estimated"
+     },
+     "roof": "one dark sheet roof with a bend at the top and at the foot, on grey steel posts",
+     "has": "escalator on the road side (stainless side panels) and concrete stair with a landing behind it, grey support wall under the lower end; raised roofed entrance from along -26 to -39, about 1.4 m over the street, with railing and steps at its N end",
+     "evidence": "measured",
+     "plusMinus": 2,
+     "note": "flight descends to the NORTH; tea kiosk under it",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "NE, E footpath",
+     "letter": "C",
+     "foot": {
+      "along": -26,
+      "across": -18.7,
+      "xz": [
+       -600.9,
+       -562.4
+      ],
+      "y": 36.6
+     },
+     "top": {
+      "along": -14.5,
+      "across": -18.7,
+      "xz": [
+       -600.7,
+       -550.9
+      ],
+      "y": 42.7
+     },
+     "width": {
+      "value": 5.2,
+      "evidence": "guess"
+     },
+     "roof": "one dark sheet roof with a bend at the top, on grey steel posts (not a half barrel)",
+     "has": "concrete stair with bar railing; lift tower at its head; entrance behind a grey railing from along -26 northwards to about -39 (mirrored from NW)",
+     "evidence": "estimated",
+     "plusMinus": 3,
+     "note": "flight descends to the NORTH; food stalls under it",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "SW, W footpath",
+     "letter": null,
+     "foot": {
+      "along": 127,
+      "across": 18.8,
+      "xz": [
+       -635.7,
+       -408.8
+      ],
+      "y": 34.0
+     },
+     "top": {
+      "along": 140,
+      "across": 18.8,
+      "xz": [
+       -635.5,
+       -395.8
+      ],
+      "y": 42.7
+     },
+     "width": {
+      "value": 5.2,
+      "evidence": "estimated"
+     },
+     "roof": "one long dark sheet roof following the slope",
+     "has": "stair (behind, two landings, white bar railing) and escalator (road side, stainless side panels); roofed entrance from along 127 to 108.6",
+     "evidence": "estimated",
+     "plusMinus": 3,
+     "note": "line and N end = OSM steps way 1095373407 (measured); foot of the flight mirrored from NW. Descends to the NORTH beside the box",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "SE, E side",
+     "letter": null,
+     "foot": {
+      "along": 183.4,
+      "across": -46.2,
+      "xz": [
+       -569.7,
+       -353.5
+      ],
+      "y": 31.5
+     },
+     "top": {
+      "along": 164.1,
+      "across": -21.7,
+      "xz": [
+       -594.6,
+       -372.4
+      ],
+      "y": 42.7
+     },
+     "width": {
+      "value": 3.0,
+      "evidence": "guess"
+     },
+     "roof": "not seen",
+     "has": "stair at the start of the Mindspace walkway",
+     "evidence": "measured",
+     "plusMinus": 2,
+     "note": "line = OSM steps way 1095373410; leaves the E end of the S bridge. y of both ends estimated",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    }
+   ],
+   "bridges": {
+    "level": 42.7,
+    "section": "photo 33645, scaled by people 1.7 m tall: floor 0, underside -1.6, bar railing +1.2, N bridge with a raised solid board to +1.0, 6.5 to 7 m long (across -12.5 to -5.5), the name in letters on the beam below the floor, canopy eave +3.8 and top +4.2, posts every 3.7 m, all grey",
+    "evidence": "estimated",
+    "north": {
+     "along": [
+      -9.2,
+      -4.4
+     ],
+     "across": [
+      -16,
+      16
+     ],
+     "raisedBoardAcross": [
+      -12.5,
+      -5.5
+     ],
+     "noRoofAcross": [
+      -3.3,
+      4.5
+     ],
+     "towers": "E: concrete lift tower with an overhanging top slab, along -11.5 to -3.5, near face 16 m from the axis, lower half grey, upper half off-white, top y 50, telecom cylinder on a mast on top; W: open landing on grey columns, along -13 to -3",
+     "medianColumns": "twin columns under the bridge (counted)",
+     "link": "concrete link with bar railing from the end wall beside the spine, across about -6 to -3",
+     "plusMinus": 1
+    },
+    "south": {
+     "along": [
+      143.3,
+      148.1
+     ],
+     "across": [
+      -20,
+      16
+     ],
+     "towers": "W: grey concrete tower with a tall advertising frame just S of the bridge; E: grey concrete tower, small shops under it",
+     "medianColumns": "twin columns under the bridge, from 3.5 to 7.9 m beyond the box (counted, placed by the builder)",
+     "link": "light blue steel link with bar railing from the end wall beside the spine, across about -4.6",
+     "plusMinus": 1
+    },
+    "sources": "Street View Oct 2026, triangulated; photos 33645, 72999, 29584 (part of the details solved by the builder)"
+   },
+   "piers": {
+    "plates": "HTCRDM-43 stands just N of the station; plates under the station not read",
+    "count": 11,
+    "evidence": "estimated",
+    "rowNote": "outer faces of the first and the last pier flush with the ends of the box (measured +-0.3), so centres 1.5 m inside; centres 135.9 m apart, spans read 12.7, 13.9 and 14.3 m (+-0.7), 13.3 in the photos: ten spans of 13.6 on average; 3.0 m along the road (measured), 2.0 m across"
+   },
+   "boards": {
+    "year": 2026,
+    "where": "middle board of both footbridges",
+    "line1": "సింక్రొని @ రాయదుర్గ్ | Synchrony@Raidurg",
+    "line2": "सिंक्रोनि@रायदुर्ग | سینکرونے @ راۓ درگ",
+    "also": "end wall: synchrony, CHANGING WHAT'S POSSIBLE"
+   },
+   "median": "panels on the piers; parking and stalls under the E tower (small cafes, food kiosks with roller shutters)",
+   "atTheStairs": "E: food kiosks, coffee stall, autos. W: shops of the Pause building behind the stair",
+   "endWalls": {
+    "N": "E half: name wall with the gold bars and no window; W half: opening with bar railing onto the link",
+    "S": "E half: plain wall with 4 small windows in a lower row and 3 higher ones, black cables and pipes down beside the spine (counted, Street View and photo 29584)"
+   }
+  },
+  "hitec-city": {
+   "name": "HITEC City",
+   "axis": [
+    [
+     -20.9,
+     -1265.5
+    ],
+    [
+     65.4,
+     -1157.6
+    ]
+   ],
+   "bearing": 141.3,
+   "length": 138.2,
+   "boxWidth": 20.0,
+   "roofWidth": 23.1,
+   "boxRing": [
+    [
+     -13.1,
+     -1271.7
+    ],
+    [
+     73.2,
+     -1163.8
+    ],
+    [
+     57.6,
+     -1151.4
+    ],
+    [
+     -28.7,
+     -1259.3
+    ]
+   ],
+   "streetY": {
+    "first end": 21.4,
+    "middle": 20.0,
+    "second end": 18.42
+   },
+   "platformY": 37.4,
+   "plusMinus": 1.2,
+   "railY": 36.3,
+   "viaductSoffitY": 33.6,
+   "concourseY": 30.1,
+   "boxBottomY": 29.9,
+   "spineUndersideY": 27.1,
+   "eaveY": 41.2,
+   "crownY": 44.7,
+   "railOverStreet": [
+    14.9,
+    16.3,
+    17.9
+   ],
+   "evidence": "estimated",
+   "arms": [
+    {
+     "name": "N corner, NE footpath",
+     "letter": null,
+     "foot": {
+      "along": -19,
+      "across": -15,
+      "xz": [
+       -21.1,
+       -1289.7
+      ],
+      "y": 22.2
+     },
+     "top": {
+      "along": 3,
+      "across": -14.5,
+      "xz": [
+       -7.7,
+       -1272.2
+      ],
+      "y": 30.1
+     },
+     "width": {
+      "value": 3.0,
+      "evidence": "estimated"
+     },
+     "roof": "4 stepped arched sheets, grey-white (counted), on slanting grey posts, last sheet ends at along -24",
+     "has": "stair with 3 flights and 2 landings (floors at about y 25 and 27.2)",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "descends to the NORTH-WEST, away from the station. Restaurant on two floors under and behind it",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "W corner, SW footpath",
+     "letter": null,
+     "foot": {
+      "along": -17,
+      "across": 15,
+      "xz": [
+       -43.2,
+       -1269.4
+      ],
+      "y": 22.2
+     },
+     "top": {
+      "along": 5,
+      "across": 14.5,
+      "xz": [
+       -29.1,
+       -1252.5
+      ],
+      "y": 30.1
+     },
+     "width": {
+      "value": 3.0,
+      "evidence": "estimated"
+     },
+     "roof": "4 stepped arched sheets, the top one flat (counted)",
+     "has": "stair",
+     "evidence": "estimated",
+     "plusMinus": 4,
+     "note": "mirror of the N corner, descends to the NORTH-WEST; foot hidden by cars and a tree",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "E side, NE footpath, inside the length of the box",
+     "letter": null,
+     "foot": {
+      "along": 84,
+      "across": -15,
+      "xz": [
+       43.3,
+       -1209.3
+      ],
+      "y": 20.0
+     },
+     "top": {
+      "along": 105,
+      "across": -15,
+      "xz": [
+       56.4,
+       -1192.9
+      ],
+      "y": 27.6
+     },
+     "width": {
+      "value": 3.0,
+      "evidence": "guess"
+     },
+     "roof": "arched sheet",
+     "has": "stair",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "rises to the SOUTH-EAST to the extra lower floor. Top and its level are a guess",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "S side, SW footpath, at the My Home Hub gate",
+     "letter": null,
+     "foot": {
+      "along": 100,
+      "across": 16,
+      "xz": [
+       29.1,
+       -1177.4
+      ],
+      "y": 19.1
+     },
+     "top": {
+      "along": 125,
+      "across": 16,
+      "xz": [
+       44.7,
+       -1157.9
+      ],
+      "y": 27.6
+     },
+     "width": {
+      "value": 3.5,
+      "evidence": "guess"
+     },
+     "roof": "flat sheet over the lower landing",
+     "has": "stair; first a roofed landing 2.7 m over the street with bar railing, red and white edge",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "landing seen at along 104 to 112, across 12 to 18. The rest is a guess",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    }
+   ],
+   "bridges": {
+    "note": "no cross bridge beyond the ends; both NW arms leave the box sideways at its NW corners (along 0 to 5) on grey columns. NE arm: off-white concrete tower with an advertising board beside the box, telecom cylinder on top",
+    "evidence": "estimated"
+   },
+   "piers": {
+    "plates": [
+     "C1778",
+     "C1787"
+    ],
+    "numberedFrom": "SE to NW",
+    "outside": {
+     "SE": [
+      "C1777 at along 167",
+      "C1776"
+     ],
+     "NW": [
+      "C1788",
+      "C1789"
+     ]
+    },
+    "count": 10,
+    "evidence": "counted from the plates read at C1777, C1780, C1781, C1788",
+    "read": {
+     "C1781": [
+      35.1,
+      -1195.4
+     ],
+     "C1780": [
+      47.2,
+      -1180.4
+     ],
+     "C1777": [
+      83.4,
+      -1135.1
+     ]
+    },
+    "rowNote": "spans are not equal: 19 m between C1781 and C1780 (+-3)"
+   },
+   "boards": {
+    "year": 2026,
+    "where": "left half of both end walls",
+    "te": "ఎస్ బి ఐ / హైటెక్ సిటీ",
+    "hi": "एस बी आई / हाईटेक सिटी",
+    "en": "SBI / HITEC City",
+    "ur": "ایس بی آئی / ہائی ٹیک سٹی",
+    "note": "Medicover is gone"
+   },
+   "median": "low concrete planter wall 0.9 m, black and white blocks, with grass-like plants; backlit advertising panels on the pier faces, small free-standing panels; at the SE end two cabinets, then a pinkish plastered enclosure along 139 to 157 with its top at y 23 (5 m high), skywalk legs on it",
+   "atTheStairs": "NE: restaurant under the stair, egg stall, queue of 5 to 8 autos. SW: autos, bikes, umbrella stall, tyre stand",
+   "endWalls": {
+    "NW": "right half: 5 square windows, 1 louvre slot",
+    "NW windows": {
+     "centres across": [
+      2.7,
+      4.0,
+      5.2,
+      7.2,
+      8.5
+     ],
+     "width": 0.55,
+     "top below platform": 4.7,
+     "bottom below platform": 5.3,
+     "louvre across": [
+      8.9,
+      9.5
+     ],
+     "louvre below platform": [
+      3.0,
+      3.4
+     ],
+     "evidence": "measured",
+     "plusMinus": 0.3
+    },
+    "SE tiers (y)": {
+     "beam underside": 24.4,
+     "lower advertising board": [
+      24.6,
+      27.4
+     ],
+     "open railed floor": [
+      27.4,
+      29.3
+     ],
+     "upper advertising board": [
+      29.3,
+      31.8
+     ],
+     "two openings": [
+      31.8,
+      33.6
+     ],
+     "wall with the name": [
+      33.6,
+      37.3
+     ],
+     "platform railing": [
+      37.4,
+      38.5
+     ],
+     "roof eave": 40.6
+    },
+    "SE widths (m from the axis)": {
+     "tiers with advertising": 13.4,
+     "name wall": [
+      4.0,
+      11.0
+     ]
+    },
+    "plusMinus": 0.8
+   }
+  },
+  "durgam-cheruvu": {
+   "name": "Durgam Cheruvu",
+   "axis": [
+    [
+     464.9,
+     -603.4
+    ],
+    [
+     517.2,
+     -474.3
+    ]
+   ],
+   "bearing": 157.9,
+   "length": 139.3,
+   "boxWidth": 20.0,
+   "roofWidth": 23.1,
+   "boxRing": [
+    [
+     474.2,
+     -607.2
+    ],
+    [
+     526.5,
+     -478.1
+    ],
+    [
+     507.9,
+     -470.5
+    ],
+    [
+     455.6,
+     -599.6
+    ]
+   ],
+   "streetY": {
+    "first end": 10.69,
+    "middle": 9.74,
+    "second end": 8.96
+   },
+   "platformY": 27.0,
+   "plusMinus": 1.5,
+   "railY": 25.9,
+   "viaductSoffitY": 23.2,
+   "concourseY": 19.7,
+   "boxBottomY": 19.5,
+   "spineUndersideY": 16.7,
+   "eaveY": 30.8,
+   "crownY": 34.3,
+   "railOverStreet": [
+    15.2,
+    16.2,
+    16.9
+   ],
+   "evidence": "estimated",
+   "arms": [
+    {
+     "name": "NW, W footpath",
+     "letter": null,
+     "foot": {
+      "along": 0,
+      "across": 14.5,
+      "xz": [
+       451.5,
+       -598.0
+      ],
+      "y": 10.7
+     },
+     "top": {
+      "along": 23.5,
+      "across": 14.5,
+      "xz": [
+       460.3,
+       -576.2
+      ],
+      "y": 19.7
+     },
+     "width": {
+      "value": 4.5,
+      "evidence": "guess"
+     },
+     "roof": "dark corrugated sheet, bent: level over the entrance, then up with the slope",
+     "has": "covered level entrance 1.7 m over the street from along 0 (+-4) to 6.5 (steps at its N end), then one straight flight from (6.5, y 12.2): stair and escalator, grey side panel covered with advertising",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "rises to the SOUTH beside the box",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "SW, W footpath",
+     "letter": null,
+     "foot": {
+      "along": 139,
+      "across": 15,
+      "xz": [
+       503.2,
+       -468.9
+      ],
+      "y": 8.9
+     },
+     "top": {
+      "along": 112,
+      "across": 14.5,
+      "xz": [
+       493.5,
+       -494.2
+      ],
+      "y": 19.7
+     },
+     "width": {
+      "value": 4.0,
+      "evidence": "guess"
+     },
+     "roof": "smooth grey half barrel",
+     "has": "stair with 3 landings on single round-edged columns; lift tower at the head",
+     "evidence": "estimated",
+     "plusMinus": 4,
+     "note": "descends to the SOUTH. Foot mirrored from SE",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "SE, E footpath",
+     "letter": null,
+     "foot": {
+      "along": 139,
+      "across": -14,
+      "xz": [
+       530.1,
+       -479.8
+      ],
+      "y": 8.9
+     },
+     "top": {
+      "along": 116.5,
+      "across": -14,
+      "xz": [
+       521.6,
+       -500.7
+      ],
+      "y": 19.7
+     },
+     "width": {
+      "value": 3.5,
+      "evidence": "estimated"
+     },
+     "roof": "flat corrugated sheet over the entrance, sloping sheet above",
+     "has": "stair, 4 or 5 grey steps at the foot, then railings; wheel ramp not seen",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "descends to the SOUTH; foot level with the end of the box, blue sign board over it",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    }
+   ],
+   "bridges": {
+    "note": "no cross bridge beyond the ends; arms leave the box sideways",
+    "evidence": "estimated"
+   },
+   "piers": {
+    "plates": [
+     "C1746",
+     "C1755"
+    ],
+    "numberedFrom": "SE to NW",
+    "outside": {
+     "SE": [
+      "C1745"
+     ],
+     "NW": [
+      "C1756 at about along -42"
+     ]
+    },
+    "count": 10,
+    "evidence": "counted from the plates",
+    "heads": "painted: C1746 light blue, next yellow-green, next yellow; C1755 yellow-green; small dark plate with the sponsor on each"
+   },
+   "boards": {
+    "year": 2026,
+    "where": "left half of both end walls",
+    "te": "సత్వా నాలెడ్జ్ సిటీ / దుర్గం చెరువు",
+    "hi": "दुर्गम चेरुवु",
+    "en": "Sattva Knowledge City / Durgam Cheruvu",
+    "ur": "دوگرم چیروو"
+   },
+   "median": "N end: dark grey concrete enclosure in the median from along -17 to 0, 5.4 m high, with stub columns to 7 m; painted no-bills text; diesel generator container between C1746 and C1747 (along 113 to 121)",
+   "atTheStairs": "NW: shops with steps right behind the arm, bikes in rows. SW: cafe kiosk between the columns. SE: steps between shops",
+   "endWalls": {
+    "N": "right half: the same five windows at the same places as at HITEC City NW, 1 louvre"
+   }
+  },
+  "madhapur": {
+   "name": "Madhapur",
+   "axis": [
+    [
+     1809.9,
+     8.8
+    ],
+    [
+     1879.8,
+     127.7
+    ]
+   ],
+   "bearing": 149.5,
+   "length": 137.9,
+   "boxWidth": 20.0,
+   "roofWidth": 23.1,
+   "boxRing": [
+    [
+     1818.5,
+     3.7
+    ],
+    [
+     1888.4,
+     122.6
+    ],
+    [
+     1871.2,
+     132.8
+    ],
+    [
+     1801.3,
+     13.9
+    ]
+   ],
+   "streetY": {
+    "first end": 16.26,
+    "middle": 16.47,
+    "second end": 16.92
+   },
+   "platformY": 32.3,
+   "plusMinus": 1.2,
+   "railY": 31.2,
+   "viaductSoffitY": 28.5,
+   "concourseY": 25.0,
+   "boxBottomY": 24.8,
+   "spineUndersideY": 22.0,
+   "eaveY": 36.1,
+   "crownY": 39.6,
+   "railOverStreet": [
+    14.9,
+    14.7,
+    14.3
+   ],
+   "evidence": "estimated",
+   "arms": [
+    {
+     "name": "NE, NE footpath",
+     "letter": null,
+     "foot": {
+      "along": -3.5,
+      "across": -15,
+      "xz": [
+       1821.1,
+       -1.8
+      ],
+      "y": 16.3
+     },
+     "top": {
+      "along": 20.5,
+      "across": -15,
+      "xz": [
+       1833.2,
+       18.9
+      ],
+      "y": 25.0
+     },
+     "width": {
+      "value": 4.5,
+      "evidence": "guess"
+     },
+     "roof": "light corrugated sheet: level over the entrance, then up with the slope",
+     "has": "covered level entrance 1.2 m over the street from along -3.5 to 6.5 (steps at its N end), then one straight flight from (6.5, y 17.7): stair and escalator, side panel with advertising",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "rises to the SOUTH-EAST beside the box",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "NW, SW footpath",
+     "letter": null,
+     "foot": {
+      "along": -9.5,
+      "across": 15,
+      "xz": [
+       1792.2,
+       8.2
+      ],
+      "y": 16.2
+     },
+     "top": {
+      "along": 20.5,
+      "across": 15,
+      "xz": [
+       1807.4,
+       34.1
+      ],
+      "y": 25.0
+     },
+     "width": {
+      "value": 4.0,
+      "evidence": "guess"
+     },
+     "roof": "white corrugated half barrel, flat arch over the entrance",
+     "has": "stair",
+     "evidence": "estimated",
+     "plusMinus": 4,
+     "note": "rises to the SOUTH-EAST; upper end mirrored from NE",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "SW, SW footpath",
+     "letter": null,
+     "foot": {
+      "along": 134.5,
+      "across": 15,
+      "xz": [
+       1865.1,
+       132.3
+      ],
+      "y": 17.0
+     },
+     "top": {
+      "along": 110.5,
+      "across": 15,
+      "xz": [
+       1853.0,
+       111.7
+      ],
+      "y": 25.0
+     },
+     "width": {
+      "value": 4.0,
+      "evidence": "guess"
+     },
+     "roof": "light corrugated sheet, bent",
+     "has": "covered level entrance from along 134.5 to 126.5, 1.0 m over the street (4 or 5 steps at its S end), then up: stair, yellow notice boards",
+     "evidence": "estimated",
+     "plusMinus": 2,
+     "note": "rises to the NORTH-WEST beside the box",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    },
+    {
+     "name": "SE, NE footpath",
+     "letter": null,
+     "foot": {
+      "along": 134.5,
+      "across": -15,
+      "xz": [
+       1891.0,
+       117.1
+      ],
+      "y": 17.0
+     },
+     "top": {
+      "along": 110.5,
+      "across": -15,
+      "xz": [
+       1878.8,
+       96.5
+      ],
+      "y": 25.0
+     },
+     "width": {
+      "value": 4.0,
+      "evidence": "guess"
+     },
+     "roof": "not seen",
+     "has": "stair",
+     "evidence": "estimated",
+     "plusMinus": 4,
+     "note": "railing seen at along 123 at y 19; the rest mirrored from SW",
+     "source": "Street View Oct/Nov 2026, looked at only, solved with the known station axis"
+    }
+   ],
+   "bridges": {
+    "note": "no cross bridge beyond the ends; arms leave the box sideways, off-white towers",
+    "evidence": "estimated"
+   },
+   "piers": {
+    "plates": [
+     "C1686",
+     "C1695"
+    ],
+    "numberedFrom": "SE to NW",
+    "outside": {
+     "SE": [
+      "C1685"
+     ],
+     "NW": [
+      "C1696"
+     ]
+    },
+    "count": 10,
+    "evidence": "counted from the plates",
+    "heads": "all bright blue with a white sponsor plate"
+   },
+   "boards": {
+    "year": 2026,
+    "where": "left half of both end walls",
+    "te": "మాదాపూర్",
+    "hi": "माधापुर",
+    "en": "Indian Immunologicals Limited / Madhapur",
+    "ur": "مادھاپور"
+   },
+   "median": "S end: two grey generator containers along 114 to 130; dark grey enclosure with stub columns S of C1686 from along 143; planter with shrubs at the N end",
+   "atTheStairs": "NE: open paved forecourt of shops, autos. SW: blue sheet fence with film posters behind",
+   "endWalls": {
+    "N": "right half: 2 windows and a louvre",
+    "S": "right half: opening with a shutter and railing"
+   }
+  }
+ },
+ "frame": "along = metres from the first end of the axis towards the second (negative = beyond the first end); across = metres from the axis, plus = right-hand side when looking from the first end to the second (W at Raidurg, Durgam Cheruvu and Madhapur, SW at HITEC City)",
+ "endWallRule": "Seen from outside at every end: the LEFT half (over the lanes that run towards the station) carries the name in four scripts high on the wall, two large openings under it and an advertising board across them. The girder and the spine (big sponsor panel) fill the middle. At the FIRST end (N, NW) the RIGHT half is a plain wall with a row of small square windows and one louvre above. At the SECOND end the right half has an opening with bar railing.",
+ "endWallEvidence": "counted, HITEC City both ends, Durgam Cheruvu N, Madhapur S; the others by analogy",
+ "hitecLowerFloor": {
+  "station": "hitec-city",
+  "what": "extra lower floor in the SE half, because the street falls away",
+  "underside y": 24.6,
+  "floor y": 27.6,
+  "along": [
+   82,
+   138
+  ],
+  "evidence": "estimated",
+  "how": "deep cross beams every 2 to 3 m between main beams; besides the median piers it stands on outer columns on both footpaths, 13 to 14 m from the axis, about 1.2 m wide (measured one at along 93, across +13.7). NW of along 82 the box floats on the single row with curved ribs like the other stations",
+  "plusMinus": 3
+ },
+ "sideWalls": {
+  "raidurg E": {
+   "evidence": "measured",
+   "plusMinus": "0.3 m near the corner, 15 % of the distance further in",
+   "source": "photos 29584 (S end, 13 mm lens) and 72999 (N end, 24 mm), solved with the focal length; scale from the 7.4 m wall",
+   "section below platform (m)": {
+    "upper gutter": [
+     0,
+     1.4
+    ],
+    "plain wall": [
+     1.4,
+     6.3
+    ],
+    "lower gutter": [
+     6.3,
+     6.8
+    ],
+    "edge beam": [
+     6.8,
+     7.4
+    ]
+   },
+   "horizontal joints below platform": [
+    2.2,
+    3.8,
+    5.9
+   ],
+   "from the S end": {
+    "small windows, centres": [
+     3.3,
+     4.6,
+     5.8,
+     7.1,
+     8.4,
+     9.4
+    ],
+    "size": [
+     0.45,
+     0.36
+    ],
+    "top below platform": 2.4,
+    "vertical joints": [
+     1.0,
+     2.5
+    ],
+    "upper gutter brackets every": 1.87,
+    "lower gutter brackets every": 2.04
+   },
+   "from the N end": {
+    "pairs of small louvred windows, centres": [
+     6.3,
+     7.7,
+     17.2,
+     18.5
+    ],
+    "size": [
+     0.5,
+     0.8
+    ],
+    "top below platform": 3.4,
+    "drain pipe": 16,
+    "tall louvres to the wall foot": [
+     20.3,
+     22.9,
+     25.2
+    ],
+    "tall louvre height": 2.5,
+    "large opening with a projecting slab": [
+     27,
+     33
+    ],
+    "opening top below platform": 1.9
+   },
+   "look": "grey steel gutters with brackets on both edges, red fire main with loops under the upper one, white-grey pipes about 0.2 m round the lower corner; roof posts lean outwards as struts about every 5 m"
+  },
+  "raidurg W": "not seen",
+  "others": "not seen squarely; use the Raidurg E wall as type (guess)"
+ },
+ "skywalk": {
+  "from": "hitec-city",
+  "to": "Next Galleria Mall (OSM building way 626552618, tagged PVR Icon)",
+  "evidence": "estimated",
+  "plusMinus": 4,
+  "width": {
+   "value": 3.0,
+   "evidence": "guess"
+  },
+  "path": [
+   {
+    "what": "leaves the SE end wall beside the spine",
+    "along": 138,
+    "across": 4,
+    "xz": [
+     62.2,
+     -1155.2
+    ],
+    "y": 27.6
+   },
+   {
+    "what": "foot of the steps",
+    "along": 146,
+    "across": 3.5,
+    "xz": [
+     67.6,
+     -1149.3
+    ],
+    "y": 27.6
+   },
+   {
+    "what": "small platform round pier C1777",
+    "along": 165,
+    "across": 1,
+    "xz": [
+     81.4,
+     -1136.0
+    ],
+    "y": 34
+   },
+   {
+    "what": "lattice tower, turn to the mall",
+    "along": 190,
+    "across": -3,
+    "xz": [
+     100.1,
+     -1119.0
+    ],
+    "y": 35
+   },
+   {
+    "what": "meets the mall front",
+    "along": 200,
+    "across": -30,
+    "xz": [
+     127.4,
+     -1128.1
+    ],
+    "y": 35
+   }
+  ],
+  "look": "dark grey steel: stepped floor on corrugated sheet, bar railings 1.1 m, open to the sky on the climb, braced lattice towers in the median; the last part is a box truss bridge",
+  "source": "Street View Nov 2026; photos hitecmetroskywalk.jpg, hitecmetrogalleria.jpg (2019, still being built)"
+ },
+ "kerbAndRailing": {
+  "kerb": "black and white (grey) blocks here, not yellow and black",
+  "feet": "bar railing (grey steel, about 1.1 m, cloth banners tied on) along the kerb; short bollards; waiting autos in a row at the kerb; two-wheelers parked under the stairs; blue entrance board; yellow notice"
+ },
+ "boardLetters": {
+  "style": "dark navy, raised, in two columns with a thin bar between them; round badge of the operator above the bar (draw a plain ring, no logo); 3 or 4 spot lamps on arms",
+  "spelling": "Telugu and Hindi read from the boards at low resolution; Urdu uncertain"
+ },
+ "facts": [
+  {
+   "what": "concourse box width",
+   "value": 20.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Street View both ends of HITEC City; published 20 m"
+  },
+  {
+   "what": "roof width over the eaves",
+   "value": 23.1,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OSM outline of Raidurg; 22.5 at Tarnaka by track gauge"
+  },
+  {
+   "what": "platform floor over concourse floor",
+   "value": 7.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_33645.jpg (people 1.7 m)"
+  },
+  {
+   "what": "piers under the box, HITEC City, Durgam Cheruvu, Madhapur",
+   "value": 10,
+   "unit": "",
+   "evidence": "counted",
+   "source": "number plates, Street View 2026"
+  },
+  {
+   "what": "piers under the box, Raidurg",
+   "value": 11,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "measured spacing, plates not read"
+  },
+  {
+   "what": "box length, Raidurg",
+   "value": 138.9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Street View Oct 2026, triangulated between both ends; the builder has 139 from two CC0 photos"
+  },
+  {
+   "what": "viaduct box girder depth",
+   "value": 2.1,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "published (nbmcw / ICE paper)"
+  },
+  {
+   "what": "viaduct pier spacing",
+   "value": 31,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "docs/research/street/street-kit.md"
+  },
+  {
+   "what": "open slot between the two roof halves",
+   "value": 3.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg"
+  },
+  {
+   "what": "train cars",
+   "value": 3,
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://www.ltmetro.in/hyderabad-metro-rail/project-highlights/rolling-stock/"
+  },
+  {
+   "what": "doors per side per car",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg"
+  },
+  {
+   "what": "large windows per side per car",
+   "value": 3,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg"
+  },
+  {
+   "what": "narrow end windows per side, middle car",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg"
+  },
+  {
+   "what": "car length",
+   "value": 22.6,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "published 22,600 x 2,900 x 3,800 mm on a third-party page, read as one car"
+  },
+  {
+   "what": "car width",
+   "value": 2.9,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "same page"
+  },
+  {
+   "what": "car height",
+   "value": 3.8,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "same page"
+  },
+  {
+   "what": "track gauge",
+   "value": 1.435,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "peak headway",
+   "value": 220,
+   "unit": "s",
+   "evidence": "measured",
+   "source": "https://telanganatoday.com/hyderabad-metro-to-increase-frequency-of-trains (22 April 2026)"
+  },
+  {
+   "what": "off-peak headway",
+   "value": 320,
+   "unit": "s",
+   "evidence": "measured",
+   "source": "https://telanganatoday.com/hyderabad-metro-to-increase-frequency-of-trains (22 April 2026)"
+  },
+  {
+   "what": "trains in service, peak",
+   "value": 56,
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://telanganatoday.com/hyderabad-metro-to-increase-frequency-of-trains"
+  },
+  {
+   "what": "morning peak",
+   "value": "08:00-10:30",
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://telanganatoday.com/hyderabad-metro-to-increase-frequency-of-trains"
+  },
+  {
+   "what": "evening peak",
+   "value": "17:00-20:00",
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://telanganatoday.com/hyderabad-metro-to-increase-frequency-of-trains"
+  },
+  {
+   "what": "first train",
+   "value": "06:00",
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://hmrl.co.in/train-timings/ (page undated)"
+  },
+  {
+   "what": "last train from the terminals",
+   "value": "23:00",
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://hmrl.co.in/train-timings/ (page undated); press November 2025"
+  },
+  {
+   "what": "dwell time",
+   "value": 25,
+   "unit": "s",
+   "evidence": "guess",
+   "source": "no source found"
+  },
+  {
+   "what": "dwell and reversal at Raidurg",
+   "value": 180,
+   "unit": "s",
+   "evidence": "guess",
+   "source": "must fit the headway: one train leaves before the next but one arrives"
+  }
+ ],
+ "colours": [
+  {
+   "part": "box wall, sun",
+   "hex": "#d8cdbf",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg (measured #cbbfb6 and #ddd5c7)"
+  },
+  {
+   "part": "box wall, shade",
+   "hex": "#8c939c",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_33645.jpg"
+  },
+  {
+   "part": "roof sheet",
+   "hex": "#c6cdd6",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg"
+  },
+  {
+   "part": "roof rim",
+   "hex": "#67808e",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg"
+  },
+  {
+   "part": "gutters",
+   "hex": "#7387a0",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_29584.jpg, reflects the sky"
+  },
+  {
+   "part": "fire main",
+   "hex": "#977a77",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_72999.jpg"
+  },
+  {
+   "part": "end wall, sun",
+   "hex": "#eae1d5",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_29584.jpg"
+  },
+  {
+   "part": "roof underside in shade",
+   "hex": "#3c3b37",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_29584.jpg"
+  },
+  {
+   "part": "louvre",
+   "hex": "#a7b1b9",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg"
+  },
+  {
+   "part": "platform floor",
+   "hex": "#5e6360",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg"
+  },
+  {
+   "part": "viaduct concrete",
+   "hex": "#6c6a61",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg (evening light, girder)"
+  },
+  {
+   "part": "viaduct parapet",
+   "hex": "#897f71",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg (evening light)"
+  },
+  {
+   "part": "pier",
+   "hex": "#787673",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg"
+  },
+  {
+   "part": "footbridge canopy top",
+   "hex": "#ded5cd",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/synchrony_raidurg_metro_station_33645.jpg"
+  },
+  {
+   "part": "letters navy",
+   "hex": "#2d3350",
+   "evidence": "estimated",
+   "source": "photo of the Raidurg name"
+  },
+  {
+   "part": "HITEC City edge stripes and pier heads",
+   "hex": "#1f3f94",
+   "evidence": "estimated",
+   "source": "Street View by eye"
+  },
+  {
+   "part": "Madhapur frame and pier heads",
+   "hex": "#1f7fe0",
+   "evidence": "estimated",
+   "source": "Street View by eye"
+  },
+  {
+   "part": "Durgam Cheruvu pier heads",
+   "hex": "#7fc4e8 / #a8cc2c / #e3c21c",
+   "evidence": "estimated",
+   "source": "Street View by eye"
+  },
+  {
+   "part": "train body",
+   "hex": "#cfcbc4",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg by eye, sun burnt out"
+  },
+  {
+   "part": "train doors",
+   "hex": "#8e8d8c",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg"
+  },
+  {
+   "part": "train cab blue",
+   "hex": "#1e6fb0",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_train_at_tarnaka_metro_station_telangana_india.jpg by eye"
+  },
+  {
+   "part": "train roof edge band",
+   "hex": "#5f7488",
+   "evidence": "estimated",
+   "source": "data/raw/photos/metro/hyderabad_metro_blue_line_14042019.jpg by eye"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/metro/synchrony_raidurg_metro_station_33645.jpg",
+   "ll": "17.44521,78.37765,181",
+   "alt": 1.7,
+   "fov": 9,
+   "note": "tele, looks S at the N end; fov estimated"
+  },
+  {
+   "photo": "data/raw/photos/metro/synchrony_raidurg_metro_station_25971.jpg",
+   "ll": "17.44139,78.37733,277",
+   "alt": 1.7,
+   "fov": 55,
+   "note": "pitch 14"
+  },
+  {
+   "photo": "data/raw/photos/metro/synchrony_raidurg_metro_station_72999.jpg",
+   "ll": "17.44339,78.37733,200",
+   "alt": 1.7,
+   "fov": 55,
+   "note": "heading and fov estimated"
+  },
+  {
+   "photo": "data/raw/photos/metro/synchrony_raidurg_metro_station_29584.jpg",
+   "ll": "17.44226,78.37736,270",
+   "alt": 1.7,
+   "fov": 90,
+   "note": "13 mm lens, pitch 34; the wall is square to the view, so the camera looks W: the compass in the file (182) is wrong, use 270"
+  },
+  {
+   "photo": "data/raw/photos/metro/hiteccitymetro.jpg",
+   "ll": "17.44782,78.38382,325",
+   "alt": 1.7,
+   "fov": 50,
+   "note": "2018; heading and fov estimated"
+  },
+  {
+   "photo": "data/raw/photos/metro/hiteccitymetromedicover.jpg",
+   "ll": "17.44763,78.38380,335",
+   "alt": 1.7,
+   "fov": 50,
+   "note": "2019, old sponsor; heading and fov estimated"
+  }
+ ],
+ "unknown": [
+  "long side walls: only the E wall of Raidurg is measured, its middle 80 m and all other long walls are unseen",
+  "position of the boxes along the road: map and Street View disagree by up to 8 m (Durgam Cheruvu), 6 m (Madhapur); the map is used and the arms are placed relative to the box",
+  "letters of the entrances except C at Raidurg",
+  "lift positions at HITEC City and Madhapur",
+  "stairs at the N end, E side of Durgam Cheruvu: none seen",
+  "foot of the W corner arm at HITEC City",
+  "plates of the Raidurg piers",
+  "stair and escalator widths",
+  "dwell time and reversal time",
+  "published car dimensions from the maker",
+  "night pictures newer than 2019"
+ ]
+}

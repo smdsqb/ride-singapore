@@ -1,0 +1,2 @@
+/** Buildings this landmark stands in for, ids as in public/world/buildings/all.json: the bazaar (its outline in the map is the car park below), Broadridge, houses and sheds of the village. */
+export const ids = ['w331358731', 'r5167105', 'v3a8087feed', 'v31bced4336', 'v3559d661be', 'v5391fcbc17', 'v5b947510cc', 'vabd097e2e1', 'v8d480f5362', 'v001ad58d79', 've6531a7ad4', 'v2a0229844a', 'w1229612477']

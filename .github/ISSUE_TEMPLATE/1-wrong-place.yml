@@ -1,0 +1,37 @@
+name: Something is wrong at a place
+description: A building, road, name or sign is not as it is in Hyderabad. No code needed.
+labels: [place]
+body:
+  - type: markdown
+    attributes:
+      value: "Accurate buildings are the top priority of this project. Thank you for telling us what is wrong. Useful for a building: the number of floors, the colours, the name on it, and which side you mean."
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The name of the place and the road, or latitude and longitude.
+      placeholder: Mindspace Junction, side towards IKEA
+    validations: { required: true }
+  - type: textarea
+    id: game
+    attributes:
+      label: What does the game show?
+      description: A screenshot helps.
+    validations: { required: true }
+  - type: textarea
+    id: real
+    attributes:
+      label: What is really there?
+      description: Please add only photos you took yourself. No screenshots from Google or Apple Maps, we may not use them.
+    validations: { required: true }
+  - type: input
+    id: know
+    attributes:
+      label: How do you know, and from when?
+      placeholder: I pass it every day, December 2026
+  - type: checkboxes
+    id: photo
+    attributes:
+      label: If you added photos
+      options:
+        - label: I took them, and they may be used under CC BY 4.0

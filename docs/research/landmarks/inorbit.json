@@ -1,0 +1,253 @@
+{
+ "id": "inorbit",
+ "iouGate": 0.89,
+ "iouGate_reason": "The map shows a bay in the east side that is closed in every photo since 2023. Mapped area 16,391 m2, real wall outline about 17,554 m2: the walls alone can reach 0.914 at most. The overhangs seen in the photos (timber box and ledges on the lane side, dock canopy, sloping entrance roof, about 500 m2) take it to 0.891. Not a modelling tolerance: without the bay the gate would be 0.90.",
+ "osm": [
+  "way/68871414"
+ ],
+ "parts": [
+  {
+   "name": "mall block",
+   "osm": "way/68871414",
+   "height": 25,
+   "height_note": "above S forecourt; 30-34 m above the lake-side lane; roof level +-3.7 m",
+   "floors": 5,
+   "bays": {
+    "east_window_group_A": 2,
+    "east_middle_upper": 5,
+    "east_middle_lower": 3,
+    "east_window_group_B": 2
+   },
+   "evidence": "estimated",
+   "source": "solve: two aerials 2026-08-21 with horizon and tie points; floors: student case study"
+  },
+  {
+   "name": "east screen",
+   "local": [
+    [
+     419,
+     461
+    ],
+    [
+     464,
+     293
+    ]
+   ],
+   "length": 174,
+   "height": 16.2,
+   "rows": 4,
+   "modules": 68,
+   "module_pitch": 2.2,
+   "evidence": "counted",
+   "source": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg"
+  },
+  {
+   "name": "office block on roof",
+   "local": [
+    [
+     422,
+     351
+    ],
+    [
+     444,
+     283
+    ],
+    [
+     385,
+     265
+    ],
+    [
+     363,
+     333
+    ]
+   ],
+   "roof": true,
+   "height": 55,
+   "height_above_mall_roof": 30,
+   "floors": 7,
+   "evidence": "counted",
+   "source": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg; corners solve: two aerials 2026-08-21 with horizon and tie points"
+  },
+  {
+   "name": "cylinder",
+   "local": [
+    329,
+    490
+   ],
+   "diameter": 9,
+   "height": 25,
+   "evidence": "estimated",
+   "source": "data/raw/photos/inorbit/inorbit_mall_hyderabad_55908.jpg; aer2"
+  },
+  {
+   "name": "LED wall",
+   "width": 24.6,
+   "height": 15.7,
+   "evidence": "estimated",
+   "source": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg"
+  },
+  {
+   "name": "Inorbit sign, east",
+   "width": 28.5,
+   "height": 6.8,
+   "text": "Inorbit",
+   "evidence": "estimated",
+   "source": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg"
+  }
+ ],
+ "facts": [
+  {
+   "what": "footprint area",
+   "value": 16391,
+   "unit": "m2",
+   "evidence": "measured",
+   "source": "OSM way 68871414"
+  },
+  {
+   "what": "long axis heading",
+   "value": 17,
+   "unit": "deg",
+   "evidence": "measured",
+   "source": "OSM way 68871414"
+  },
+  {
+   "what": "extra area where the east bay is now closed",
+   "value": 1410,
+   "unit": "m2",
+   "evidence": "estimated",
+   "source": "solve: two aerials 2026-08-21 with horizon and tie points",
+   "note": "OSM outline still shows the bay (445,368)-(419,461)"
+  },
+  {
+   "what": "white band height",
+   "value": 7.9,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg"
+  },
+  {
+   "what": "office floor height",
+   "value": 4.2,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg"
+  },
+  {
+   "what": "opened",
+   "value": 2009,
+   "unit": "",
+   "evidence": "measured",
+   "source": "https://krahejacorp.com/about-us; https://en.wikipedia.org/wiki/Inorbit_Mall"
+  },
+  {
+   "what": "built-up area",
+   "value": 800000,
+   "unit": "sq ft",
+   "evidence": "measured",
+   "source": "axisfacadesdotcom.blogspot.com"
+  },
+  {
+   "what": "architect",
+   "value": "P. G. Patki & Associates",
+   "unit": "",
+   "evidence": "measured",
+   "source": "axisfacadesdotcom.blogspot.com"
+  },
+  {
+   "what": "basements",
+   "value": 3,
+   "unit": "",
+   "evidence": "measured",
+   "source": "student case study (slideshare), unofficial"
+  },
+  {
+   "what": "roof above bridge road",
+   "value": 28.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve: two aerials 2026-08-21 with horizon and tie points",
+   "note": "+-3.7"
+  },
+  {
+   "what": "office roof above bridge road",
+   "value": 58.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solve: two aerials 2026-08-21 with horizon and tie points",
+   "note": "+-4"
+  }
+ ],
+ "colours": {
+  "copper_light": "#d69c6b",
+  "copper_dark": "#5a3a2d",
+  "white_render": "#e8e7e2",
+  "grey_base_east": "#828993",
+  "grey_base_west": "#4d515c",
+  "north_towers": "#949292",
+  "sign_yellow": "#eebd43",
+  "led_off": "#465265"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/inorbit/inorbit_mall_from_other_side_of_durgam_cheruvu.jpg",
+   "ll": "17.432928,78.392581,287.6",
+   "alt": 25,
+   "alt_note": "on the east hill; height above the lake is a guess",
+   "fov": 19.3
+  },
+  {
+   "photo": "data/raw/photos/inorbit/inorbit_mall_hyderabad_55908.jpg",
+   "ll": "17.433308,78.385914,53",
+   "alt": 1.7,
+   "pitch": 19,
+   "fov": 67,
+   "note": "position from photo GPS, heading and fov estimated"
+  },
+  {
+   "photo": "data/raw/photos/inorbit/inorbit_mall_hyderabad_16513.jpg",
+   "ll": "17.434110,78.386063,107",
+   "alt": 1.7,
+   "pitch": 3,
+   "fov": 52.8,
+   "note": "camera solved on the dock piers and the lane; the GPS of the photo (17.434111,78.386294) lies inside the mall, 25 m too far east"
+  },
+  {
+   "photo": "data/raw/photos/inorbit/inorbit_mall_hyderabad_87797.jpg",
+   "ll": "17.434973,78.386361,197",
+   "alt": 1.7,
+   "pitch": 10,
+   "fov": 67,
+   "note": "no GPS; placed by eye (guess)"
+  },
+  {
+   "photo": "data/raw/photos/inorbit/inorbit_mall_hyderabad_38445.jpg",
+   "ll": "17.434340,78.386126,30",
+   "alt": 1.7,
+   "pitch": 12,
+   "fov": 80,
+   "note": "no GPS; placed by eye (guess)"
+  },
+  {
+   "photo": "data/raw/photos/inorbit/inorbit_mall_hyderabad_82158.jpg",
+   "ll": "17.435759,78.387096,197",
+   "alt": 1.7,
+   "pitch": 25,
+   "fov": 60,
+   "note": "no GPS; placed by eye (guess)"
+  },
+  {
+   "photo": "data/raw/photos/cable-bridge/aerial_view_of_durgam_cheruvu_and_hitech_city.jpg",
+   "ll": "17.429764,78.392304,320",
+   "alt": 137,
+   "pitch": -10.4,
+   "fov": 72.9
+  }
+ ],
+ "unknown": [
+  "south wall after the 2026 re-cladding",
+  "entrance doors close up",
+  "forecourt level",
+  "official roof height",
+  "north third of the west facade"
+ ]
+}

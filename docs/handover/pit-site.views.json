@@ -1,0 +1,47 @@
+[
+ {
+  "name": "pit-flyover",
+  "ll": "17.438181,78.378951,262",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 4,
+  "out": "shots/pit-flyover.png",
+  "hour": 16
+ },
+ {
+  "name": "pit-dallas-road",
+  "ll": "17.437142,78.378575,290",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 6,
+  "out": "shots/pit-dallas-road.png",
+  "hour": 10
+ },
+ {
+  "name": "pit-rotary-road",
+  "ll": "17.439102,78.377238,200",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 6,
+  "out": "shots/pit-rotary-road.png",
+  "hour": 16
+ },
+ {
+  "name": "pit-above-35",
+  "ll": "17.439397,78.380745,243.95",
+  "alt": 150,
+  "fov": 31,
+  "pitch": -19.7,
+  "out": "shots/pit-above-35.png",
+  "hour": 10
+ },
+ {
+  "name": "pit-above-night",
+  "ll": "17.439397,78.380745,243.95",
+  "alt": 150,
+  "fov": 31,
+  "pitch": -19.7,
+  "out": "shots/pit-above-night.png",
+  "hour": 19.6
+ }
+]

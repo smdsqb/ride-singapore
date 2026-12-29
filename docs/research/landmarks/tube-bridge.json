@@ -1,0 +1,529 @@
+{
+ "id": "tube-bridge",
+ "osm": [
+  "way/759754728",
+  "way/852980148",
+  "way/852980149"
+ ],
+ "iouGate": 0.9,
+ "solidAbove": 1.6,
+ "solidAboveWhy": "the mouths of the stair tubes are only 3 m high and round, so their sides lie below the usual 3 m; plinths, switch boxes and signs (up to 1.55 m) stand outside the tube",
+ "parts": [
+  {
+   "name": "Deck tube with landings",
+   "ring": [
+    [
+     171.02,
+     481.93
+    ],
+    [
+     195.9,
+     449.79
+    ],
+    [
+     198.9,
+     452.11
+    ],
+    [
+     174.02,
+     484.25
+    ]
+   ],
+   "ringWhy": "OpenStreetMap has the bridge only as a line (way 759754728) and the stairs as footways (852980148, 852980149), no outline. Outline = that line plus the half width of the tube (sheets and lattice, without the ring ribs) measured in photos: five KartaView frames solved as one camera set, 2 to 3 pixels of residual, about 1 m absolute. So the overlap checks the model against our own measurement, not against an independent map.",
+   "height": 9.4,
+   "roofY": 39.7,
+   "bays": {
+    "rings of lattice nodes, south span": 10,
+    "rings of lattice nodes, north span": 9
+   },
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve; section from the outlines of the tube in frames 143 to 146; nodes counted in frames 145 and 146"
+  },
+  {
+   "name": "South stair tube",
+   "ring": [
+    [
+     176.69,
+     481.01
+    ],
+    [
+     183.71,
+     487.11
+    ],
+    [
+     189.64,
+     492.48
+    ],
+    [
+     186.91,
+     495.62
+    ],
+    [
+     180.76,
+     490.5
+    ],
+    [
+     173.74,
+     484.4
+    ]
+   ],
+   "ringWhy": "OpenStreetMap has the bridge only as a line (way 759754728) and the stairs as footways (852980148, 852980149), no outline. Outline = that line plus the half width of the tube (sheets and lattice, without the ring ribs) measured in photos: five KartaView frames solved as one camera set, 2 to 3 pixels of residual, about 1 m absolute. So the overlap checks the model against our own measurement, not against an independent map.",
+   "bays": {
+    "rings of lattice nodes, head to middle ring": 4,
+    "hoops between middle ring and mouth": 3
+   },
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve; ring ribs fitted as ovals, 2.6 to 4 pixels"
+  },
+  {
+   "name": "North stair tube",
+   "ring": [
+    [
+     199.05,
+     452.13
+    ],
+    [
+     206.07,
+     458.23
+    ],
+    [
+     212.0,
+     463.6
+    ],
+    [
+     209.27,
+     466.74
+    ],
+    [
+     203.12,
+     461.62
+    ],
+    [
+     196.1,
+     455.52
+    ]
+   ],
+   "ringWhy": "OpenStreetMap has the bridge only as a line (way 759754728) and the stairs as footways (852980148, 852980149), no outline. Outline = that line plus the half width of the tube (sheets and lattice, without the ring ribs) measured in photos: five KartaView frames solved as one camera set, 2 to 3 pixels of residual, about 1 m absolute. So the overlap checks the model against our own measurement, not against an independent map. North stair: mirrored from the south one, its rings agree within the 0.6 m the photos allow.",
+   "bays": {
+    "rings of lattice nodes, head to middle ring": 4,
+    "hoops between middle ring and mouth": 3
+   },
+   "evidence": "estimated",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve, frames 143 and 145; 3322917 frame 123"
+  },
+  {
+   "name": "Billboards",
+   "roof": true,
+   "local": [
+    [
+     174.71,
+     479.27
+    ],
+    [
+     194.24,
+     454.05
+    ],
+    [
+     195.19,
+     454.79
+    ],
+    [
+     175.66,
+     480.01
+    ]
+   ],
+   "height": 14.4,
+   "roofY": 44.7,
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve; both boards 32 m long"
+  }
+ ],
+ "facts": [
+  {
+   "what": "length of the deck",
+   "value": 36.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "OSM way 759754728; public/world/decks.json, foot-bridge-6"
+  },
+  {
+   "what": "distance of the outer ring ribs",
+   "value": 32.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve"
+  },
+  {
+   "what": "median ring from the south ring",
+   "value": 16.7,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "19 equal steps of the lattice between the outer rings, 10 of them south of the median; the camera solve says 17.4"
+  },
+  {
+   "what": "tube, radius to the outside of the lattice",
+   "value": 1.88,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "both outlines of the tube in frames 143 to 146 (six pairs, 1.84 to 1.91), camera solve. An earlier 2.25 was the ring rib taken for the tube"
+  },
+  {
+   "what": "ring ribs of the deck, outer radius",
+   "value": 2.11,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "circle through 7 to 9 points on each ring in frames 145 and 146: 2.19, 2.16, 2.01, 2.09"
+  },
+  {
+   "what": "width of the walkway between the rails",
+   "value": 2.8,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "what the round of the tube leaves at the level of the floor (2.95 m); 3.0 m in public/world/decks.json"
+  },
+  {
+   "what": "level of the tube axis",
+   "value": 37.75,
+   "unit": "m above datum",
+   "evidence": "measured",
+   "source": "the same outlines, 37.53 to 37.78, scaled on the deck height of the ground data"
+  },
+  {
+   "what": "clearance over the carriageway",
+   "value": 5.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "camera solve: lowest belly 35.9, road 30.3; the lugs under the rings reach down to 35.7 only over kerbs and median"
+  },
+  {
+   "what": "floor over the ground",
+   "value": 6.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "public/world/decks.json; the photos agree within 0.2 m"
+  },
+  {
+   "what": "lattice pipes, diameter",
+   "value": 0.06,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "over the blue sheets 4.7 pixels at 88 to the metre (frame 146) and 7.2 at 142 (frame 147): 51 to 55 mm; pipe of 60 mm"
+  },
+  {
+   "what": "lattice nodes round the ring",
+   "value": 14,
+   "unit": "",
+   "evidence": "measured",
+   "source": "crossings in three columns of frame 145 fitted on the solved camera: 14.0, 13.8, 14.3"
+  },
+  {
+   "what": "lattice, node to node along the deck",
+   "value": 3.35,
+   "unit": "m",
+   "evidence": "counted",
+   "source": "10 rings of nodes on 16.7 m and 9 on 15.0 m, half a step free at each ring; frames 145 and 146"
+  },
+  {
+   "what": "ribs under the blue sheets, spacing",
+   "value": 0.93,
+   "unit": "m",
+   "evidence": "counted",
+   "source": "frame 145, 17 on the south span, thick and thin ones in turn"
+  },
+  {
+   "what": "level rails in the open band, each side",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frames 146 and 147"
+  },
+  {
+   "what": "uprights of the rails, spacing",
+   "value": 1.9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "frame 147"
+  },
+  {
+   "what": "ring ribs, width of the band",
+   "value": 0.32,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "frames 145 and 147"
+  },
+  {
+   "what": "pipe across the top of each ring, diameter",
+   "value": 0.34,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "frames 145 and 146"
+  },
+  {
+   "what": "stair tube, ring at the head",
+   "value": "3.55 from the deck line; middle 36.65; 2.46 x 3.1; leans 18 degrees",
+   "unit": "m (half axes)",
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve"
+  },
+  {
+   "what": "stair tube, ring in the middle",
+   "value": "11.2; 32.8; 2.48 x 2.87; 14 degrees",
+   "unit": "m (half axes)",
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve"
+  },
+  {
+   "what": "stair tube, ring at the mouth",
+   "value": "19.1; 30.6; 2.1 x 2.75; 11 degrees",
+   "unit": "m (half axes)",
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve"
+  },
+  {
+   "what": "piers",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "two one behind the other at each end, one in the median: kv3277305_145, kv3322917_124, kv3277305_147"
+  },
+  {
+   "what": "distance of the two piers of a pair",
+   "value": 2.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve, frames 144 and 145"
+  },
+  {
+   "what": "pier, length across the deck",
+   "value": "1.9 at the foot, 1.2 at 3 m, 2.0 at the top, half-round ends of 0.45 extra",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "both edges in frames 145 and 146, projected with the solved cameras; third view kv2070394_7 agrees above 2 m, shows 1.1 at 1 m. The far end is hidden, taken as the mirror of the near one"
+  },
+  {
+   "what": "pier, thickness (the half-round end)",
+   "value": 0.45,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "frames 145 and 147, 0.42 to 0.47"
+  },
+  {
+   "what": "saddle in the top of the pier, depth",
+   "value": 0.36,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "kv3277305_146, kv3322917_124; a dark round bearing lies in it"
+  },
+  {
+   "what": "triangular hole in the plate, point down",
+   "value": "3.7 to 4.3 over the ground, 0.58 wide",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "frames 145 and 146"
+  },
+  {
+   "what": "weld seams on the pipes, spacing",
+   "value": 0.9,
+   "unit": "m",
+   "evidence": "counted",
+   "source": "frame 147"
+  },
+  {
+   "what": "billboards",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "corridor-knowledge.md, October 2026; both also in the photos of 2019 and 2020"
+  },
+  {
+   "what": "billboard, length x height",
+   "value": "32 x 4.3",
+   "unit": "m",
+   "evidence": "measured",
+   "source": "KartaView sequence 3277305, frames 143 to 147 (November 2020), camera solve"
+  },
+  {
+   "what": "gap between the boards",
+   "value": 0.9,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "ends of the boards in frames 143 and 147, 0.5 to 1.4"
+  },
+  {
+   "what": "lamps over the south-east board",
+   "value": 12,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frame 145"
+  },
+  {
+   "what": "posts between tube and board, spacing",
+   "value": 2.45,
+   "unit": "m",
+   "evidence": "counted",
+   "source": "frame 145: 7 bays on the south span; 6 on the north one"
+  },
+  {
+   "what": "sloping pipes at each end of the boards",
+   "value": 2,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frames 144 and 145, one rung between them"
+  },
+  {
+   "what": "steps",
+   "value": 40,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "6.44 m of height at 0.161 m; not to be counted in any photo"
+  },
+  {
+   "what": "escalator on the road side of the stairs",
+   "value": "?",
+   "unit": "",
+   "evidence": "guess",
+   "source": "a black round end with a bright rim shows beside the steps in kv3277305_145; no other sign of one, so it is not modelled"
+  },
+  {
+   "what": "painted blocks along the plinth",
+   "value": 18,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frame 145, white and dark green"
+  },
+  {
+   "what": "lamps under the roof",
+   "value": "4 on the deck, 3 in each stair",
+   "unit": "",
+   "evidence": "guess",
+   "source": "no picture at night found"
+  },
+  {
+   "what": "stair tube, plates of the ring ribs",
+   "value": "0.34 at the head, 0.37 in the middle, 0.14 at the mouth",
+   "unit": "m out of the sheets",
+   "evidence": "measured",
+   "source": "frame 145; the half axes of the rings above go to their outer edge"
+  },
+  {
+   "what": "stair tube, rings of lattice nodes from head to middle",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frame 145: every pipe crosses four others"
+  },
+  {
+   "what": "lean of the outer piers towards the road",
+   "value": 0.4,
+   "unit": "m over their height",
+   "evidence": "measured",
+   "source": "middle between both edges in frames 146 (0.35), 145 (0.36) and kv2070394_7 (0.43), roll of the camera taken off; the median pier is upright in the same pictures"
+  },
+  {
+   "what": "level pipes between the piers of a pair",
+   "value": 3,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frames 145 and 146; at 0.42, 2.9 and 4.8 m, 0.27 m thick"
+  },
+  {
+   "what": "cross between the piers of a pair, in each of two planes",
+   "value": 1,
+   "unit": "",
+   "evidence": "counted",
+   "source": "frames 145 and 146: one over the whole height, its middle on the middle pipe"
+  },
+  {
+   "what": "arch at the foot of a pier",
+   "value": "1.2 x 0.5",
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "frames 145 and 146: 1.28 and 1.1 wide"
+  },
+  {
+   "what": "stair tube, lattice nodes round the tube",
+   "value": 18,
+   "unit": "",
+   "evidence": "measured",
+   "source": "pipe ends of both families on both rings, frame 145: 18.4, 18.2, 18.0, 17.9"
+  },
+  {
+   "what": "pale channel along the floor edge, height",
+   "value": 0.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "frame 145, 35 pixels at 177 to the metre"
+  },
+  {
+   "what": "points in which the lattice ends on the belly, spacing",
+   "value": 3.3,
+   "unit": "m",
+   "evidence": "counted",
+   "source": "frames 146 and 147; plain below, kv1453318_428"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "from the south-east, frame 143",
+   "photo": "data/raw/photos/tube-bridge/kv3277305_143_x243_z513.jpg",
+   "ll": "17.433339,78.385267,309.37",
+   "alt": 1.55,
+   "fov": 37.85,
+   "pitch": 2.76,
+   "roll": 0.33
+  },
+  {
+   "name": "from the south-east, frame 144",
+   "photo": "data/raw/photos/tube-bridge/kv3277305_144_x233_z505.jpg",
+   "ll": "17.433421,78.385174,308.86",
+   "alt": 1.03,
+   "fov": 37.85,
+   "pitch": 3.06,
+   "roll": 0.18
+  },
+  {
+   "name": "from the south-east, frame 145",
+   "photo": "data/raw/photos/tube-bridge/kv3277305_145_x222_z496.jpg",
+   "ll": "17.433496,78.385079,308.01",
+   "alt": 0.92,
+   "fov": 37.85,
+   "pitch": 4.37,
+   "roll": 0.77
+  },
+  {
+   "name": "from the south-east, frame 146",
+   "photo": "data/raw/photos/tube-bridge/kv3277305_146_x212_z488.jpg",
+   "ll": "17.433577,78.384981,308.16",
+   "alt": 1.27,
+   "fov": 37.85,
+   "pitch": 3.02,
+   "roll": 1.54
+  },
+  {
+   "name": "from the south-east, frame 147",
+   "photo": "data/raw/photos/tube-bridge/kv3277305_147_x201_z479.jpg",
+   "ll": "17.433663,78.384863,306.37",
+   "alt": 1.27,
+   "fov": 37.85,
+   "pitch": 2.68,
+   "roll": 3.78
+  },
+  {
+   "name": "from the north-west, on the carriageway",
+   "photo": "data/raw/photos/tube-bridge/kv3322917_124_x145_z431.jpg",
+   "ll": "17.434105,78.384365,128",
+   "alt": 1.4,
+   "fov": 40,
+   "pitch": 6
+  }
+ ],
+ "unknown": [
+  "builder and year; two web searches found nothing (it stands on the photos of May 2019)",
+  "look at night",
+  "whether the escalator runs, or is one",
+  "inside of the tubes: floor covering, lamps, rails beside the steps",
+  "the north mouth: only seen from afar",
+  "what the two boards carry now"
+ ],
+ "viewpointsNote": "Frames 143 to 147: the solved cameras moved with the model from the solved place of the bridge to the mapped line (0.6 m along the deck, 1.2 m to the north-west)."
+}

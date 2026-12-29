@@ -1,0 +1,460 @@
+{
+  "id": "calvary",
+  "solidAbove": 4.6,
+  "solidAboveWhy": "The mapped outline is the hall. In front of it stand planted terraces and a balcony of 4.3 m, on the court side low sheds, a tent roof and kiosks up to about 4.5 m; they are not part of the hall and not all of them are mapped.",
+  "osm": [
+    "way/844903211",
+    "way/844903212",
+    "way/416973451",
+    "way/416973471",
+    "way/416973476",
+    "way/844903210",
+    "way/872925495",
+    "way/872925496",
+    "way/872925497",
+    "way/872925498",
+    "way/844902506",
+    "way/844903768",
+    "way/844903771"
+  ],
+  "parts": [
+    {
+      "name": "Calvary Temple Main Block",
+      "by": "calvary",
+      "osm": "way/844903211",
+      "ring": [
+        [
+          519.7,
+          882.4
+        ],
+        [
+          548.8,
+          813.0
+        ],
+        [
+          645.1,
+          853.3
+        ],
+        [
+          647.8,
+          856.7
+        ],
+        [
+          620.0,
+          923.1
+        ],
+        [
+          616.0,
+          922.7
+        ]
+      ],
+      "ringWhy": "The map draws the hall 67 to 69 m deep. In all three pictures of December 2026 both long eaves lie about 3 m further out, which the solved cameras show from two sides, and the open height raster of 2023 fills the same wider ground. Length and angle agree with the map.",
+      "height": 11.2,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Annex behind the hall",
+      "by": "calvary",
+      "ring": [
+        [
+          536.6,
+          842.1
+        ],
+        [
+          522.7,
+          836.3
+        ],
+        [
+          507.8,
+          857.6
+        ],
+        [
+          515.9,
+          861.5
+        ],
+        [
+          508.6,
+          877.9
+        ],
+        [
+          511.8,
+          880.1
+        ],
+        [
+          498.5,
+          904.7
+        ],
+        [
+          506.0,
+          909.0
+        ],
+        [
+          519.4,
+          883.2
+        ]
+      ],
+      "ringWhy": "The map has no outline for this building. Its corners were read off the three pictures of December 2026 with solved cameras, good to about 1 m, and the open height raster of 2023 shows one roof on the same ground.",
+      "height": 8.2,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Long building beside the road (toilets on the map)",
+      "by": "calvary",
+      "osm": "way/416973451",
+      "ring": [
+        [
+          616.5,
+          941.5
+        ],
+        [
+          628.4,
+          947.5
+        ],
+        [
+          611.7,
+          983.9
+        ],
+        [
+          598.4,
+          978.9
+        ]
+      ],
+      "ringWhy": "The map draws a strip 4.3 m wide. In the pictures from the south-east and the north-east the white roof over the same length is about 13.5 m wide, and the open height raster of 2023 shows the wide roof too.",
+      "height": 4.6,
+      "roofY": 30.6,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Book Centre shed with the blue roof",
+      "by": "calvary",
+      "osm": "way/416973476",
+      "height": 4.4,
+      "roofY": 32.9,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Round Book Centre",
+      "by": "calvary",
+      "osm": "way/844903210",
+      "height": 5.1,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Calvary Temple Bethlehem Block (Bible college hall and sheds)",
+      "by": "calvary-west",
+      "osm": "way/844903212",
+      "height": 11.4,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Tall shed at the west end",
+      "by": "calvary-west",
+      "ring": [
+        [
+          446.2,
+          846.8
+        ],
+        [
+          424.5,
+          842.1
+        ],
+        [
+          424.3,
+          879.1
+        ],
+        [
+          435.7,
+          882.2
+        ]
+      ],
+      "ringWhy": "The map has no outline for it. Its corners were read off the picture taken from the north-west alone, good to about 2 m, and the open height raster of 2023 shows a roof on the same ground.",
+      "height": 9,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Flat-roofed block west of the yard",
+      "by": "calvary-west",
+      "ring": [
+        [
+          418.5,
+          927.1
+        ],
+        [
+          402.8,
+          923.8
+        ],
+        [
+          406.2,
+          966.9
+        ],
+        [
+          417.9,
+          963.1
+        ]
+      ],
+      "ringWhy": "The map has no outline for it. Its corners were read off the picture taken from the north-west alone, good to about 2 m, and the open height raster of 2023 shows a roof on the same ground.",
+      "height": 7.8,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Calvary Temple Sunday Clinic",
+      "by": "calvary-east",
+      "osm": "way/872925497",
+      "height": 9,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "Hall across the road with bakery, food court and clinic",
+      "by": "calvary-east",
+      "ring": [
+        [
+          688.8,
+          887.2
+        ],
+        [
+          710.1,
+          903.3
+        ],
+        [
+          681.5,
+          1078.0
+        ],
+        [
+          671.5,
+          1076.4
+        ],
+        [
+          673.6,
+          1059.8
+        ],
+        [
+          612.7,
+          1059.7
+        ],
+        [
+          613.2,
+          1049.7
+        ],
+        [
+          631.4,
+          1020.1
+        ],
+        [
+          647.5,
+          985.2
+        ],
+        [
+          667.8,
+          937.2
+        ]
+      ],
+      "ringWhy": "The map has no outline for this building. Its corners were read off the three pictures of December 2026 with solved cameras, good to about 1 m, and the open height raster of 2023 shows one roof on the same ground.",
+      "height": 9,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "name": "School block beside the round garden",
+      "by": "calvary-school",
+      "ring": [
+        [
+          565.9,
+          1012.1
+        ],
+        [
+          561.1,
+          1026.7
+        ],
+        [
+          503.8,
+          1031.2
+        ],
+        [
+          501.7,
+          1013.4
+        ]
+      ],
+      "ringWhy": "The map has no outline for this building. Its corners were read off the three pictures of December 2026 with solved cameras, good to about 1 m, and the open height raster of 2023 shows one roof on the same ground.",
+      "height": 8.2,
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    }
+  ],
+  "facts": [
+    {
+      "what": "How the pictures were measured",
+      "value": "The cameras of the three pictures were solved together on about 35 points seen in two or three of them and tied to the map at the hall and the round book centre. Errors are 1 to 3 pixels, about 0.5 m at the front and 1 to 2 m at the far sheds; scale is good to 2 or 3 per cent.",
+      "evidence": "measured",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Front towards the private road: a white A-shaped gable, tip above the forecourt",
+      "value": 27,
+      "unit": "m",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Tip of the cross above the forecourt",
+      "value": 31.2,
+      "unit": "m",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Dark glass wings folded back beside the gable, in white frames with slate-grey sheets behind",
+      "value": 2,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Leaning white lattice walls with triangular holes, plain band from the upper inner corner to the outer foot, slate-grey sheet at the outer end",
+      "value": 2,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Curved stairs with red carpet: over the full width on the north side, a strip in the middle on the south side",
+      "value": 2,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Dark diamonds on the white tiled planter wall of each side, three more on the short wall beside the balcony",
+      "value": 9,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Rise of one of the five broad steps before the entrance; the steps are visible, their height is not",
+      "value": 0.14,
+      "unit": "m",
+      "evidence": "guess",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Round balcony on two pillars over the entrance, floor above the forecourt",
+      "value": 4.3,
+      "unit": "m",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Small air conditioners along the south edge of the roof",
+      "value": 27,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Small air conditioners along the north edge of the roof",
+      "value": 31,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Hall: one flat ribbed grey roof with white rims at both ends, brown band under the eave, side porch with its own small cross gable",
+      "value": "as built",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Height of the hall above its floor",
+      "value": "8.9 m at the west end. The real forecourt lies about 2.3 m lower. The ground of the game is level there, so the roof rises to 11.2 m at the front instead. The open height raster of 2023 gives 8.5 to 11 m.",
+      "evidence": "estimated",
+      "source": "https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "what": "Paving of the forecourt and court: pale, dark tiles about 0.6 m apart in rows about 1 m apart",
+      "value": "read off the picture from the north-east",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "White kiosks round the garden",
+      "value": 6,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Mast in the garden",
+      "value": 55,
+      "unit": "m",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Rows of solar panels on the college hall",
+      "value": 30,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Pairs of windows per storey on the garden side of the school block, two storeys",
+      "value": 12,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Dark strips across the roof of the tall shed at the west end",
+      "value": 6,
+      "evidence": "counted",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Names",
+      "value": "Main Block, Bethlehem Block, Book Centre, Food Court, Helpdesk, Sunday Clinic",
+      "evidence": "measured",
+      "source": "https://www.openstreetmap.org/way/844903211"
+    },
+    {
+      "what": "Lettering that can be read: CALVARY TEMPLE on the gable, GOD'S OWN TEMPLE on the lawn wall, SHALOM BAKERY & RESTAURANT at the tip of the hall across the road",
+      "value": "plain lettering in the game",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Former front",
+      "value": "An older drone photograph (gpsmycity 64274.jpg) shows a red arch and blue glazing on the south-west side. None of the pictures of December 2026 shows it, so it is no longer modelled.",
+      "evidence": "estimated",
+      "source": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)"
+    },
+    {
+      "what": "Lamps",
+      "value": "A few lamps by the entrance, the ways in and the garden. No night picture is known.",
+      "evidence": "guess"
+    }
+  ],
+  "viewpoints": [
+    {
+      "photo": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)",
+      "ll": "17.48729,78.37001,257.9",
+      "alt": 130,
+      "fov": 29.7
+    },
+    {
+      "photo": "aerial pictures, December 2026 (three views: from the south-east, the north-east and the north-west)",
+      "ll": "17.48918,78.36395,133.2",
+      "alt": 282.5,
+      "fov": 29.7
+    }
+  ],
+  "unknown": [
+    "doors and glazing in the shade under the balcony",
+    "the names on the beam of the north gate",
+    "the name over the door of the school block",
+    "lighting at night",
+    "west end of the hall under the annex roof",
+    "details of the south gate",
+    "what stands behind the lattice walls",
+    "kinds of the plants in the long planters"
+  ]
+}

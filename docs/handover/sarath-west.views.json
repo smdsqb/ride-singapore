@@ -1,0 +1,58 @@
+[
+ {
+  "ll": "17.457518,78.362805,292",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/sw-suncity-south.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.457518,78.362805,292",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/sw-suncity-south-night.png",
+  "hour": 19.6
+ },
+ {
+  "ll": "17.458674,78.362757,315",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 10,
+  "out": "shots/sw-club.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.458440,78.363511,345",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 12,
+  "out": "shots/sw-office.png",
+  "hour": 11
+ },
+ {
+  "ll": "17.458566,78.363605,60",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 12,
+  "out": "shots/sw-block-d.png",
+  "hour": 11
+ },
+ {
+  "ll": "17.458548,78.363803,175",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 3,
+  "out": "shots/sw-lane-under-d.png",
+  "hour": 11
+ },
+ {
+  "ll": "17.456298,78.363793,325",
+  "alt": 9,
+  "fov": 70,
+  "pitch": 6,
+  "out": "shots/sw-flyover.png",
+  "hour": 16
+ }
+]

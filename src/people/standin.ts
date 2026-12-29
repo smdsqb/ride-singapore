@@ -1,0 +1,65 @@
+// Plain people made in code, in exactly the format of docs/research/people-assets.md. Used while the real pack is missing or broken,
+// so that the street is never empty and the whole drawing path is always exercised. Pure data: safe in node.
+import type { PackData, MeshInfo, SkelInfo, ClipInfo } from './pack.ts'
+export type V = [number, number, number]; export type Q = [number, number, number, number]
+const PARENT = [-1, 0, 1, 2, 3, 4, 3, 6, 7, 7, 9, 9, 11, 3, 13, 14, 14, 16, 16, 18, 0, 20, 21, 22, 0, 24, 25, 26, 0, 0, 0, 0]
+const side = (s: number): V[] => [[.03 * s, 1.42, .01], [.17 * s, 1.41, .02], [.21 * s, 1.27, .02], [.27 * s, 1.13, .02], [.30 * s, 1.0, .0], [.33 * s, .88, -.02], [.35 * s, .80, -.03]]
+const leg = (s: number): V[] => [[.095 * s, .93, 0], [.10 * s, .51, 0], [.105 * s, .09, .03], [.105 * s, .02, -.09]]
+const REST: V[] = [[0, .96, 0], [0, 1.06, .01], [0, 1.18, .01], [0, 1.30, .01], [0, 1.47, .02], [0, 1.55, 0], ...side(-1), ...side(1), ...leg(-1), ...leg(1), [0, .9, -.1], [0, .9, .1], [-.12, .9, 0], [.12, .9, 0]]
+export const mul = (a: Q, b: Q): Q => [a[3] * b[0] + a[0] * b[3] + a[1] * b[2] - a[2] * b[1], a[3] * b[1] - a[0] * b[2] + a[1] * b[3] + a[2] * b[0], a[3] * b[2] + a[0] * b[1] - a[1] * b[0] + a[2] * b[3], a[3] * b[3] - a[0] * b[0] - a[1] * b[1] - a[2] * b[2]]
+export const rot = (q: Q, v: V): V => { const [x, y, z, w] = q, tx = 2 * (y * v[2] - z * v[1]), ty = 2 * (z * v[0] - x * v[2]), tz = 2 * (x * v[1] - y * v[0]); return [v[0] + w * tx + y * tz - z * ty, v[1] + w * ty + z * tx - x * tz, v[2] + w * tz + x * ty - y * tx] }
+export const ax = (k: 0 | 1 | 2, deg: number): Q => { const a = deg * Math.PI / 360, q: Q = [0, 0, 0, Math.cos(a)]; q[k] = Math.sin(a); return q }
+export const half = (() => { const f = new Float32Array(1), i = new Int32Array(f.buffer); return (v: number) => { f[0] = v; const x = i[0], s = x >> 16 & 0x8000, m = x >> 12 & 0x7ff, e = x >> 23 & 0xff; if (e < 103) return s; if (e > 142) return s | 0x7c00; if (e < 113) return s | ((m | 0x800) >> (114 - e)) + ((m | 0x800) >> (113 - e) & 1); return (s | (e - 112) << 10 | m >> 1) + (m & 1) } })()
+export type Pose = { r: Record<number, Q>; y?: number }
+const A = (n: number) => n + 7, S = Math.sin, C = Math.cos, T = Math.PI * 2 // left bones; +7 arms, +4 legs give the right ones
+/** x turns swing limbs forward (negative = forward for something hanging down, as the figure faces -z). */
+const gait = (p: number, stride: number, bend: number, arm: number, elbow: number, bob: number): Pose => { const r: Pose['r'] = {}; for (const s of [0, 1]) { const q = p + s * 0.5, th = stride * C(T * q), k = Math.max(0, -S(T * q + 0.44)) ** 1.3 * bend + 5; r[20 + s * 4] = ax(0, th + 2); r[21 + s * 4] = ax(0, -k); r[22 + s * 4] = ax(0, k * 0.35 - th * 0.35); r[7 + s * 7] = mul(ax(2, s ? 7 : -7), ax(0, -arm * C(T * q))); r[9 + s * 7] = ax(0, elbow + arm * 0.3 * Math.max(0, -C(T * q))) } r[1] = ax(1, 5 * C(T * p)); return { r, y: -bob * (0.5 - 0.5 * C(T * 2 * p + Math.PI)) - bob } }
+const stand = (p: number, more: Pose['r'] = {}, y = 0): Pose => ({ r: { 7: ax(2, -8), 14: ax(2, 8), 9: ax(0, 14), 16: ax(0, 14), 2: ax(0, 1.2 * S(T * p)), ...more }, y })
+export const CL: [string, number, number, number, (p: number) => Pose][] = [
+  ['idle', 90, 0, 1, p => stand(p)], ['walk', 32, 1.3, 1, p => gait(p, 24, 58, 20, 14, .018)], ['walk_f', 32, 1.2, 1, p => gait(p, 22, 52, 14, 18, .014)], ['stroll', 38, .9, 1, p => gait(p, 17, 42, 10, 12, .01)], ['jog', 22, 2.5, 1, p => gait(p, 36, 88, 34, 85, .035)], ['run', 19, 3.6, 1, p => gait(p, 46, 105, 48, 95, .04)],
+  ['talk', 100, 0, 1, p => stand(p, { 7: mul(ax(2, -10), ax(0, 28 + 14 * S(T * 2 * p))), 9: ax(0, 62 + 24 * S(T * 3 * p)), 5: ax(0, 5 * S(T * 2 * p)) })], ['phone', 90, 0, 1, p => stand(p, { 14: ax(0, 28), 16: mul(ax(2, -18), ax(0, 88 + 2 * S(T * p))), 5: ax(0, -26), 4: ax(0, -10) })], ['phone_walk', 34, 1.05, 1, p => { const g = gait(p, 19, 46, 9, 12, .012); g.r[14] = ax(0, 28); g.r[16] = mul(ax(2, -18), ax(0, 88)); g.r[5] = ax(0, -26); return g }],
+  ['call', 90, 0, 1, p => stand(p, { 14: mul(ax(2, 24), ax(0, 38)), 16: ax(0, 138) })], ['chai', 110, 0, 1, p => { const u = Math.max(0, S(T * p)) ** 2; return stand(p, { 14: ax(0, 24 + 30 * u), 16: ax(0, 82 + 48 * u), 5: ax(0, 8 * u) }) }], ['serve', 70, 0, 1, p => stand(p, { 7: ax(0, 34 + 12 * S(T * p)), 14: ax(0, 34 - 12 * S(T * p)), 9: ax(0, 60 + 14 * C(T * p)), 16: ax(0, 60 - 14 * C(T * p)), 1: ax(0, -8), 5: ax(0, -18) })],
+  ['guard', 100, 0, 1, p => stand(p, { 7: mul(ax(2, -16), ax(0, -24)), 14: mul(ax(2, 16), ax(0, -24)), 9: mul(ax(2, 34), ax(0, 16)), 16: mul(ax(2, -34), ax(0, 16)) })], ['sit', 90, 0, 1, p => stand(p, { 20: ax(0, 86), 24: ax(0, 86), 21: ax(0, -84), 25: ax(0, -84), 7: ax(0, 30), 14: ax(0, 30), 9: ax(0, 34), 16: ax(0, 34) }, -.46)],
+  ['stop_hand', 34, 1.35, 1, p => { const g = gait(p, 24, 56, 16, 14, .016); g.r[14] = mul(ax(2, 52), ax(0, 52)); g.r[16] = ax(0, 20); return g }], ['jump_back', 22, 0, 0, p => { const u = S(Math.PI * Math.min(1, p * 1.15)); return { r: { 20: ax(0, 26 * u), 24: ax(0, 34 * u), 21: ax(0, -46 * u), 25: ax(0, -34 * u), 7: mul(ax(2, -44 * u - 8), ax(0, 40 * u)), 14: mul(ax(2, 44 * u + 8), ax(0, 40 * u)), 9: ax(0, 14 + 50 * u), 16: ax(0, 14 + 50 * u), 1: ax(0, -10 * u) }, y: .05 * u } }],
+  ['stumble', 33, 0, 0, p => { const u = S(Math.PI * p); return { r: { 1: ax(0, -22 * u), 2: ax(0, -10 * u), 20: ax(0, 30 * u), 21: ax(0, -36 * u), 24: ax(0, -8 * u), 7: mul(ax(2, -36 * u - 8), ax(0, 30 * u)), 14: mul(ax(2, 40 * u + 8), ax(0, 20 * u)), 9: ax(0, 14 + 30 * u), 16: ax(0, 14 + 30 * u) }, y: -.05 * u } }],
+  ['fall', 33, 0, 0, p => lying(Math.min(1, p * 1.25) ** 1.7)], ['down', 60, 0, 1, () => lying(1)], ['getup', 66, 0, 0, p => lying(1 - p ** 1.2, S(Math.PI * p))], ['angry', 70, 0, 1, p => stand(p, { 14: mul(ax(2, 24), ax(0, 64 + 12 * S(T * 3 * p))), 16: ax(0, 54 + 26 * S(T * 3 * p + 1)), 7: mul(ax(2, -20), ax(0, 10)), 9: ax(0, 60), 1: ax(0, -6), 5: ax(1, 8 * S(T * 2 * p)) })],
+  ['wave', 40, 0, 1, p => stand(p, { 14: mul(ax(2, 118), ax(0, 10)), 16: mul(ax(2, 34 + 22 * S(T * 2 * p)), ax(0, 8)) })], ['selfie', 100, 0, 1, p => stand(p, { 14: ax(0, 84 + 2 * S(T * p)), 16: ax(0, 26), 5: ax(0, 7) })], ['sweep', 48, 0, 1, p => stand(p, { 1: ax(0, -26), 2: ax(0, -14), 7: ax(0, 44), 14: mul(ax(1, 22 * S(T * p)), ax(0, 50)), 9: ax(0, 28), 16: ax(0, 28), 5: ax(0, 14) })], ['help', 90, 0, 1, p => stand(p, { 1: ax(0, -34), 2: ax(0, -12), 20: ax(0, 40), 24: ax(0, 30), 21: ax(0, -52), 25: ax(0, -46), 7: ax(0, 62 + 6 * S(T * p)), 14: ax(0, 70 - 6 * S(T * p)), 5: ax(0, -8) }, -.1)],
+]
+function lying(u: number, bend = 0): Pose { return { r: { 0: ax(0, 88 * u), 7: ax(2, -8 - 40 * u), 14: ax(2, 8 + 30 * u), 9: ax(0, 14 + 30 * u + 30 * bend), 16: ax(0, 14 + 20 * u + 30 * bend), 20: ax(0, 14 * u + 70 * bend), 21: ax(0, -24 * u - 80 * bend), 24: ax(0, 4 * u + 40 * bend), 25: ax(0, -8 * u - 60 * bend) }, y: -.82 * u } }
+
+export function standin(): PackData {
+  // --- clips
+  let rows = 0; const clips: ClipInfo[] = CL.map(([name, n, speed, loop]) => { const c = { name, row0: rows, n, speed, loop: !!loop, dur: n / 30 }; rows += n + 1; return c })
+  const anim = new Uint16Array(rows * 64 * 4); let o = 0
+  const foot: number[][] = CL.map(() => [])
+  CL.forEach(([, n, , loop, f], ci) => { for (let k = 0; k <= n; k++) {
+    const p = f(loop ? (k % n) / n : Math.min(k, n - 1) / (n - 1)), g: Q[] = [], pos: V[] = []
+    for (let b = 0; b < 32; b++) { const l = p.r[b] ?? (b === 28 ? p.r[20] : b === 29 ? p.r[24] : undefined) ?? [0, 0, 0, 1] as Q, a = PARENT[b]; if (a < 0) { g[b] = l; pos[b] = [REST[0][0], REST[0][1] + (p.y ?? 0), REST[0][2]] } else { const d: V = [REST[b][0] - REST[a][0], REST[b][1] - REST[a][1], REST[b][2] - REST[a][2]], r = rot(g[a], d); pos[b] = [pos[a][0] + r[0], pos[a][1] + r[1], pos[a][2] + r[2]]; g[b] = mul(g[a], l) }
+      const q = g[b], j = rot(q, REST[b]), t: V = [pos[b][0] - j[0], pos[b][1] - j[1], pos[b][2] - j[2]], d = mul([t[0] / 2, t[1] / 2, t[2] / 2, 0], q); for (const v of [...q, ...d]) anim[o++] = half(v) }
+    foot[ci].push(pos[22][2])
+  } })
+  // the ground speed of a gait is how fast the planted foot moves back
+  CL.forEach(([, n, sp], ci) => { if (!sp) return; clips[ci].speed = (Math.max(...foot[ci]) - Math.min(...foot[ci])) * 60 / n })
+  // --- bodies: tubes round the bones
+  const vert: number[] = [], index: number[] = [], meshes: MeshInfo[] = []; const min: V = [-1, -.1, -1], size: V = [2, 2.2, 2]
+  const body = (fem: boolean, seg: number) => {
+    const v0 = vert.length / 6, i0 = index.length; let n = 0
+    const put = (p: V, nn: V, zone: number, b0: number, b1: number, w: number) => { const u = (k: number) => Math.round(Math.max(0, Math.min(1, (p[k] - min[k]) / size[k])) * 65535), s = (v: number) => Math.round(v * 127) & 255, wb = Math.round(w * 255); vert.push((u(0) | u(1) << 16) >>> 0, (u(2) | (zone | 16) << 16 | 235 << 24) >>> 0, 0x7fff7fff, (s(nn[0]) | s(nn[1]) << 8 | s(nn[2]) << 16) >>> 0, (b0 | b1 << 8) >>> 0, (255 - wb | wb << 8) >>> 0); return n++ }
+    /** rings: centre, radii x and z, zone, bone, second bone, its weight */
+    const tube = (rings: [V, number, number, number, number, number, number][], k = seg) => { let prev: number[] = []; rings.forEach((r, i) => { const cur: number[] = [], a = rings[Math.max(0, i - 1)][0], b = rings[Math.min(rings.length - 1, i + 1)][0], dr = rings[Math.max(0, i - 1)][1] - rings[Math.min(rings.length - 1, i + 1)][1], L = Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) || 1, up = a[1] > b[1] ? -1 : 1; for (let q = 0; q < k; q++) { const t = T * q / k, c = C(t), s = S(t), m = Math.hypot(c / r[1], s / r[2], dr / L / r[1]) || 1; cur.push(put([r[0][0] + c * r[1], r[0][1], r[0][2] + s * r[2]], [c / r[1] / m, up * dr / L / r[1] / m, s / r[2] / m], r[3], r[4], r[5], r[6])) } if (i) for (let q = 0; q < k; q++) { const e = (q + 1) % k; if (up < 0) index.push(prev[q], prev[e], cur[e], prev[q], cur[e], cur[q]); else index.push(prev[q], cur[e], prev[e], prev[q], cur[q], cur[e]) } prev = cur }) }
+    const J = REST, sh = fem ? .9 : 1
+    // trunk from the crotch to the neck; a kurta runs down to the knee
+    const hem: [V, number, number, number, number, number, number][] = fem ? [[[0, .56, 0], .24, .17, 1, 28, 29, .5], [[0, .78, 0], .21, .155, 1, 0, 28, .4]] : [[[0, .84, 0], .165, .115, 1, 0, 0, 0]]
+    tube([...hem, [[0, .96, 0], fem ? .185 : .165, .118, 1, 0, 0, 0], [[0, 1.08, .005], fem ? .148 : .158, .108, 1, 1, 2, .3], [[0, 1.2, .005], .165 * sh, .115, 1, 2, 3, .4], [[0, 1.33, .01], .185 * sh, .118, 1, 3, 3, 0], [[0, 1.42, .015], .15 * sh, .09, 1, 3, 3, 0], [[0, 1.47, .015], .062, .06, 0, 3, 4, .5], [[0, 1.53, .01], .052, .056, 0, 4, 5, .5]], seg + 2)
+    tube([[[0, 1.5, -.005], .05, .06, 0, 5, 5, 0], [[0, 1.54, -.01], .068, .08, 0, 5, 5, 0], [[0, 1.6, -.005], .078, .095, 0, 5, 5, 0], [[0, 1.655, 0], .08, .1, 0, 5, 5, 0], [[0, 1.70, .004], .072, .092, 4, 5, 5, 0], [[0, 1.735, .006], .042, .055, 4, 5, 5, 0], [[0, 1.745, .006], .004, .004, 4, 5, 5, 0]])
+    tube([[[0, fem ? 1.40 : 1.55, .045], .05, .04, 4, 5, 3, fem ? .6 : 0], [[0, 1.60, .03], .086, .082, 4, 5, 5, 0], [[0, 1.68, .02], .086, .092, 4, 5, 5, 0], [[0, 1.74, .015], .05, .06, 4, 5, 5, 0], [[0, 1.753, .012], .004, .004, 4, 5, 5, 0]])
+    for (const s of [0, 1]) { const u = 7 + s * 7, l = 20 + s * 4, P = (a: number, b: number, t: number): V => [J[a][0] + (J[b][0] - J[a][0]) * t, J[a][1] + (J[b][1] - J[a][1]) * t, J[a][2] + (J[b][2] - J[a][2]) * t]
+      tube([[P(u, u + 2, 0), .05, .055, 1, 3, u, .6], [P(u, u + 2, .3), .052, .054, 1, u, u, 0], [P(u, u + 2, .75), .046, .048, 1, u, u + 2, .1], [P(u, u + 2, .95), .04, .043, fem ? 1 : 0, u, u + 2, .5], [P(u + 2, u + 4, .3), .037, .04, 0, u + 2, u + 2, 0], [P(u + 2, u + 4, .95), .026, .03, 0, u + 2, u + 4, .5], [P(u + 4, u + 5, .5), .022, .042, 0, u + 4, u + 4, 0], [P(u + 4, u + 5, 1.6), .014, .026, 0, u + 5, u + 5, 0]], Math.max(4, seg - 2))
+      tube([[P(l, l + 1, -.02), .085, .1, 2, 0, l, .7], [P(l, l + 1, .35), .078, .085, 2, l, l, 0], [P(l, l + 1, .9), .06, .066, 2, l, l + 1, .35], [P(l + 1, l + 2, .1), .057, .064, 2, l + 1, l, .3], [P(l + 1, l + 2, .5), .054, .06, 2, l + 1, l + 1, 0], [P(l + 1, l + 2, .98), .05, .056, 2, l + 1, l + 2, .3]], Math.max(4, seg - 1))
+      tube([[[J[l + 2][0], .0, -.045], .045, .135, 5, l + 2, l + 3, .35], [[J[l + 2][0], .045, -.04], .046, .13, 5, l + 2, l + 3, .35], [[J[l + 2][0], .1, .01], .042, .06, 5, l + 2, l + 2, 0]], Math.max(5, seg)) }
+    return { v0, nv: n, i0, ni: index.length - i0 }
+  }
+  for (const fem of [false, true]) meshes.push({ id: fem ? 'standin_f' : 'standin_m', skel: 0, tags: [fem ? 'f' : 'm'], lods: [body(fem, 12), body(fem, 8), body(fem, 5), body(fem, 3)], bmin: min, bsize: size, height: 1.75, palettes: [], bone: -1 })
+  const skels: SkelInfo[] = [{ name: 'standin', row0: 0, clips, rest: Float32Array.from(REST.flat()), height: 1.75 }]
+  return { bones: 32, verts: Uint32Array.from(vert), index: Uint16Array.from(index), anim, rows, skels, meshes, pieces: [], color: null, normal: null, name: 'standin', palettes: [] }
+}

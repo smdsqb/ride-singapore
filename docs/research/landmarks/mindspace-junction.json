@@ -1,0 +1,507 @@
+{
+ "id": "mindspace-junction",
+ "iouGate": false,
+ "iouGate_reason": "roads, decks and sculptures, no building outline",
+ "osm": [
+  "way/687563141",
+  "way/687564589",
+  "way/687564590",
+  "way/477491164",
+  "way/563788682",
+  "way/122796940",
+  "way/528672535",
+  "way/824563426"
+ ],
+ "parts": [
+  {
+   "name": "rotary",
+   "osm": [
+    "way/687563141",
+    "way/1204613297",
+    "way/1267351393"
+   ],
+   "local": [
+    [
+     -617,
+     -178
+    ]
+   ],
+   "radius": 34,
+   "height": 0,
+   "evidence": "measured",
+   "source": "OSM"
+  },
+  {
+   "name": "flyover",
+   "osm": [
+    "way/687564589",
+    "way/687564590"
+   ],
+   "height": 6.6,
+   "roofY": 42.65,
+   "width": 16.6,
+   "bays": {
+    "piers_over_rotary": 4
+   },
+   "evidence": "measured",
+   "source": "ICESat-2 deck level at x -629; width published"
+  },
+  {
+   "name": "underpass",
+   "osm": [
+    "way/477491164",
+    "way/563788682"
+   ],
+   "height": -5.5,
+   "width": 28.8,
+   "bays": {
+    "lanes": 6,
+    "tubes": 2
+   },
+   "evidence": "measured",
+   "source": "published (The News Minute)"
+  },
+  {
+   "name": "yellow flower",
+   "local": [
+    [
+     -611,
+     -194
+    ]
+   ],
+   "height": 3.9,
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width, +-0.5 m, position +-4 m"
+  },
+  {
+   "name": "brown bear",
+   "local": [
+    [
+     -628,
+     -196
+    ]
+   ],
+   "height": 5.7,
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width, +-0.6 m, position +-4 m"
+  },
+  {
+   "name": "skywalk ring S",
+   "local": [
+    [
+     -391,
+     -246
+    ]
+   ],
+   "radius": 31.5,
+   "width": 3.9,
+   "height": 8.0,
+   "roofY": 36.9,
+   "bays": {
+    "columns": 13,
+    "sails_per_bay": 2,
+    "branches_per_column": 4
+   },
+   "evidence": "measured",
+   "source": "street panorama Jan 2025 (looked at only) with overhead radius; photo 20568 agrees",
+   "bays_note": "columns estimated from one measured gap of 13.5 m"
+  },
+  {
+   "name": "skywalk ring N",
+   "local": [
+    [
+     -281,
+     -430
+    ]
+   ],
+   "radius": 28.7,
+   "width": 3.9,
+   "height": 6.8,
+   "evidence": "measured",
+   "source": "overhead radius with street panorama Jan 2025, +-0.8 m",
+   "roofY": 28.9,
+   "column_angles_seen_deg": [
+    29,
+    95,
+    196,
+    216,
+    237,
+    356
+   ]
+  },
+  {
+   "name": "pylons S circle",
+   "local": [
+    [
+     -391,
+     -246
+    ]
+   ],
+   "height": 18.5,
+   "heights": [
+    18.5,
+    18,
+    17,
+    15
+   ],
+   "bays": {
+    "pylons": 4
+   },
+   "evidence": "measured",
+   "source": "street panorama Jan 2025 (looked at only) with overhead radius; photo 20568 agrees; photo 30932 agrees, +-2 m"
+  },
+  {
+   "name": "feathers N circle",
+   "local": [
+    [
+     -281,
+     -430
+    ]
+   ],
+   "height": 15,
+   "bays": {
+    "all": 6
+   },
+   "evidence": "measured",
+   "source": "street panorama Jan 2025 (looked at only), distance to the map centre of the circle, +-1.5 m; two rear ones lower, not measured",
+   "heights": [
+    15,
+    15,
+    13,
+    13
+   ]
+  },
+  {
+   "name": "pit with water",
+   "osm": "way/122796940",
+   "height": -6,
+   "evidence": "guess",
+   "source": "water measured by Sentinel-2 April and December 2026; depth guessed"
+  }
+ ],
+ "facts": [
+  {
+   "what": "traffic signals",
+   "value": 0,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "photos 2024-2025, panoramas 2026"
+  },
+  {
+   "what": "flyover piers N face",
+   "value": [
+    [
+     -582,
+     -174
+    ],
+    [
+     -602,
+     -183
+    ],
+    [
+     -634,
+     -192
+    ],
+    [
+     -659,
+     -196
+    ]
+   ],
+   "unit": "local m",
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width, +-3 m"
+  },
+  {
+   "what": "flyover steel girder depth",
+   "value": 2.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width"
+  },
+  {
+   "what": "flyover parapet and edge beam",
+   "value": 1.3,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width"
+  },
+  {
+   "what": "flyover clear height over rotary",
+   "value": 4.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width, +-0.7 m"
+  },
+  {
+   "what": "flyover length",
+   "value": 830,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "published (The News Minute)"
+  },
+  {
+   "what": "direction board",
+   "value": [
+    4.6,
+    1.3
+   ],
+   "unit": "m",
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width"
+  },
+  {
+   "what": "underpass fascia height",
+   "value": 1.8,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "solved from two CC BY-SA photos (metro station 2024-08-08, car 2025-01-28), scale from the published 28.8 m underpass width"
+  },
+  {
+   "what": "underpass box length",
+   "value": 83,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "underpass clear height",
+   "value": 5.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "skywalk soffit above road",
+   "value": 8.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "street panorama Jan 2025 (looked at only) with overhead radius; photo 20568 agrees, +-0.7 m"
+  },
+  {
+   "what": "skywalk edge cladding height",
+   "value": 1.9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo 20568, 17.9 deg lens, scale from ring diameter"
+  },
+  {
+   "what": "skywalk railing height",
+   "value": 1.25,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo 20568, 17.9 deg lens, scale from ring diameter"
+  },
+  {
+   "what": "skywalk column gap",
+   "value": 13.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo 20568, 17.9 deg lens, scale from ring diameter, one gap"
+  },
+  {
+   "what": "skywalk trunk diameter",
+   "value": 0.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo 20568, 17.9 deg lens, scale from ring diameter"
+  },
+  {
+   "what": "skywalk branch point, share of height",
+   "value": 0.49,
+   "unit": "ratio",
+   "evidence": "measured",
+   "source": "photos 20568 and 13352"
+  },
+  {
+   "what": "skywalk branch spread",
+   "value": 2.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo 20568, 17.9 deg lens, scale from ring diameter"
+  },
+  {
+   "what": "skywalk shade post spacing",
+   "value": 3.3,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "photo 13352"
+  },
+  {
+   "what": "skywalk walkway width",
+   "value": 3.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "skywalk stairs, escalators, lifts",
+   "value": [
+    6,
+    5,
+    4
+   ],
+   "unit": "count",
+   "evidence": "measured",
+   "source": "published 2022"
+  },
+  {
+   "what": "skywalk route SE leg",
+   "value": [
+    [
+     -365,
+     -197
+    ],
+    [
+     -335,
+     -170
+    ],
+    [
+     -310,
+     -145
+    ],
+    [
+     -303,
+     -130
+    ],
+    [
+     -300,
+     -113
+    ],
+    [
+     -285,
+     -100
+    ],
+    [
+     -270,
+     -103
+    ],
+    [
+     -253,
+     -118
+    ]
+   ],
+   "unit": "local m",
+   "evidence": "measured",
+   "source": "Open Buildings 2023 height raster, +-3 m"
+  },
+  {
+   "what": "skywalk route gate side",
+   "value": [
+    [
+     -636,
+     -390
+    ],
+    [
+     -595,
+     -372
+    ],
+    [
+     -570,
+     -354
+    ],
+    [
+     -545,
+     -355
+    ],
+    [
+     -510,
+     -341
+    ],
+    [
+     -480,
+     -323
+    ],
+    [
+     -432,
+     -290
+    ]
+   ],
+   "unit": "local m",
+   "evidence": "measured",
+   "source": "OSM 1095373406-10 and Open Buildings 2023, +-3 m"
+  },
+  {
+   "what": "water in pit",
+   "value": true,
+   "unit": "bool",
+   "evidence": "measured",
+   "source": "Sentinel-2 near infrared 7 Apr and 13 Dec 2026"
+  }
+ ],
+ "colours": {
+  "yellow_flower": "#d39e0a",
+  "bear_sun": "#a17f70",
+  "bear_shade": "#513b32",
+  "girder_sun": "#8eb0ba",
+  "girder_overcast": "#918a84",
+  "parapet_overcast": "#9c9e9e",
+  "board_blue": "#0868a2",
+  "trench_wall": "#8b8b88",
+  "red_barrier": "#b51823",
+  "blue_sheet_fence": "#8fa4ab",
+  "skywalk_soffit": "#594d44",
+  "skywalk_cladding_shade": "#2f272b",
+  "skywalk_column_sun": "#6a4639",
+  "fins": "#4a5058",
+  "sail_red_shade": "#6e313d",
+  "sail_brown": "#302931",
+  "pylon_shade": "#595f69",
+  "median_trees": "#223303",
+  "lawn": "#495316"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/mindspace-junction/mindspace_madhapur_road_30932.jpg",
+   "ll": "17.440455,78.379156,162",
+   "alt": 1.6,
+   "pitch": 10,
+   "fov": 56.8,
+   "evidence": "estimated",
+   "note": "+-5 m, +-4 deg"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/mindspace_madhapur_road_94522.jpg",
+   "ll": "17.440530,78.379253,96",
+   "alt": 1.6,
+   "pitch": 15.7,
+   "fov": 56.8,
+   "evidence": "estimated",
+   "note": "+-6 m"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/mindspace_madhapur_road_28923.jpg",
+   "ll": "17.440132,78.379780,252.5",
+   "alt": 1.6,
+   "pitch": 4,
+   "fov": 56.8,
+   "evidence": "estimated",
+   "note": "+-8 m"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/hyderabad_motorcycle_traffic.jpg",
+   "ll": "17.439871,78.377419,226.1",
+   "alt": 1.55,
+   "pitch": -5,
+   "fov": 56.8,
+   "evidence": "measured",
+   "note": "solved with the metro photo, +-5 m"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/buildings_in_hitech_city_from_raidurg_metro_station.jpg",
+   "ll": "17.442221,78.377110,180.0",
+   "alt": 10.1,
+   "pitch": 1.7,
+   "fov": 12.7,
+   "evidence": "estimated",
+   "note": "solved, but distance along the station and lens trade off: +-40 m in z; direction good to 0.5 deg"
+  }
+ ],
+ "unknown": [
+  "number and angles of ring columns",
+  "places of most stairs, lifts and escalators",
+  "water level in the pit",
+  "S mouth of the underpass today",
+  "night lighting",
+  "state of flower, bear and mural after Jan 2025"
+ ]
+}

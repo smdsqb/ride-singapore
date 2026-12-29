@@ -1,0 +1,10 @@
+// Ten simulated minutes at mindspace in the evening rush. Run: node --test tests/traffic-soak-mindspace.test.ts (about half a minute)
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { loadGraph, show, soak, worldFile } from './traffic-soak.ts'
+
+test('ten minutes at mindspace: nobody overlaps, sticks or leaves the road', { skip: !worldFile }, () => {
+  const r = soak('mindspace', loadGraph(worldFile!), -616, -170, 600, { hour: 18, seed: 1, dt: 1 / 30 }); show(r)
+  assert.equal(r.overlaps, 0, 'overlaps deeper than 0.3 m for more than 0.5 s'); assert.ok(r.stuckMax < 90, 'stuck ' + r.stuckMax); assert.ok(r.offMax < 2.5, 'off the road by ' + r.offMax)
+  assert.ok(r.kmh > 6 && r.kmh < 32, 'mean speed ' + r.kmh); assert.ok(r.mean > 60, 'vehicles ' + r.mean); assert.ok(r.queueMax < 90, 'queue ' + r.queueMax)
+})

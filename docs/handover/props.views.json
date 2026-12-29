@@ -1,0 +1,72 @@
+[
+ {
+  "ll": "17.4427681,78.3874788,190",
+  "hour": 16.4,
+  "alt": 1.7,
+  "pitch": -3,
+  "out": "shots/props/arch.png"
+ },
+ {
+  "ll": "17.4507137,78.3802575,236",
+  "hour": 10,
+  "alt": 1.7,
+  "pitch": -3,
+  "out": "shots/props/autostand.png"
+ },
+ {
+  "ll": "17.4386739,78.3761006,55",
+  "hour": 16.4,
+  "alt": 1.7,
+  "pitch": -3,
+  "out": "shots/props/greyboard.png"
+ },
+ {
+  "ll": "17.4349841,78.4028062,97",
+  "hour": 16.4,
+  "alt": 1.7,
+  "pitch": -3,
+  "out": "shots/props/policebox.png"
+ },
+ {
+  "ll": "17.4415805,78.3882626,125",
+  "hour": 20,
+  "alt": 1.7,
+  "pitch": -3,
+  "out": "shots/props/metrobox.png"
+ },
+ {
+  "ll": "17.4337531,78.3844123,60",
+  "hour": 16.4,
+  "out": "shots/props/p_kcr.png",
+  "pitch": -4,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.4329398,78.3861070,120",
+  "hour": 16.4,
+  "out": "shots/props/p_inorbit.png",
+  "pitch": -4,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.4459517,78.3824351,20",
+  "hour": 9,
+  "out": "shots/props/p_lane.png",
+  "pitch": -4,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.4454095,78.3828117,200",
+  "hour": 18.2,
+  "out": "shots/props/p_stalls.png",
+  "pitch": -4,
+  "alt": 1.7
+ },
+ {
+  "ll": "17.4337531,78.3844123,60",
+  "hour": 21,
+  "out": "shots/props/p_nightkcr.png",
+  "pitch": -4,
+  "alt": 1.7
+ }
+]

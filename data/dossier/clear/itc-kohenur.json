@@ -1,0 +1,354 @@
+{
+ "id": "itc-kohenur",
+ "why": "slab, podium, canopies, planters, ramp walls, cabins, transformer yard and pool terrace of the landmark stand here; the drives between them are mapped lanes",
+ "source": "src/landmarks/itc-kohenur (podium.ts, forecourt.ts, terrace.ts); aerial view of 2026 looked at only; docs/research/corridor-knowledge.md",
+ "note": "Bismarck palms at the slab and between the drives, dense trees inside the long wall towards the lake: seen in the aerial view and in street frames, places +-3 m, species of the trees are guesses. The garden south-west of the slab keeps the plants of the shared bake.",
+ "props": [
+  [
+   [
+    243,
+    541.5
+   ],
+   [
+    262,
+    554.8
+   ],
+   [
+    276,
+    557
+   ],
+   [
+    287,
+    562.4
+   ],
+   [
+    297,
+    571.5
+   ],
+   [
+    305,
+    583
+   ],
+   [
+    319,
+    594
+   ],
+   [
+    290,
+    623
+   ],
+   [
+    281,
+    640.5
+   ],
+   [
+    243,
+    661
+   ],
+   [
+    229,
+    676
+   ],
+   [
+    219,
+    691.5
+   ],
+   [
+    196.5,
+    719.5
+   ],
+   [
+    188,
+    720
+   ],
+   [
+    179,
+    713
+   ],
+   [
+    168.5,
+    693
+   ],
+   [
+    156.5,
+    707.5
+   ],
+   [
+    144.5,
+    686.5
+   ],
+   [
+    181,
+    642.5
+   ],
+   [
+    229,
+    575.5
+   ],
+   [
+    239.5,
+    559
+   ]
+  ]
+ ],
+ "plants": [
+  [
+   [
+    243,
+    541.5
+   ],
+   [
+    262,
+    554.8
+   ],
+   [
+    276,
+    557
+   ],
+   [
+    287,
+    562.4
+   ],
+   [
+    297,
+    571.5
+   ],
+   [
+    305,
+    583
+   ],
+   [
+    319,
+    594
+   ],
+   [
+    290,
+    623
+   ],
+   [
+    281,
+    640.5
+   ],
+   [
+    243,
+    661
+   ],
+   [
+    229,
+    676
+   ],
+   [
+    219,
+    691.5
+   ],
+   [
+    196.5,
+    719.5
+   ],
+   [
+    188,
+    720
+   ],
+   [
+    179,
+    713
+   ],
+   [
+    168.5,
+    693
+   ],
+   [
+    156.5,
+    707.5
+   ],
+   [
+    144.5,
+    686.5
+   ],
+   [
+    181,
+    642.5
+   ],
+   [
+    229,
+    575.5
+   ],
+   [
+    239.5,
+    559
+   ]
+  ]
+ ],
+ "trees": [
+  {
+   "kind": "bismarck",
+   "x": 268.4,
+   "z": 566.2,
+   "h": 4.6
+  },
+  {
+   "kind": "bismarck",
+   "x": 272,
+   "z": 566.4,
+   "h": 4.6
+  },
+  {
+   "kind": "bismarck",
+   "x": 264.8,
+   "z": 567.6,
+   "h": 4.6
+  },
+  {
+   "kind": "bismarck",
+   "x": 262.2,
+   "z": 564.4,
+   "h": 4.6
+  },
+  {
+   "kind": "bismarck",
+   "x": 278.2,
+   "z": 577.4,
+   "h": 4.2
+  },
+  {
+   "kind": "bismarck",
+   "x": 284.8,
+   "z": 577.2,
+   "h": 4.2
+  },
+  {
+   "kind": "any-dense",
+   "x": 302.2,
+   "z": 602.5,
+   "h": 6.5
+  },
+  {
+   "kind": "any-dense",
+   "x": 308.4,
+   "z": 600.8,
+   "h": 6.5
+  },
+  {
+   "kind": "any-dense",
+   "x": 296.2,
+   "z": 612.4,
+   "h": 6.5
+  },
+  {
+   "kind": "frangipani",
+   "x": 313.5,
+   "z": 596.2,
+   "h": 3.4
+  },
+  {
+   "kind": "frangipani",
+   "x": 299.6,
+   "z": 608,
+   "h": 3.4
+  },
+  {
+   "kind": "raintree",
+   "x": 269.2,
+   "z": 648.4,
+   "h": 8
+  },
+  {
+   "kind": "any-dense",
+   "x": 258,
+   "z": 661.4,
+   "h": 6.2
+  },
+  {
+   "kind": "any-dense",
+   "x": 248.2,
+   "z": 673,
+   "h": 6.2
+  },
+  {
+   "kind": "raintree",
+   "x": 238,
+   "z": 685,
+   "h": 8
+  },
+  {
+   "kind": "any-dense",
+   "x": 225.8,
+   "z": 699.4,
+   "h": 6.2
+  },
+  {
+   "kind": "any-dense",
+   "x": 213.4,
+   "z": 714,
+   "h": 6.2
+  },
+  {
+   "kind": "raintree",
+   "x": 200.6,
+   "z": 729,
+   "h": 8
+  },
+  {
+   "kind": "any-dense",
+   "x": 188.6,
+   "z": 743,
+   "h": 6.2
+  },
+  {
+   "kind": "datepalm",
+   "x": 199.4,
+   "z": 689.6,
+   "h": 5,
+   "lift": 7.25
+  },
+  {
+   "kind": "datepalm",
+   "x": 203,
+   "z": 685.4,
+   "h": 5,
+   "lift": 7.07
+  },
+  {
+   "kind": "datepalm",
+   "x": 210.4,
+   "z": 680,
+   "h": 5,
+   "lift": 6.74
+  },
+  {
+   "kind": "datepalm",
+   "x": 193,
+   "z": 698,
+   "h": 5,
+   "lift": 7.47
+  },
+  {
+   "kind": "any-small",
+   "x": 213.6,
+   "z": 678.4,
+   "h": 3.4,
+   "lift": 6.6
+  },
+  {
+   "kind": "any-small",
+   "x": 187,
+   "z": 706.4,
+   "h": 3.4,
+   "lift": 7.96
+  },
+  {
+   "kind": "any-small",
+   "x": 181.4,
+   "z": 704.6,
+   "h": 3.4,
+   "lift": 7.71
+  },
+  {
+   "kind": "any-small",
+   "x": 236.2,
+   "z": 598.6,
+   "h": 4,
+   "lift": 12.97
+  }
+ ]
+}

@@ -1,0 +1,819 @@
+{
+ "id": "allwyn-x",
+ "osm": [
+  "way/355895054",
+  "way/355895008",
+  "way/355895217",
+  "way/355894829",
+  "way/355895235",
+  "way/355895225",
+  "way/355869827",
+  "way/355894773",
+  "way/355894843",
+  "way/740696767",
+  "way/1597611048",
+  "way/1597611052",
+  "way/1597611049",
+  "way/1597611050",
+  "way/1597611051"
+ ],
+ "viewpoints": [
+  {
+   "name": "the whole crossing from the north-west",
+   "photo": "owner, December 2026, picture 20 (not in the repository)",
+   "lat": 17.495531,
+   "lon": 78.350498,
+   "y": 102.4,
+   "heading": 154.4,
+   "pitch": -20.2,
+   "fov": 30.6
+  },
+  {
+   "name": "south-east corner from NH 65",
+   "photo": "owner, December 2026, picture 21 (not in the repository)",
+   "lat": 17.494873,
+   "lon": 78.35139,
+   "y": 67,
+   "heading": 154.1,
+   "pitch": -20.3,
+   "fov": 30.6
+  },
+  {
+   "name": "south-west side from NH 65",
+   "photo": "owner, December 2026, picture 22 (not in the repository)",
+   "lat": 17.495013,
+   "lon": 78.3512,
+   "y": 74.2,
+   "heading": 199.4,
+   "pitch": -23.2,
+   "fov": 30.6
+  },
+  {
+   "name": "Gachibowli-Miyapur Road from the north-east",
+   "photo": "owner, December 2026, picture 23 (not in the repository)",
+   "lat": 17.494705,
+   "lon": 78.352761,
+   "y": 100.4,
+   "heading": 212.2,
+   "pitch": -23.8,
+   "fov": 30.6
+  },
+  {
+   "name": "NH 65 to the east from the air",
+   "photo": "owner, December 2026, picture 18 (not in the repository)",
+   "lat": 17.493552,
+   "lon": 78.346091,
+   "y": 225.8,
+   "heading": 83.8,
+   "pitch": -20.2,
+   "fov": 30.6
+  },
+  {
+   "name": "slab, hotel and mall from the west",
+   "photo": "owner, December 2026, picture 19 (not in the repository)",
+   "lat": 17.494683,
+   "lon": 78.350669,
+   "y": 127.5,
+   "heading": 107.6,
+   "pitch": -20.6,
+   "fov": 30.6
+  }
+ ],
+ "parts": [
+  {
+   "name": "Bay Window store",
+   "by": "allwyn-x-corner",
+   "osm": "way/355895054",
+   "height": 16.4,
+   "roofY": 29,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Black-fronted shop",
+   "by": "allwyn-x-corner",
+   "ring": [
+    [
+     -1068.5,
+     134.5
+    ],
+    [
+     -1045.2,
+     131
+    ],
+    [
+     -1048.7,
+     112.9
+    ],
+    [
+     -1071.4,
+     115.9
+    ]
+   ],
+   "ringWhy": "Not on the map. Corners solved by crossing sight lines from four pictures (19, 20, 21, 23); the solution of all camera places fits 30 mapped corners to about 1.5 m. Overture has nothing there; the gap between two mapped buildings is as wide as this one.",
+   "height": 6.3,
+   "roofY": 18.9,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Hall under blue sheets",
+   "by": "allwyn-x-corner",
+   "osm": "way/355895008",
+   "height": 7.4,
+   "roofY": 19.9,
+   "floors": 1,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Hall under red tiles",
+   "by": "allwyn-x-corner",
+   "ring": [
+    [
+     -1007.6,
+     105.6
+    ],
+    [
+     -1029.2,
+     109.4
+    ],
+    [
+     -1026.3,
+     124.9
+    ],
+    [
+     -1007.4,
+     121.6
+    ]
+   ],
+   "ringWhy": "Roof ridge and both eaves crossed from pictures 19 and 21, which look at it from opposite sides. The mapped way 355895217 covers its rear half and the kitchen together, two Overture pieces its front.",
+   "height": 6.9,
+   "roofY": 19.3,
+   "floors": 1,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Kitchen behind the red hall",
+   "by": "allwyn-x-corner",
+   "osm": "way/355895217",
+   "ring": [
+    [
+     -1022.9,
+     139.8
+    ],
+    [
+     -1009.3,
+     137.2
+    ],
+    [
+     -1007.7,
+     122.2
+    ],
+    [
+     -1025.6,
+     125.3
+    ]
+   ],
+   "ringWhy": "The mapped outline takes this flat roof and the rear half of the red-roofed hall as one building; pictures 19, 21 and 23 show two roofs with a step between them at z 122 to 125.",
+   "height": 3.8,
+   "roofY": 16.3,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Little tower with a red hipped roof",
+   "by": "allwyn-x-corner",
+   "ring": [
+    [
+     -1022.2,
+     147.2
+    ],
+    [
+     -1018.7,
+     146.6
+    ],
+    [
+     -1019.3,
+     143
+    ],
+    [
+     -1022.8,
+     143.6
+    ]
+   ],
+   "ringWhy": "Not on the map as such: an Overture piece of 34 square metres lies 2 m beside it. Its roof corners are crossed from pictures 21 and 23, taken from north-west and north-east.",
+   "height": 6.9,
+   "roofY": 20,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Pale blue house",
+   "by": "allwyn-x-corner",
+   "osm": "way/355894829",
+   "height": 16.9,
+   "roofY": 29.4,
+   "floors": 5,
+   "bays": 3,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "House behind the store",
+   "by": "allwyn-x-corner",
+   "osm": "way/355895235",
+   "height": 16,
+   "roofY": 28.8,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Shops at the tip",
+   "by": "allwyn-x-corner",
+   "osm": "way/355895225",
+   "height": 6.4,
+   "roofY": 19.3,
+   "floors": 2,
+   "bays": 3,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Dark lean-to at the tip",
+   "by": "allwyn-x-corner",
+   "ring": [
+    [
+     -1111.9,
+     119
+    ],
+    [
+     -1118.4,
+     121.2
+    ],
+    [
+     -1112.3,
+     129.4
+    ],
+    [
+     -1110.5,
+     129
+    ]
+   ],
+   "ringWhy": "Not on the map. Low dark sheet roof with a white rim west of the mapped shops, its three corners crossed from pictures 20 and 21, and about 4 m from the edge of the mapped slip road.",
+   "height": 2.8,
+   "roofY": 16,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Madhura Banquet Halls",
+   "by": "allwyn-x-west",
+   "ring": [
+    [
+     -1200.7,
+     136.6
+    ],
+    [
+     -1224.3,
+     138.3
+    ],
+    [
+     -1223.2,
+     152.6
+    ],
+    [
+     -1214,
+     152
+    ],
+    [
+     -1213.5,
+     158.6
+    ],
+    [
+     -1198.3,
+     157.5
+    ]
+   ],
+   "ringWhy": "Not in OpenStreetMap. Overture 934523371b gives the block; the front line and the depth of the front part are crossed from pictures 17, 20 and 22, up to 1.5 m from the Overture outline.",
+   "height": 22.4,
+   "roofY": 36.6,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "KS clinic building",
+   "by": "allwyn-x-west",
+   "ring": [
+    [
+     -1178,
+     134.9
+    ],
+    [
+     -1190.6,
+     136.3
+    ],
+    [
+     -1188.4,
+     159.5
+    ],
+    [
+     -1187,
+     170.3
+    ],
+    [
+     -1171.4,
+     168.6
+    ],
+    [
+     -1174.8,
+     157.9
+    ]
+   ],
+   "ringWhy": "Not in OpenStreetMap. Overture has it in two pieces (1afae0ce13 and 8102eec535), here one outline; the front is set 0.5 m further out after pictures 17, 20 and 22.",
+   "height": 12.9,
+   "roofY": 27,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Grey clinic building",
+   "by": "allwyn-x-west",
+   "ring": [
+    [
+     -1235.3,
+     148.5
+    ],
+    [
+     -1253.6,
+     146.5
+    ],
+    [
+     -1255.2,
+     159.6
+    ],
+    [
+     -1244.8,
+     160.8
+    ],
+    [
+     -1244.3,
+     156.4
+    ],
+    [
+     -1236.1,
+     155.5
+    ]
+   ],
+   "ringWhy": "Not in OpenStreetMap. The outline is that of the two Overture pieces e65fb4d69d and e98713b570 together; pictures 22 and 20 show them as one building of one height.",
+   "height": 15.6,
+   "roofY": 29.7,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Bank building",
+   "by": "allwyn-x-west",
+   "osm": "way/355869827",
+   "ring": [
+    [
+     -1154,
+     168.3
+    ],
+    [
+     -1138,
+     165.6
+    ],
+    [
+     -1140.7,
+     149.4
+    ],
+    [
+     -1157,
+     152.2
+    ]
+   ],
+   "ringWhy": "Pictures 17, 20 and 22, from three sides, put the north front 6 to 7 m further east than the map does. The Overture pieces 0522daa159 and 793a200439 lie at the east side of the outline used here, where the stair tower stands in the pictures.",
+   "height": 14.9,
+   "roofY": 29,
+   "floors": 5,
+   "bays": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Stair tower of the bank building",
+   "by": "allwyn-x-west",
+   "ring": [
+    [
+     -1138.6,
+     162.4
+    ],
+    [
+     -1132.8,
+     161.4
+    ],
+    [
+     -1133.9,
+     155
+    ],
+    [
+     -1139.7,
+     156
+    ]
+   ],
+   "ringWhy": "Not on the map. Tower beside the bank building in pictures 20, 22 and 23; its place is that of the Overture piece 0522daa159, whose centre lies 2.5 m further east.",
+   "height": 18.4,
+   "roofY": 32.5,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Shed with a blue roof",
+   "by": "allwyn-x-west",
+   "ring": [
+    [
+     -1144.4,
+     147.4
+    ],
+    [
+     -1144.9,
+     143.4
+    ],
+    [
+     -1160.6,
+     146
+    ],
+    [
+     -1160.1,
+     149.9
+    ]
+   ],
+   "ringWhy": "Not on the map. Long low roof between the bank building and the open plot, its four corners crossed from pictures 20 and 22.",
+   "height": 4,
+   "roofY": 18.1,
+   "floors": 1,
+   "bays": 3,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Kiosk beside the clinic",
+   "by": "allwyn-x-west",
+   "ring": [
+    [
+     -1168.4,
+     128.3
+    ],
+    [
+     -1168.6,
+     124.5
+    ],
+    [
+     -1175.4,
+     125.4
+    ],
+    [
+     -1175.5,
+     130
+    ]
+   ],
+   "ringWhy": "Not on the map. Low roof, half blue and half white, between the open plot and the clinic, its corners crossed from pictures 20 and 22.",
+   "height": 2.9,
+   "roofY": 17,
+   "floors": 1,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "White house with wide windows",
+   "by": "allwyn-x-road",
+   "ring": [
+    [
+     -1090.9,
+     210
+    ],
+    [
+     -1103.1,
+     196.8
+    ],
+    [
+     -1119.3,
+     211.4
+    ],
+    [
+     -1107,
+     224.6
+    ]
+   ],
+   "ringWhy": "Not on the map as a house: way 355895097 and the Overture piece 96d380769e are corners of it. Its corners are crossed from pictures 18, 20, 21 and 23; they agree to about 1.5 m.",
+   "height": 16.5,
+   "roofY": 31.2,
+   "floors": 5,
+   "bays": 3,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Concrete frame",
+   "by": "allwyn-x-road",
+   "ring": [
+    [
+     -1046.5,
+     252.5
+    ],
+    [
+     -1069.5,
+     238
+    ],
+    [
+     -1075.7,
+     254.2
+    ],
+    [
+     -1053,
+     269
+    ]
+   ],
+   "ringWhy": "Not in OpenStreetMap. Overture has it in two pieces (3fd27c3b68 and 5c33956d45); pictures 20, 21 and 23 put it about 6 m further west, clear of the road, as one block with a core between two wings.",
+   "height": 15.6,
+   "roofY": 30.7,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Stepped flats (Hema Durga)",
+   "by": "allwyn-x-road",
+   "osm": "way/355894773",
+   "height": 17.3,
+   "roofY": 29.9,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Pink house",
+   "by": "allwyn-x-road",
+   "osm": "way/355894843",
+   "height": 19.2,
+   "roofY": 32.4,
+   "floors": 5,
+   "bays": 2,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "SMR Vinay Metro Mall",
+   "by": "allwyn-x-mall",
+   "osm": "way/740696767",
+   "ring": [
+    [
+     -707,
+     33.2
+    ],
+    [
+     -761.4,
+     45.8
+    ],
+    [
+     -754.5,
+     78.6
+    ],
+    [
+     -698.8,
+     64.5
+    ]
+   ],
+   "ringWhy": "The mapped outline, moved 19.5 m east and 9.6 m south without a turn or a change of size. Pictures 18 and 19 both put the north front on this line, behind a forecourt that is on the mapped outline; and only so does the mall touch its mapped neighbour, way 1597611047, as it does in both pictures. The map leaves a gap of 21 m between them.",
+   "height": 31,
+   "roofY": 43,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "White hotel with the dark glass corner",
+   "by": "allwyn-x-mall",
+   "ring": [
+    [
+     -792,
+     52.2
+    ],
+    [
+     -811.6,
+     56
+    ],
+    [
+     -803.7,
+     86.2
+    ],
+    [
+     -784.1,
+     82.4
+    ]
+   ],
+   "ringWhy": "Not on the map. North-west and south-west corners crossed from pictures 18 and 19, foot and roof edge both visible; the depth of the north side (20 m) is read from one picture only.",
+   "height": 30.4,
+   "roofY": 42.2,
+   "floors": 9,
+   "bays": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "name": "Apartment slab",
+   "by": "allwyn-x-slab",
+   "osm": [
+    "way/1597611048",
+    "way/1597611052",
+    "way/1597611049",
+    "way/1597611050",
+    "way/1597611051"
+   ],
+   "ring": [
+    [
+     -917,
+     99.5
+    ],
+    [
+     -943,
+     99.5
+    ],
+    [
+     -946.8,
+     196.5
+    ],
+    [
+     -920.8,
+     196.5
+    ]
+   ],
+   "ringWhy": "The map has five outlines in a row from z 100.5 to 204.3. Pictures 18 and 19 both show one slab with seven stacks of balconies at a pitch of 13.9 m, whose end walls lie at z 99 and 196 to 197; the north end agrees with the map within 1.5 m.",
+   "height": 44.6,
+   "roofY": 56.3,
+   "floors": 14,
+   "bays": 7,
+   "evidence": {
+    "height": "estimated",
+    "floors": "counted",
+    "bays": "counted"
+   },
+   "source": "aerial pictures, December 2026; 14 storeys also in OpenStreetMap (building:levels)"
+  },
+  {
+   "name": "Canopy of the petrol station",
+   "by": "allwyn-x-slab",
+   "ring": [
+    [
+     -975,
+     99
+    ],
+    [
+     -989,
+     98.4
+    ],
+    [
+     -989.4,
+     124
+    ],
+    [
+     -975.5,
+     124.6
+    ]
+   ],
+   "ringWhy": "Not on the map as a building. Four roof corners crossed from pictures 18 and 19; it spans the southern lane of the mapped loop, as such canopies do.",
+   "height": 5.4,
+   "roofY": 17.3,
+   "evidence": {
+    "height": "estimated"
+   },
+   "source": "aerial pictures, December 2026"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Store front",
+   "value": "Light grey front with one arch, 13.8 m wide and rising to 1.2 m under the parapet, five storeys of dark glass behind it, olive bands at the third and fourth floor; name in white in the head of the arch and on the east wall. A dark panelled tower at the west end stands forward of the front.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Banquet hall front",
+   "value": "East half black glass over pale panels with three upright slots, red band with the name, glass below; west half ribbed red-brown cladding with five small windows and a round red board of 6.4 m.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Slab",
+   "value": "Seven stacks on the side towards the lane, thirteen storeys of flats over a ground floor of 3.5 m, white balcony bands that turn down by turns at the left and at the right end. The commission spoke of eight stacks; both pictures show seven.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "White house",
+   "value": "Every storey of the front towards the road has its own division of windows: three, four, two and three from the top.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Open plot",
+   "value": "Round corner plot behind a fence of blue sheets, about 2.4 m high, from the lane of the bank building to the kiosk.",
+   "evidence": "estimated",
+   "source": "aerial pictures, December 2026"
+  },
+  {
+   "what": "Names",
+   "value": "Readable on the buildings: BAY WINDOW, FURNITURE LIGHTING DECOR, MADHURA BANQUET HALLS. SMR VINAY METRO MALL is the name on the map; the board on the building is there but cannot be read.",
+   "evidence": "counted",
+   "source": "aerial pictures, December 2026; OpenStreetMap way 740696767"
+  },
+  {
+   "what": "Rear sides, pumps, lamps",
+   "value": "Sides that no picture shows are plain walls; the east side of the slab repeats the west side without its upright bands; pumps under the canopy and the lamps are guesses.",
+   "evidence": "guess"
+  }
+ ],
+ "solidAbove": 2.5,
+ "unknown": [
+  "Which shops are in the houses at the tip",
+  "Colours in full sun: the pictures are dark and slightly blue",
+  "Storeys of the mall behind its cladding",
+  "East and south sides of nearly all buildings in the east"
+ ]
+}

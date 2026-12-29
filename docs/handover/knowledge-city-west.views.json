@@ -1,0 +1,19 @@
+[
+{"ll": "17.432788,78.379664,40.2", "alt": 1.7, "pitch": 22, "fov": 65, "hour": 16.4, "out": "shots/kcw/w-argus.png"},
+{"ll": "17.432420,78.380017,40.2", "alt": 1.7, "pitch": 14, "fov": 70, "hour": 16.4, "out": "shots/kcw/w-gate11.png"},
+{"ll": "17.432439,78.380096,58.2", "alt": 1.7, "pitch": 8, "fov": 55, "hour": 16.4, "out": "shots/kcw/w-gate10-garden.png"},
+{"ll": "17.432264,78.380311,80.2", "alt": 1.7, "pitch": 16, "fov": 65, "hour": 16.4, "out": "shots/kcw/w-orwell.png"},
+{"ll": "17.431769,78.380923,20.2", "alt": 1.7, "pitch": 20, "fov": 65, "hour": 16.4, "out": "shots/kcw/w-court.png"},
+{"ll": "17.432847,78.379592,100.2", "alt": 1.7, "pitch": 10, "fov": 60, "hour": 16.4, "out": "shots/kcw/w-along-road.png"},
+{"ll": "17.431273,78.381535,345.2", "alt": 1.7, "pitch": 12, "fov": 60, "hour": 16.4, "out": "shots/kcw/w-back.png"},
+{"ll": "17.432496,78.380084,40.2", "alt": 1.7, "pitch": 2, "fov": 60, "hour": 16.4, "out": "shots/kcw/w-gate11-near.png"},
+{"ll": "17.431856,78.380815,40.2", "alt": 1.7, "pitch": 4, "fov": 50, "hour": 16.4, "out": "shots/kcw/w-terrace.png"},
+{"ll": "17.432264,78.380311,80.2", "alt": 1.7, "pitch": 16, "fov": 65, "hour": 20, "out": "shots/kcw/w-orwell-20h.png"},
+{"ll": "17.432788,78.379664,40.2", "alt": 1.7, "pitch": 22, "fov": 65, "hour": 20, "out": "shots/kcw/w-argus-20h.png"},
+{"ll": "17.432289,78.382266,320", "alt": 1.7, "fov": 65, "pitch": 10, "hour": 16, "out": "shots/kcw/old-13_gate7.png"},
+{"ll": "17.431476,78.381211,325", "alt": 1.7, "fov": 65, "pitch": 10, "hour": 16, "out": "shots/kcw/old-14_gate8.png"},
+{"ll": "17.432432,78.379919,39.6", "alt": 1.7, "fov": 70, "pitch": 10, "hour": 16, "out": "shots/kcw/old-15_argus_gate.png"},
+{"ll": "17.435380,78.382642,220", "alt": 1.7, "fov": 55, "pitch": 5, "hour": 16, "out": "shots/kcw/old-17_gate2.png"},
+{"ll": "17.431675,78.381117,205", "alt": 1.7, "fov": 65, "pitch": 6, "hour": 16, "out": "shots/kcw/old-22_rock.png"},
+{"ll": "17.430590,78.379893,28", "alt": 130, "fov": 60, "pitch": -20, "hour": 13, "out": "shots/kcw/old-21_top.png"}
+]

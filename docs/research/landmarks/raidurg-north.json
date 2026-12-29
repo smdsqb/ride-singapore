@@ -1,0 +1,337 @@
+{
+ "id": "raidurg-north",
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "TCS Deccan Park",
+   "osm": "way/68883415",
+   "height": 32.5,
+   "roofY": 62.3,
+   "evidence": "estimated",
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "Cyber Pearl I",
+   "osm": "way/89914112",
+   "height": 34.7,
+   "roofY": 72.6,
+   "floors": 8,
+   "evidence": "measured",
+   "source": "ICESat-2 laser in public/world/buildings/all.json; storeys and attic after cyberpearl_madhapur_hyderabad.jpg"
+  },
+  {
+   "name": "Cyber Pearl II",
+   "osm": "way/89914725",
+   "height": 31.8,
+   "roofY": 73,
+   "floors": 8,
+   "evidence": "estimated",
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "Cyber Pearl car park",
+   "osm": "way/309855359",
+   "height": 21.6,
+   "roofY": 62,
+   "floors": 5,
+   "evidence": "estimated",
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m; five decks counted"
+  },
+  {
+   "name": "Lemon Tree Premier",
+   "osm": "way/342043941",
+   "height": 47.8,
+   "roofY": 82.2,
+   "floors": 13,
+   "bays": {
+    "south": 11,
+    "east": 9
+   },
+   "evidence": "measured",
+   "source": "ICESat-2 laser; rows and columns counted in picture 19 and lemon_tree_hotel_in_hitec_city.jpg"
+  },
+  {
+   "name": "DivyaSree Trinity",
+   "osm": "way/416924285",
+   "height": 48.0,
+   "roofY": 87.2,
+   "floors": 10,
+   "evidence": {
+    "height": "measured",
+    "floors": "guess"
+   },
+   "source": "ICESat-2 laser for the roof; rows counted in picture 21"
+  },
+  {
+   "name": "DivyaSree Trinity, low block",
+   "osm": "way/357979394",
+   "height": 29.2,
+   "roofY": 69,
+   "floors": 6,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "Mouri Tech / Unitan",
+   "osm": "way/1066029459",
+   "height": 17.1,
+   "roofY": 50.5,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m; street photos for the front"
+  },
+  {
+   "name": "PAGE front",
+   "osm": "way/1066029454",
+   "height": 17.1,
+   "roofY": 58.0,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "PAGE rear",
+   "osm": "way/1066029455",
+   "height": 16.8,
+   "roofY": 58.0,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "green glass, red edge",
+   "osm": "way/1066029457",
+   "height": 16.7,
+   "roofY": 58.0,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "grey fins, tall windows",
+   "osm": "way/1066029456",
+   "height": 12.8,
+   "roofY": 54.0,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "blue roof",
+   "osm": "way/356541019",
+   "height": 12.2,
+   "roofY": 53.0,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "dark glass in a white frame",
+   "osm": "way/356541051",
+   "height": 14.9,
+   "roofY": 55.5,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "blue roof, red stripe",
+   "osm": "way/356541049",
+   "height": 14.1,
+   "roofY": 53.0,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "white slab",
+   "osm": "way/356540988",
+   "height": 22.3,
+   "roofY": 60.0,
+   "floors": 7,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "white roof strips",
+   "osm": "way/356541045",
+   "height": 15.2,
+   "roofY": 54.0,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "white, black windows",
+   "osm": "way/1152313456",
+   "height": 17.6,
+   "roofY": 57.0,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "grey, solar roof",
+   "osm": "way/1152313457",
+   "height": 17.4,
+   "roofY": 56.5,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "LNB Group",
+   "osm": "way/1066029453",
+   "height": 16.2,
+   "roofY": 54.0,
+   "floors": 5,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "white wall, blue tanks",
+   "osm": "way/1066028218",
+   "height": 21.5,
+   "roofY": 57.5,
+   "floors": 6,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "Techno Residency",
+   "osm": "way/356541021",
+   "height": 20.0,
+   "roofY": 55.5,
+   "floors": 6,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "beige house, green shed",
+   "osm": "way/1066029460",
+   "height": 20.4,
+   "roofY": 55.5,
+   "floors": 6,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "name": "Little Italy",
+   "osm": "way/1066029458",
+   "height": 20,
+   "roofY": 55.3,
+   "floors": 4,
+   "evidence": {
+    "height": "estimated",
+    "floors": "guess"
+   },
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m; white canopy roof over the western half after 45, the flat roof beside it is at y 50"
+  }
+ ],
+ "facts": [
+  {
+   "what": "radius of the TCS drum",
+   "value": 50.8,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "circle through the corners of way 68883415, 1.3 m at most off"
+  },
+  {
+   "what": "TCS raised block over the front, roof y",
+   "value": 67.8,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "data/raw/apple/19 and 21 (owner's aerial views), cameras solved, +-3 m"
+  },
+  {
+   "what": "distance between fins",
+   "value": 3.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "visitors' photo, tall and low fins by turns"
+  },
+  {
+   "what": "slots on each edge of the TCS pier",
+   "value": 7,
+   "evidence": "counted",
+   "source": "visitors' photo"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "pearl-road",
+   "photo": "data/raw/photos/towers-hitec/cyberpearl_madhapur_hyderabad.jpg",
+   "ll": "17.445635,78.377144,250",
+   "alt": 1.7,
+   "fov": 60
+  },
+  {
+   "name": "hotel-corner",
+   "photo": "data/raw/photos/towers-hitec/lemon_tree_hotel_in_hitec_city.jpg",
+   "ll": "17.442572,78.377040,315",
+   "alt": 1.7,
+   "fov": 62
+  }
+ ],
+ "unknown": [
+  "court of TCS",
+  "north sides of Cyber Pearl and the hotel",
+  "state of the unfinished frame in December 2026",
+  "red granite building with a curved canopy near the N end of Cyber Pearl I in an old photo",
+  "east and north sides of Trinity",
+  "storeys and rear sides of the small offices (guess)",
+  "use and height of the blue sheds on Mindspace Road, +-6 m",
+  "solar roofs over the TCS car park: height (4.6 m guessed), tilt, posts; plan +-6 m"
+ ]
+}

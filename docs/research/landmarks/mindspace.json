@@ -1,0 +1,642 @@
+{
+ "id": "mindspace",
+ "iouGate": false,
+ "iouGate_reason": "OSM still shows Buildings 1A, 1B, 7 and 8, both pairs gone by 2023; all other blocks should match their OSM outline",
+ "osm": [
+  "way/116078979",
+  "way/116078983",
+  "way/116078985",
+  "way/122449732",
+  "way/122449734",
+  "way/122449736",
+  "way/122449737",
+  "way/122449741",
+  "way/1496345303",
+  "way/292748904",
+  "way/292750667",
+  "way/292755261",
+  "way/297095564",
+  "way/502048933",
+  "way/625040462",
+  "way/625040466",
+  "way/68907576",
+  "way/754163951",
+  "way/89898294",
+  "way/89898297",
+  "way/89898428",
+  "way/89898429"
+ ],
+ "parts": [
+  {
+   "name": "Building 1 (new)",
+   "osm": [
+    "way/122449734",
+    "way/122449736"
+   ],
+   "height": 100,
+   "floors": 21,
+   "bays": {},
+   "evidence": "estimated",
+   "source": "middle of two readings: about 93 m from storeys counted in the REIT picture of March 2026 (6 to 7 open levels, about 14 to 15 glass storeys), about 106 m from the aerial of 21 Aug 2026 after correcting its camera by 5 to 6 px (it reads the Westin 10 m, Building 8 13 m and laser-measured Building 12A 3 to 7 m too high)",
+   "floors_evidence": "estimated",
+   "floors_source": "counted in the REIT picture, +-1; 1.5 M sq ft over 15 office floors gives 9,300 m2 per floor, which fits the 100 x 85 to 95 m outline",
+   "outline_note": "roof about x -225..-125, z -770..-680, estimated; OSM outlines are the demolished 1A and 1B",
+   "outline": false,
+   "roofY": 112,
+   "height_range": [
+    92,
+    108
+   ]
+  },
+  {
+   "name": "Building 2A",
+   "osm": "way/116078983",
+   "height": 35.1,
+   "floors": 11,
+   "bays": {},
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: Open Buildings 2023, calibrated (sd 6.5)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 2B+S+10",
+   "height_note": "md table uses 39 (game value); 11 storeys x 3.5"
+  },
+  {
+   "name": "Building 2B",
+   "osm": "way/116078985",
+   "height": 42,
+   "floors": 10,
+   "bays": {
+    "south_window_rows": 10
+   },
+   "evidence": "estimated",
+   "source": "10 storeys x 4.2; calibrated raster says 54.1 sd 6.5",
+   "floors_evidence": "counted",
+   "floors_source": "street panorama, looked at only Aug 2013; REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): B+G+9"
+  },
+  {
+   "name": "Building 3A",
+   "osm": "way/122449732",
+   "height": 23.3,
+   "floors": 5,
+   "bays": {},
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: Open Buildings 2023, calibrated (sd 4.7)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): B+G+4"
+  },
+  {
+   "name": "Building 3B",
+   "osm": "way/297095564",
+   "height": 31.9,
+   "floors": 7,
+   "bays": {},
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: Open Buildings 2023, calibrated (sd 6.5)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 2B+G+6"
+  },
+  {
+   "name": "Building 4 A and B",
+   "osm": "way/122449737",
+   "height": 40,
+   "floors": 11,
+   "bays": {
+    "ribbon_rows_seen": 6,
+    "colonnade_bays_seen": 9
+   },
+   "evidence": "estimated",
+   "source": "raster 33.3 calibrated, 40.5 raw p97; storeys",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): G+2P+8"
+  },
+  {
+   "name": "Building 5A",
+   "osm": "way/89898294",
+   "height": 20.8,
+   "floors": 4,
+   "bays": {
+    "rows_seen_above_trees": 3
+   },
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: Open Buildings 2023, calibrated (sd 4.7)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): G+3"
+  },
+  {
+   "name": "Building 5B",
+   "osm": "way/89898297",
+   "height": 29.4,
+   "floors": 9,
+   "bays": {},
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: Open Buildings 2023, calibrated (sd 4.7)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): G+3P+5"
+  },
+  {
+   "name": "Building 6",
+   "osm": "way/122449741",
+   "height": 50,
+   "floors": 10,
+   "bays": {
+    "ribbons_seen_min": 5,
+    "portal_storeys": 3
+   },
+   "evidence": "estimated",
+   "source": "one sight line on a map corner (bearing off 4.5 deg): canopy y 77.6; raster 43.3 calibrated",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 3B+G+9",
+   "roofY": 77.6
+  },
+  {
+   "name": "Building 8 (new), west part",
+   "osm": [
+    "way/89898428",
+    "way/89898429"
+   ],
+   "height": 82,
+   "floors": 19,
+   "bays": {
+    "open_parking_decks_min": 5,
+    "open_parking_decks_max": 6
+   },
+   "evidence": "measured",
+   "source": "street panorama, looked at only: triangulated from two panoramas Oct 2026, +-3 m",
+   "floors_evidence": "estimated",
+   "floors_source": "5 to 6 open decks counted, glass storeys estimated",
+   "roofY": 108.7,
+   "sw_wall_local": [
+    [
+     -333,
+     -245
+    ],
+    [
+     -260,
+     -188
+    ]
+   ],
+   "outline": false
+  },
+  {
+   "name": "Building 8 (new), east step",
+   "osm_note": "ways 89898428 and 89898429 are the old Buildings 7 and 8; this step is measured in its own ring (local) only",
+   "height": 86.5,
+   "floors": 21,
+   "bays": {
+    "flying_roof_slabs": 3
+   },
+   "evidence": "measured",
+   "source": "street panorama, looked at only: triangulated from two panoramas Oct 2026, +-3 m; ring: the E 40 % of the outline, from the step in the same panoramas",
+   "floors_evidence": "estimated",
+   "floors_source": "as above",
+   "roofY": 113,
+   "outline": false,
+   "roof": true,
+   "local": [
+    [
+     -232.3,
+     -280.6
+    ],
+    [
+     -287.7,
+     -209.7
+    ],
+    [
+     -260,
+     -188
+    ],
+    [
+     -204.6,
+     -258.9
+    ]
+   ]
+  },
+  {
+   "name": "Building 9",
+   "osm": "way/68907576",
+   "height": 62,
+   "floors": 16,
+   "bays": {},
+   "evidence": "estimated",
+   "source": "one sight line on a map corner (bearing off 3.7 deg): y 80.9; raster 51.4 calibrated, 66 raw p97",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 2B+G+15",
+   "roofY": 80.9
+  },
+  {
+   "name": "Building 10",
+   "osm": "way/116078979",
+   "height": 52.2,
+   "floors": 11,
+   "bays": {
+    "se_window_rows": 8
+   },
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: Open Buildings 2023, calibrated (sd 6.5)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 2B+G+10",
+   "by": "mindspace-south"
+  },
+  {
+   "name": "Building 11",
+   "osm": "way/292748904",
+   "floors": 15,
+   "bays": {},
+   "evidence": "estimated",
+   "source": "photo 31437 scaled by its window rows and the aerial of 21 Aug 2026 (which reads far roofs too high), +-3 m; the 74 m of the raster (sd 11.7) would need storeys of 5 m",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 3B+G+14",
+   "by": "mindspace-south",
+   "roofY": 86,
+   "height_note": "roofY is the world height y; decided 2026-12-24 on the evidence of the mindspace-south builder"
+  },
+  {
+   "name": "Building 12A",
+   "osm": "way/625040462",
+   "height": 58.4,
+   "floors": 15,
+   "bays": {
+    "south_ribbon_rows_left": 11,
+    "south_ribbon_rows_right": 7
+   },
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: ICESat-2 laser 2019-11-12, crown 62.6",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 3B+G+14",
+   "by": "mindspace-south"
+  },
+  {
+   "name": "Building 12B",
+   "osm": "way/625040466",
+   "floors": 15,
+   "bays": {},
+   "evidence": "measured",
+   "source": "ICESat-2 track 2019-11-12_706, raw: 23 photons of low confidence in one 1 m bin at y 84.6 and 5 at the crown, y 89, the same two levels as its twin 12A; replaces 51.4 m from the raster (sd 6.5)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 2B+G+14",
+   "by": "mindspace-south",
+   "roofY": 84.6,
+   "height_note": "roofY is the world height y; decided 2026-12-24 on the evidence of the mindspace-south builder"
+  },
+  {
+   "name": "Building 12C",
+   "osm": "way/502048933",
+   "height": 59,
+   "roofY": 79.9,
+   "floors": 14,
+   "bays": {
+    "west_wall_rows": 13
+   },
+   "evidence": "estimated",
+   "source": "owner's picture 07 (docs/research/apple-views.md, facts only), camera solved on mapped corners: set to the laser heights of 12B and 12D beside it (both read 3 % too low in the same picture) the main parapet of 12C stands at y 79.5 and its storeys are 3.9 m; model 79.9, +-2 m",
+   "height_note": "roofY is the world height y; decided 2026-12-25 on the evidence of the mindspace-south builder. The 54 m entered before was a blend (sd 5.3) of a raster calibrated down to 50 and of 14 levels; the raw rasters say 58.5 to 64 and 56, and 54 m would leave storeys of 3.45 m against 4.1 and 4.36 m in 12B and 12D. Against it: photo 40385 alone gives 74.5 to 79.5 for the W tower (83.7 in the model), depending on the lens angle",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 3B+G+13 + terrace",
+   "by": "mindspace-south"
+  },
+  {
+   "name": "Building 12C, hall on the roof",
+   "roof": true,
+   "local": [
+    [
+     228.3,
+     64.7
+    ],
+    [
+     269.5,
+     77.1
+    ],
+    [
+     276.9,
+     52.6
+    ],
+    [
+     235.7,
+     40.2
+    ]
+   ],
+   "height": 64.6,
+   "roofY": 85.5,
+   "evidence": "estimated",
+   "source": "owner's picture 07 (facts only) with the same solved camera: beige hall with dark openings under a grey metal roof, about 43 x 26 m and 6 m high, on the deck behind the S parapet; outline +-2 m, height +-1.5 m",
+   "by": "mindspace-south"
+  },
+  {
+   "name": "Building 12D",
+   "osm": "way/754163951",
+   "floors": 15,
+   "bays": {
+    "corner_balcony_slabs": 11
+   },
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: ICESat-2 laser 2021-03-09, main roof 652.22 m above sea level (59 photons), crown 69.9 above its lowest ground",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): 3B+G+1P+13 + terrace",
+   "bays_note": "slabs +-1",
+   "by": "mindspace-south",
+   "roofY": 92.2,
+   "height_note": "roofY is the world height y; decided 2026-12-24 on the evidence of the mindspace-south builder"
+  },
+  {
+   "name": "Building 14",
+   "osm": "way/292750667",
+   "floors": 11,
+   "bays": {
+    "small_window_rows": 8
+   },
+   "evidence": "measured",
+   "source": "photo 65773 solved on three mapped corners, +-1.5 m, crown y 61.5; replaces 42.2 m from the raster (sd 6.5)",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): G+2P+8",
+   "by": "mindspace-south",
+   "roofY": 57,
+   "height_note": "roofY is the world height y; decided 2026-12-24 on the evidence of the mindspace-south builder"
+  },
+  {
+   "name": "Building 20",
+   "osm": "way/292755261",
+   "height": 52.9,
+   "floors": 12,
+   "bays": {},
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json: ICESat-2 laser 2019-11-12, crown 57.1",
+   "floors_evidence": "measured",
+   "floors_source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt): G+4.5P+7",
+   "by": "mindspace-south"
+  },
+  {
+   "name": "Building 22 (Westin Hyderabad HITEC City)",
+   "osm": null,
+   "local": [
+    [
+     -106,
+     47.5
+    ],
+    [
+     -43,
+     73
+    ],
+    [
+     -64,
+     100.5
+    ],
+    [
+     -107.5,
+     50.7
+    ]
+   ],
+   "floors": 9,
+   "bays": {},
+   "evidence": "estimated",
+   "source": "photos 96961 and 65773: roof y 52.5, about 25 m high, outline +-2 m; replaces the raster outline of g-75_72",
+   "floors_evidence": "estimated",
+   "by": "mindspace-south",
+   "roofY": 52.5,
+   "height_note": "roofY is the world height y; decided 2026-12-24 on the evidence of the mindspace-south builder"
+  },
+  {
+   "name": "Main gate portal",
+   "osm": null,
+   "local": [
+    [
+     -557,
+     -357
+    ],
+    [
+     -546,
+     -357
+    ],
+    [
+     -546,
+     -320
+    ],
+    [
+     -557,
+     -320
+    ]
+   ],
+   "height": 9.0,
+   "roofY": 40.1,
+   "bays": {
+    "openings": 2,
+    "piers": 3
+   },
+   "evidence": "measured",
+   "source": "Open Buildings 2023 height raster outline, OSM gate nodes, two street panoramas (looked at only) solved together, +-1.5 m"
+  },
+  {
+   "name": "Pearl Club",
+   "osm": "way/1496345303",
+   "height": null,
+   "floors": null,
+   "bays": {},
+   "evidence": "estimated",
+   "source": "plot outline OSM; the building's own outline is in no map: laid out in the plot by proportions, +-4 m, from the owner's pictures 17 and 18 and the drawings on thepearlclub.in (looked at only). Storeys by eye: prow and court three over a tall ground floor, W wall two at the N end, none at the circle"
+  }
+ ],
+ "facts": [
+  {
+   "what": "campus area",
+   "value": 97.2,
+   "unit": "acres",
+   "evidence": "measured",
+   "source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt)"
+  },
+  {
+   "what": "campus leasable area",
+   "value": 13.8,
+   "unit": "M sq ft",
+   "evidence": "measured",
+   "source": "REIT results 31 March 2026"
+  },
+  {
+   "what": "inner road right of way",
+   "value": 36,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "REIT valuation report 2023, Annexure 3 (data/raw/research/mindspace_reit_valuation_2023.txt)"
+  },
+  {
+   "what": "gate portal length",
+   "value": 36.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Open Buildings 2023 height raster outline, OSM gate nodes, two street panoramas (looked at only) solved together, +-1.5 m"
+  },
+  {
+   "what": "gate portal top above road",
+   "value": 9.0,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Open Buildings 2023 height raster outline, OSM gate nodes, two street panoramas (looked at only) solved together, +-1.5 m"
+  },
+  {
+   "what": "gate clear height",
+   "value": 6.0,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "Open Buildings 2023 height raster outline, OSM gate nodes, two street panoramas (looked at only) solved together, +-1.5 m"
+  },
+  {
+   "what": "gate depth",
+   "value": 11,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "Open Buildings 2023 height raster outline, OSM gate nodes, two street panoramas (looked at only) solved together, +-1.5 m"
+  },
+  {
+   "what": "Building 8 SW wall length",
+   "value": 93,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "street panorama, looked at only: two panoramas"
+  },
+  {
+   "what": "Building 8 SW wall faces",
+   "value": 218,
+   "unit": "deg",
+   "evidence": "measured",
+   "source": "street panorama, looked at only: two panoramas"
+  },
+  {
+   "what": "Building 8 parking podium top",
+   "value": 50,
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "street panorama, looked at only"
+  },
+  {
+   "what": "Building 8 open terrace",
+   "value": [
+    71,
+    74
+   ],
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "street panorama, looked at only"
+  },
+  {
+   "what": "old Buildings 7 and 8 imploded",
+   "value": "2023-09-23",
+   "unit": "date",
+   "evidence": "measured",
+   "source": "press, cited in docs/research/buildings.md"
+  },
+  {
+   "what": "Mindspace Social gables",
+   "value": 5,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "photo 30932"
+  },
+  {
+   "what": "wires between bollard pairs",
+   "value": 4,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "photo 30932"
+  },
+  {
+   "what": "Building 18 pit centre",
+   "value": [
+    -565,
+    -274
+   ],
+   "unit": "local m",
+   "evidence": "estimated",
+   "source": "overhead view, looked at only"
+  },
+  {
+   "what": "Building 12D sign fin, top to bottom",
+   "value": [
+    "tanla",
+    "(not legible)",
+    "IBM",
+    "Model N",
+    "keyloop",
+    "LTIMindtree",
+    "vitech",
+    "thryve",
+    "Carrier",
+    "Schneider Electric",
+    "wipro"
+   ],
+   "unit": "text",
+   "evidence": "counted",
+   "source": "photo 73354"
+  }
+ ],
+ "colours": {
+  "ribbon_glass_sun": "#586c87",
+  "ribbon_glass_shade": "#17375c",
+  "curtain_wall_12D": "#3c608e",
+  "white_band_shade": "#bdcde5",
+  "beige_tower": "#d7cac1",
+  "silver_panel_sun": "#adb5c8",
+  "silver_panel_shade": "#93a0b2",
+  "dark_grey_tower_eye": "#4a5160",
+  "glass_new_8_and_1_eye": "#a9bccb",
+  "parking_slab_8_eye": "#d9d5cc",
+  "westin22_render_eye": "#a39a8c",
+  "gate_outside_eye": "#5b5a56",
+  "gate_timber_eye": "#7a5638"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/towers-raidurg/Mindspace_Madhapur_road_40385.jpg",
+   "ll": "17.437098,78.384749,60.9",
+   "alt": 1.6,
+   "pitch": 19.1,
+   "fov": 56.8,
+   "evidence": "measured",
+   "note": "Building 12C from SW; solved on 3 map corners, residual 0.7 deg"
+  },
+  {
+   "photo": "data/raw/photos/towers-raidurg/Mindspace_Madhapur_road_65773.jpg",
+   "ll": "17.437732,78.382593,150.8",
+   "alt": 1.6,
+   "pitch": 13.2,
+   "fov": 56.8,
+   "evidence": "measured",
+   "note": "Building 14 NW corner, Building 22 at the right edge; solved on 3 map corners, residual 0.1 deg"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/mindspace_madhapur_road_30932.jpg",
+   "ll": "17.440455,78.379156,162",
+   "alt": 1.6,
+   "pitch": 10,
+   "fov": 56.8,
+   "evidence": "estimated",
+   "note": "S circle, four pylons, Mindspace Social; position +-5 m, heading +-4 deg"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/mindspace_madhapur_road_94522.jpg",
+   "ll": "17.440530,78.379253,96",
+   "alt": 1.6,
+   "pitch": 15.7,
+   "fov": 56.8,
+   "evidence": "estimated",
+   "note": "under the ring looking E at Building 8, then a bare frame; +-6 m"
+  },
+  {
+   "photo": "data/raw/photos/mindspace-junction/mindspace_madhapur_road_28923.jpg",
+   "ll": "17.440132,78.379780,252.5",
+   "alt": 1.6,
+   "pitch": 4,
+   "fov": 56.8,
+   "evidence": "estimated",
+   "note": "Social Rocks, ring from the SE; +-8 m"
+  }
+ ],
+ "unknown": [
+  "height and storeys of new Buildings 1 and 8 as published",
+  "NE, NW and SE walls of Building 8",
+  "Building 1 except its SW view",
+  "fronts of 3B, 5B, 12B, 21",
+  "N sides of 9, 10, 12A, 12B, 12C",
+  "tenant signs of 2026 on 2 to 6 and 10",
+  "night lighting",
+  "exact outline of Building 22 and the Building 18 pit",
+  "camera of photo 32581"
+ ]
+}

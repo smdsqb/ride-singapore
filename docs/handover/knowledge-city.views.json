@@ -1,0 +1,163 @@
+[
+{
+"ll": "17.4357,78.382439,126",
+"alt": 2.1,
+"pitch": -4,
+"fov": 60,
+"extra": "",
+"hour": 16.4,
+"out": "shots/tp/u-start.png"
+},
+{
+"ll": "17.4357,78.382439,126",
+"alt": 2.1,
+"pitch": -4,
+"fov": 60,
+"extra": "",
+"hour": 20,
+"out": "shots/tp/u-start20.png"
+},
+{
+"ll": "17.434624,78.383617,290.1",
+"alt": 1.4,
+"pitch": 4,
+"fov": 66,
+"hour": 16.4,
+"out": "shots/tp/u-157.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.434624,78.383617,290.1",
+"alt": 1.4,
+"pitch": 4,
+"fov": 66,
+"hour": 20,
+"out": "shots/tp/u-157n.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.434510,78.383754,310.6",
+"alt": 1.35,
+"pitch": 5,
+"fov": 72,
+"hour": 16.4,
+"out": "shots/tp/u-156.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.434857,78.383036,273.5",
+"alt": 1.6,
+"pitch": 0,
+"fov": 62,
+"hour": 16.4,
+"out": "shots/tp/u-corner2.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.434563,78.383551,265.8",
+"alt": 1.6,
+"pitch": 0,
+"fov": 62,
+"hour": 16.4,
+"out": "shots/tp/u-bed.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.434691,78.383537,330.8",
+"alt": 1.6,
+"pitch": -12,
+"fov": 62,
+"hour": 16.4,
+"out": "shots/tp/u-wall.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.434700,78.383472,282.4",
+"alt": 1.6,
+"pitch": 8,
+"fov": 62,
+"hour": 16.4,
+"out": "shots/tp/u-tree.png",
+"extra": "skip=traffic"
+},
+{
+"ll": "17.435732,78.382405,97.0",
+"alt": 1.6,
+"pitch": 2,
+"fov": 64,
+"hour": 16.4,
+"out": "shots/tp/u-bay.png",
+"extra": "skip=traffic"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.434639,78.383942,75",
+"out": "shots/tp/h-dc-west.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.434223,78.384845,315",
+"out": "shots/tp/h-dc-south.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.434368,78.384111,345",
+"out": "shots/tp/h-dc-front.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.433753,78.383188,250",
+"out": "shots/tp/h-jpm-lane.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.433121,78.382812,335",
+"out": "shots/tp/h-jpm-end.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.432940,78.382718,280",
+"out": "shots/tp/h-elixir.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.434458,78.382718,225",
+"out": "shots/tp/h-court-n.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.433681,78.382171,40",
+"out": "shots/tp/h-court-s.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.432217,78.382605,0",
+"alt": 190,
+"pitch": -38,
+"out": "shots/tp/h-air-court.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.432217,78.385825,325",
+"alt": 170,
+"pitch": -28,
+"out": "shots/tp/h-air-dc.png"
+},
+{
+"fov": 60,
+"extra": "",
+"ll": "17.434368,78.384111,345",
+"hour": 20,
+"out": "shots/tp/h-dc-night.png"
+}
+]

@@ -1,0 +1,31 @@
+{
+ "topic": "landmarks",
+ "items": [
+  {
+   "title": "Noto Sans Telugu",
+   "author": "The Noto Project Authors (https://github.com/notofonts/telugu)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosanstelugu",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "a few words traced into rows of small boxes; the font file itself is not shipped",
+   "usedIn": [
+        "src/landmarks/shilpakala/telugu.ts",
+    "src/landmarks/knowledge-city/words.ts",
+    "src/landmarks/westin/telugu.ts"
+   ],
+   "where": "small boards at Sattva Knowledge City; three lines on the entrance board of the Westin, as filled outlines"
+  },
+  {
+   "title": "Noto Sans Devanagari",
+   "author": "The Noto Project Authors (https://github.com/notofonts/devanagari)",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosansdevanagari",
+   "licence": "SIL Open Font License 1.1",
+   "licenceUrl": "https://openfontlicense.org/open-font-license-official-text/",
+   "changes": "a few words traced into rows of small boxes; the font file itself is not shipped",
+   "usedIn": [
+    "src/landmarks/knowledge-city/words.ts"
+   ],
+   "where": "small boards at Sattva Knowledge City"
+  }
+ ]
+}

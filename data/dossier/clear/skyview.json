@@ -1,0 +1,62 @@
+{
+ "id": "skyview",
+ "why": "the podium of the two towers stands here 4 to 6 m over the ground: nothing scattered may grow or stand through it",
+ "source": "src/landmarks/skyview/site.ts rim(), one metre wider",
+ "props": [
+  [
+   [
+    -850.4,
+    526.6
+   ],
+   [
+    -827.1,
+    681.9
+   ],
+   [
+    -828.5,
+    697.3
+   ],
+   [
+    -805.0,
+    867.7
+   ],
+   [
+    -722.3,
+    856.2
+   ],
+   [
+    -771.3,
+    514.7
+   ]
+  ]
+ ],
+ "plants": [
+  [
+   [
+    -850.4,
+    526.6
+   ],
+   [
+    -827.1,
+    681.9
+   ],
+   [
+    -828.5,
+    697.3
+   ],
+   [
+    -805.0,
+    867.7
+   ],
+   [
+    -722.3,
+    856.2
+   ],
+   [
+    -771.3,
+    514.7
+   ]
+  ]
+ ],
+ "trees": []
+}

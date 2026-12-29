@@ -1,0 +1,28 @@
+import type { Mesher } from '../../core/mesh'
+import { letters } from '../../build/letters'
+import { onSide, word, type Name } from './boards'
+import { NAMES } from './names'
+import { bx, LOOK, p3, pipe, q4, wq } from './shape'
+import type { Spec } from './spec'
+import { pierAt } from './under'
+/** The small things on the piers and on the platforms. Photos: synchrony_raidurg_..._25971 (pipe down the pier, stencil, feeder box), 72999 and 29584 (cables and stains on the heads), durgam_cheruvu_metro (hanging name board). */
+const R = (x: number) => { const y = Math.sin(x * 127.1) * 43758.5; return y - Math.floor(y) }
+/** Rain pipe with clamps down the road side of every pier, a black cable beside it, the stencil on the other side, pale stains under the ledges where pigeons sit. guess: which side has which, and the place of each stain. */
+export const pierSmall = (S: Spec) => (m: Mesher) => pierAt(S).forEach((s, i) => { const k = i % 2 ? -1 : 1, g = S.f.low(s, 0), q = s + 0.62
+  m.look({ col: 0x8f9392, rough: 0.55, age: 0.6 }); pipe(m, k, [[q, 2.14, -10.0], [q, 2.14, -10.72], [q, 1.09, -11.25], [q, 1.09, g + 0.25]], 0.075, 6); m.look(LOOK.steelDark); for (let h = g + 1.4; h < -11.6; h += 2.9) bx(m, k, q - 0.11, q + 0.11, 1.0, 1.18, h, h + 0.05, 'i')
+  m.look(LOOK.black); pipe(m, k, [[q + 0.24, 2.12, -9.95], [q + 0.24, 2.12, -10.75], [q + 0.24, 1.04, -11.28], [q + 0.2, 1.04, (g - 11) / 2], [q + 0.26, 1.04, g + 0.9]], 0.018, 4)
+  m.look({ col: 0x43352f, rough: 0.95, age: 0.3 }); onSide(m, -k, s, 1.004, g, () => { letters(m, 'STICK NO BILLS', 0, 1.62, 0, 0.17, 0, 0.15) })
+  m.look({ col: 0xaaa89d, rough: 1, age: 0.3 }); for (let j = 0; j < 9; j++) { const r = R(i * 13 + j), l = 0.07 + R(i * 7 + j * 3) ** 2 * 0.36, w = 0.014 + R(j * 5 + i) * 0.03, a = s + (r - 0.5) * (j % 3 ? 2.6 : 1.3), v = j % 3 ? 2.056 : 2.756, h = j % 3 ? -10.2 : -10.02, e = j % 2 ? 1 : -1; if (Math.abs(a - q) < 0.3 && e === k) continue; q4(m, e, p3(a - w * 0.55, v, h - l), p3(a + w * 0.7, v, h - l), p3(a + w, v, h), p3(a - w, v, h)) } })
+/** Painted notice on both long sides of a room in the median. */
+export const noBills = (S: Spec, s: number, v: number) => (m: Mesher) => { const g = S.f.low(s, 0); m.look({ col: 0xc9c6ba, rough: 0.95, age: 0.4 }); for (const k of [1, -1]) onSide(m, k, s, v, g, () => { letters(m, 'STICK NO BILLS', 0, 2.05, 0, 0.42, 0, 0.16) }) }
+/** Cable ladder with black cables under the ribs, along the whole box, and the feeder box in the median. guess: side and height of the ladder. */
+export const cables = (S: Spec) => (m: Mesher) => { const H = S.f.L / 2, E = Math.min(S.ribTo ?? H, H) - 0.5, v = 6.05, h = -8.72; m.look(LOOK.trim); bx(m, 1, -H + 0.5, E, v - 0.2, v - 0.17, h, h + 0.09, ''); bx(m, 1, -H + 0.5, E, v + 0.17, v + 0.2, h, h + 0.09, ''); for (let s = -H + 0.8; s < E; s += 1.45) bx(m, 1, s - 0.02, s + 0.02, v - 0.17, v + 0.17, h, h + 0.025, 'io')
+  m.look(LOOK.black); for (const [d, r] of [[-0.09, 0.035], [0, 0.028], [0.08, 0.04]] as const) pipe(m, 1, [[-H + 0.45, v + d, h + 0.06], [0, v + d, h + 0.055], [E, v + d, h + 0.06]], r, 4); m.look(LOOK.steelDark); for (let s = -H + 0.8; s < E; s += 5.8) for (const d of [-0.185, 0.185]) m.bar(p3(s, v + d, h), p3(s, v + d, -8.2), 0.012, 0.012, 3) }
+/** Grey switch cabinet on a low base, in the median at s. */
+export const feeder = (s: number) => (S: Spec) => (m: Mesher) => { const g = S.f.low(s, 0); m.look(LOOK.concrete); bx(m, 1, s - 0.6, s + 0.6, -0.35, 0.35, g - 0.3, g + 0.25, 'b'); m.look({ col: 0x9da2a3, rough: 0.55, metal: 0.2, age: 0.6 }); bx(m, 1, s - 0.55, s + 0.55, -0.3, 0.3, g + 0.25, g + 1.4, 'b'); bx(m, 1, s - 0.6, s + 0.6, -0.36, 0.36, g + 1.4, g + 1.46, ''); m.look(LOOK.rim); for (const k of [1, -1]) { wq(m, k, s - 0.008, s + 0.008, g + 0.3, g + 1.36, 0.305, 1e9); wq(m, k, s + 0.06, s + 0.09, g + 0.75, g + 0.95, 0.315, 1e9) } }
+/** White lit name board under the eave of each platform, facing the track: badge at the left, four scripts round a blue bar. */
+export const hungName = (L: readonly [Name, Name, Name, Name], em = 0.19) => (S: Spec) => (m: Mesher) => { const s = (S.hall[0] + S.hall[1]) / 2 - 9; for (const k of [1, -1]) { m.look({ col: 0xe9e6dd, glow: 0.45, rough: 0.5, age: 0.15 }); bx(m, k, s - 1.75, s + 1.75, 9.02, 9.2, 2.42, 3.04); m.look(LOOK.steel); for (const d of [-0.95, 0.95]) bx(m, k, s + d - 0.03, s + d + 0.03, 9.08, 9.14, 3.04, 3.4, 'tb')
+  m.push().move(k * 9.015, 2.42, -s).turn(k > 0 ? 90 : 270); m.look({ col: 0x2d3350, rough: 0.45, age: 0 }); word(m, NAMES[L[0]], -0.06, 0.37, 0, em, 0.004, 'front', true); word(m, NAMES[L[1]], -0.06, 0.13, 0, em, 0.004, 'front', true); word(m, NAMES[L[2]], 0.13, 0.37, 0, em, 0.004, 'front'); word(m, NAMES[L[3]], 0.13, 0.14, 0, em * 0.85, 0.004, 'front')
+  m.look({ col: 0x2456b0, rough: 0.45, age: 0 }); m.quad([0.01, 0.1, 0.004], [0.06, 0.1, 0.004], [0.06, 0.53, 0.004], [0.01, 0.53, 0.004]); m.look({ col: 0x23335c, rough: 0.4, age: 0 }); const C = Array.from({ length: 21 }, (_, i) => { const t = i / 20 * Math.PI * 2; return [Math.cos(t), Math.sin(t)] }), x = -1.45, y = 0.31; for (let i = 0; i < 20; i++) { const [a, b] = [C[i], C[i + 1]]; m.quad([x + a[0] * 0.14, y + a[1] * 0.14, 0.004], [x + a[0] * 0.2, y + a[1] * 0.2, 0.004], [x + b[0] * 0.2, y + b[1] * 0.2, 0.004], [x + b[0] * 0.14, y + b[1] * 0.14, 0.004]) }
+  for (const [t, col] of [[100, 0xc23a34], [220, 0x2f6fb8], [340, 0x3a9a4c]] as const) { m.look({ col, rough: 0.4, age: 0 }); const c = Math.cos(t * Math.PI / 180), n = Math.sin(t * Math.PI / 180); m.quad([x - n * 0.012, y + c * 0.012, 0.005], [x + n * 0.012, y - c * 0.012, 0.005], [x + c * 0.13 + n * 0.012, y + n * 0.13 - c * 0.012, 0.005], [x + c * 0.13 - n * 0.012, y + n * 0.13 + c * 0.012, 0.005]) }
+  m.pop() } }

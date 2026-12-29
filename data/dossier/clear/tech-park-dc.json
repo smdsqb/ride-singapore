@@ -1,0 +1,94 @@
+{
+ "id": "tech-park-dc",
+ "why": "The open map has nothing on this plot, so stalls, poles, boards and bushes would be scattered over forecourt and yard of the data centre",
+ "source": "docs/research/landmarks/tech-park-dc.md; tree places read from aerial pictures 01 and 07, about 1.5 m; guess: kinds and heights",
+ "props": [
+  [
+   [
+    78.5,
+    358.1
+   ],
+   [
+    175.2,
+    434.1
+   ],
+   [
+    196.2,
+    401.7
+   ],
+   [
+    219.0,
+    375.1
+   ],
+   [
+    125.8,
+    297.9
+   ]
+  ]
+ ],
+ "keepProps": [
+  "street_lamp"
+ ],
+ "plants": [
+  [
+   [
+    78.5,
+    358.1
+   ],
+   [
+    175.2,
+    434.1
+   ],
+   [
+    196.2,
+    401.7
+   ],
+   [
+    219.0,
+    375.1
+   ],
+   [
+    125.8,
+    297.9
+   ]
+  ]
+ ],
+ "trees": [
+  {
+   "kind": "neem",
+   "x": 128.2,
+   "z": 396.0,
+   "h": 9.5
+  },
+  {
+   "kind": "neem",
+   "x": 124.4,
+   "z": 394.3,
+   "h": 8
+  },
+  {
+   "kind": "pongamia",
+   "x": 100.3,
+   "z": 374.8,
+   "h": 4.8
+  },
+  {
+   "kind": "pongamia",
+   "x": 102.9,
+   "z": 377.1,
+   "h": 4.2
+  },
+  {
+   "kind": "pongamia",
+   "x": 89.1,
+   "z": 367.3,
+   "h": 5.5
+  },
+  {
+   "kind": "pongamia",
+   "x": 85.3,
+   "z": 363.9,
+   "h": 6
+  }
+ ]
+}

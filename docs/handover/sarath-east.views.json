@@ -1,0 +1,66 @@
+[
+ {
+  "ll": "17.456090,78.364640,80",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 6,
+  "out": "shots/sarath-east-row-south.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.456343,78.364678,45",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/sarath-east-row-long.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.456777,78.365177,68",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 14,
+  "out": "shots/sarath-east-barbeque.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.457337,78.365262,95",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/sarath-east-white-row.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.456126,78.365695,60",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 24,
+  "out": "shots/sarath-east-towers.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.456388,78.366288,40",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 20,
+  "out": "shots/sarath-east-court.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.457608,78.366505,65",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 24,
+  "out": "shots/sarath-east-trendset.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.456343,78.364678,45",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/sarath-east-row-night.png",
+  "hour": 19.6
+ }
+]

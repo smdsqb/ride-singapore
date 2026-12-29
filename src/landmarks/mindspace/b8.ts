@@ -1,0 +1,47 @@
+// New Building 8 (handover early 2027): open parking decks, a pale glass volume, an open terrace in its west third, a second glass box that hangs over it, and
+// two set-back storeys between flying slabs over the east 40 %. Levels and the SW wall: triangulated (+-3 m); storeys and the other walls: estimated or guessed.
+import { TEX } from '../../core/texindex'
+import { block, COL, crane, curtain, decks, each, face, growBy, hoarding, on, plant, roof, shelf, sides, slab, span, spot, tower, type P } from './kit'
+import { B8, G, type Draw } from './site'
+const Y = { road: 26.5, ground: 31.5, pod: 50, terr: 71, box: 74.2, east: 104.5, top: 108.7, crown: 113 }, [N, W, S, E] = B8, SW = 92.6, SLOT = 0.6
+const cut = (t: number): [P, P] => { const a: P = [W[0] + (S[0] - W[0]) * t, W[1] + (S[1] - W[1]) * t], b: P = [N[0] + (E[0] - N[0]) * t, N[1] + (E[1] - N[1]) * t]; return [a, b] }
+const glass = { tint: COL.pale, mirror: 0.85, lit: 0.12, joints: 1, bay: 1.5, spandrel: 0.24 } // guess: mostly empty at night, not handed over
+/** Block walls behind the open ground storey, the columns that carry the decks, and the core that comes down to the ground at the E corner. */
+export const WALL8 = growBy(B8, () => -3.5), CORE8 = ((L: number) => block(spot(S, E, L - 8.4, 0.5), spot(S, E, L + 0.4, 0.5), 9))(Math.hypot(E[0] - S[0], E[1] - S[1]))
+export const POSTS8: readonly P[] = sides(B8).flatMap(s => { const c = Math.round(s.L / 8.4); return Array.from({ length: c + 1 }, (_, i) => spot(s.A, s.B, 1 + (s.L - 2) * i / c, -0.75)) })
+export const b8: Draw = (m, ctx, near) => {
+  const g = G(ctx), [wa, wb] = cut(SLOT - 0.02), [ea, eb] = cut(SLOT + 0.02), west: P[] = [N, W, wa, wb], east: P[] = [eb, ea, S, E], dark = { col: 0x23282d, rough: 0.8, age: 0 }
+  // Ground storey: bare concrete columns, block walls behind, down into the slope.
+  m.look({ tex: near ? TEX.concrete : 0, col: 0xb5b0a6, rough: 0.9, age: 0.5 }); each(m, WALL8, s => { let lo = Y.road; for (let i = 0; i <= 6; i++) lo = Math.min(lo, g(s.A[0] + (s.B[0] - s.A[0]) * i / 6, s.A[1] + (s.B[1] - s.A[1]) * i / 6)); face(m, 0, s.L, lo - 1.5, Y.ground, 0) })
+  if (near) { m.look({ tex: TEX.plaster_clean, col: COL.deck, rough: 0.85 }); for (const s of sides(B8)) { const c = Math.round(s.L / 8.4); for (let i = 0; i <= c; i++) { const p = spot(s.A, s.B, 1 + (s.L - 2) * i / c, -0.75), y = g(p[0], p[1]); m.push().move(p[0], y - 1, p[1]).turn(218 - 90 * s.i + 90).box(0, 0, 0, 0.8, Y.ground - y + 1, 0.8, 'bt').pop() } } }
+  decks(m, near, B8, Y.ground, 5, { fh: (Y.pod - Y.ground) / 5, beam: 1.2, col: 0xe3e0d8, every: 8.4, deep: 7, lights: false, seed: 8, tex: TEX.plaster_clean }) // counted: 5 (or 6) open decks
+  m.look({ col: 0xd9d9d4, rough: 0.6 }).cap(B8, Y.pod, false)
+  // Lower glass volume, five storeys, the slot between its west and east part, and the terrace storey.
+  const n1 = 5, f1 = (Y.terr - Y.pod) / n1, n2 = 8, f2 = (Y.top - Y.box) / n2, n3 = 7, f3 = (Y.east - Y.box) / n3
+  each(m, west, s => { if (s.i !== 2) curtain(m, near, s, Y.pod, n1, f1, { ...glass, seed: 81 }) }); each(m, east, s => { if (s.i) { curtain(m, near, s, Y.pod, n1, f1, { ...glass, seed: 82 }); curtain(m, near, s, Y.terr, 1, Y.box - Y.terr, { ...glass, seed: 83 }) } else { m.look(dark); face(m, 0, s.L, Y.pod, Y.east) } })
+  m.look(dark); each(m, west, s => { if (s.i === 2) face(m, 0, s.L, Y.pod, Y.top) }) // the slot itself: its back wall is the next line
+  { const [a, b] = [spot(wa, ea, 0, -2.4), spot(wa, ea, SW * 0.04, -2.4)], [c, d] = [spot(eb, wb, 0, -2.4), spot(eb, wb, SW * 0.04, -2.4)]; for (const [p, q] of [[a, b], [c, d]] as const) { m.glass(0x5f7380, 0.6, 0.2, 84, { joints: 3 }).quad([p[0], Y.pod, p[1]], [q[0], Y.pod, q[1]], [q[0], Y.east, q[1]], [p[0], Y.east, p[1]], 0, 0, 2, 13) } }
+  // Open terrace in the west part: floor, dark glass 4 m back, round columns.
+  m.look({ tex: near ? TEX.ceramic_tile : 0, col: 0xc9c6bd, rough: 0.8 }).cap(west, Y.terr); each(m, west, s => { if (s.i === 2) return; const I = span(s, -4.2); m.glass(0x46545d, 0.5, 0.15, 85, { joints: 2, spandrel: 0.1 }); face(m, I[0], I[1], Y.terr, Y.box, -4.2, 0, 0, Math.round(s.L / 1.5), 1); if (!near) return; m.look({ col: 0xe6e6e1, rough: 0.6 }); const c = Math.round(s.L / 8.4); for (let i = 0; i <= c; i++) m.bar([1.2 + (s.L - 2.4) * i / c, Y.terr, -1.1], [1.2 + (s.L - 2.4) * i / c, Y.box, -1.1], 0.38, 0.38, 10); m.look({ col: 0xaeb6ba, rough: 0.4, metal: 0.5 }).box(s.L / 2, Y.terr + 1.05, -0.2, s.L, 0.06, 0.06); m.glass(0xb9cbc8, 0.3, 0, 86, { rooms: 5, spandrel: 0 }); face(m, 0, s.L, Y.terr, Y.terr + 1.05, -0.2, 0, 0, Math.round(s.L / 1.5), 1) })
+  // Upper boxes with two-storey square holes in the glass.
+  const holed = (s: { L: number; t0: number; t1: number; A: P; B: P; face: number; i: number }, y0: number, n: number, fh: number, seed: number, holes: readonly (readonly [number, number])[]) => { // holes: left edge in metres, lower storey
+    const w = 7.5, xs = [0, ...holes.flatMap(h => [h[0], h[0] + w]), s.L]; if (!near || !holes.length) { curtain(m, near, s, y0, n, fh, { ...glass, seed }); if (holes.length) { m.look(dark); for (const h of holes) face(m, h[0], h[0] + w, y0 + h[1] * fh, y0 + (h[1] + 2) * fh, 0.05) } return }
+    for (let i = 0; i + 1 < xs.length; i++) { const h = i % 2 ? holes[(i - 1) / 2] : null, a = xs[i], b = xs[i + 1], u = Math.round(a / 1.5), v = u + Math.round((b - a) / 1.5), pane = (k0: number, k1: number) => { if (k1 > k0) { m.glass(glass.tint, glass.mirror, glass.lit, seed, { joints: 1, spandrel: glass.spandrel }); face(m, a, b, y0 + k0 * fh, y0 + k1 * fh, 0, u, k0, v, k1) } }
+      if (!h) { pane(0, n); continue } pane(0, h[1]); pane(h[1] + 2, n); const lo = y0 + h[1] * fh, hi = lo + 2 * fh, D = 4; m.glass(0x53636d, 0.5, 0.3, seed + 1, { joints: 2 }); face(m, a, b, lo, hi, -D, 0, 0, 5, 2)
+      m.look({ col: 0xe4e4df, rough: 0.6, age: 0.2 }); m.quad([a, lo, 0], [a, lo, -D], [a, hi, -D], [a, hi, 0]).quad([b, lo, -D], [b, lo, 0], [b, hi, 0], [b, hi, -D]); shelf(m, [a, b], [a, b], lo, 0, -D, true); shelf(m, [a, b], [a, b], hi, 0, -D, false); m.look({ col: 0xc4cacd, rough: 0.4, metal: 0.5 }).box((a + b) / 2, lo + 1.05, -0.12, b - a, 0.07, 0.07) }
+  }
+  m.look({ col: 0xe9e9e5, rough: 0.55, age: 0.15 }).cap(west, Y.box, false); each(m, west, s => { if (s.i !== 2) holed(s, Y.box, n2, f2, 87, s.i === 1 ? [[16.5, 3], [37.5, 5]] : s.i ? [[22.5, 2]] : [[42, 3]]) }) // guess: where the cut-outs sit, how many
+  each(m, east, s => { if (s.i) holed(s, Y.box, n3, f3, 88, s.i === 1 ? [[13.5, 2]] : s.i === 2 ? [[22.5, 3]] : [[12, 2]]) })
+  if (near) { m.look({ col: 0xeceeed, rough: 0.5 }); for (const y of [Y.pod, Y.terr, Y.box]) each(m, y === Y.box ? west : B8, s => { if (y !== Y.box || s.i !== 2) face(m, 0, s.L, y - 0.35, y + 0.12, 0.06) }) }
+  roof(m, near, west, Y.top)
+  // East step: two set-back storeys between three thick white slabs. estimated: slabs at 104.5, 108.7 and 113, which keeps the measured step and gives full storeys.
+  const inn = growBy(east, () => -2.2), fly = growBy(east, s => s.i === 1 || s.i === 2 ? 1.2 : 0); for (const [i, y] of [Y.east, Y.top, Y.crown].entries()) slab(m, i === 2 ? fly : growBy(fly, () => -0.2), y - 0.9, 0.9, 0xeff0ee, 0xe4e4e0); each(m, inn, s => { for (const y of [Y.east, Y.top]) { m.glass(0x6b7f8c, 0.65, 0.15, 89, { joints: 2, spandrel: 0.05 }); face(m, 0, s.L, y, y + 3.35, 0, 0, 0, Math.round(s.L / 1.5), 1) } })
+  const [px, pz] = [(west[0][0] + west[2][0]) / 2, (west[0][1] + west[2][1]) / 2]; plant(m, near, px, pz, 128, 26, 12, Y.top - (near ? 1.1 : 0), 4.4, 8)
+  // SE wall: dark slot at 58 % and the pale full-height core at the E corner (aerial of 21 Aug 2026).
+  on(m, S, E, L => { m.glass(0x2c3a45, 0.6, 0.15, 98, { joints: 3 }); face(m, L * 0.58, L * 0.58 + 3, Y.pod, Y.east - 0.9, 0.09, 0, 0, 2, 13) }); { tower(m, near, CORE8, 13, Y.ground, 18, Y.crown + 2.4, { fh: 4.4, col: 0xd9cfb9, tex: TEX.concrete, win: { 0: [4.4] }, w: 1.2, h: 1.8, seed: 99, age: 0.3 }) }
+  // Site: yellow tower crane at the E corner (aerial, Aug 2026; it stood by the W corner in 2025), white sheets along the footpath. guess: the crane is still up in December 2026, as in October.
+  const c = spot(E, N, 6, 5.5); crane(m, near, c[0], c[1], g(c[0], c[1]), 128, 96, 55, 0xd8b23a)
+  // White sheets, then 15 m of yellow ones with a white head and teal net hung over the scaffold, as photos 13352 and 20568 show them beside totem 7. guess: that this stretch still looks so a year later.
+  hoarding(m, near, [spot(N, W, 40, 6.5), spot(N, W, 88, 6.5), spot(W, S, -4, 9), spot(W, S, 37, 9)], g, 3); hoarding(m, near, [spot(W, S, 37, 9), spot(W, S, 52, 9)], g, 2.4, 0xd9a514); hoarding(m, near, [spot(W, S, 52, 9), spot(W, S, 90, 9)], g, 3)
+  if (near) { hoarding(m, near, [spot(W, S, 37, 8.95), spot(W, S, 52, 8.95)], g, 3.1); m.look({ tex: TEX.tarpaulin, col: 0x2a9d8f, rough: 0.85, age: 0.4 }); for (let k = 0; k < 14; k++) { const a = 44 + k * 1.3, q = (t: number, o: number) => spot(W, S, t, o), A = q(a, 9.35 + (k & 1) * 0.35), B = q(a + 1.3, 9.35 + (k + 1 & 1) * 0.35), C = q(a + 1.3, 9.9 + (k + 1 & 1) * 0.5), E = q(a, 9.9 + (k & 1) * 0.5), y = (p: readonly number[]) => g(p[0], p[1]), h = (i: number) => 2.7 + Math.sin(i * 1.9) * 0.45; m.quad([A[0], y(A) + h(k), A[1]], [B[0], y(B) + h(k + 1), B[1]], [C[0], y(C) + 0.03, C[1]], [E[0], y(E) + 0.03, E[1]]).quad([B[0], y(B) + h(k + 1), B[1]], [A[0], y(A) + h(k), A[1]], [E[0], y(E) + 0.03, E[1]], [C[0], y(C) + 0.03, C[1]]) } }
+}

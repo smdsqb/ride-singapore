@@ -1,0 +1,90 @@
+[
+ {
+  "ll": "17.425169,78.378810,232",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 5,
+  "hour": 16,
+  "out": "shots/orion/gate.png"
+ },
+ {
+  "ll": "17.425169,78.378810,232",
+  "alt": 1.7,
+  "fov": 70,
+  "pitch": 5,
+  "hour": 19.6,
+  "out": "shots/orion/gate-night.png"
+ },
+ {
+  "ll": "17.425485,78.378650,241",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 32,
+  "hour": 16,
+  "out": "shots/orion/tower4.png"
+ },
+ {
+  "ll": "17.424853,78.378292,188",
+  "alt": 1.7,
+  "fov": 80,
+  "pitch": 30,
+  "hour": 10,
+  "out": "shots/orion/tower3.png"
+ },
+ {
+  "ll": "17.423488,78.379121,282",
+  "alt": 1.7,
+  "fov": 85,
+  "pitch": 32,
+  "hour": 10,
+  "out": "shots/orion/curved.png"
+ },
+ {
+  "ll": "17.422928,78.378744,275",
+  "alt": 1.7,
+  "fov": 80,
+  "pitch": 36,
+  "hour": 10,
+  "out": "shots/orion/s-and-p.png"
+ },
+ {
+  "ll": "17.423967,78.380336,227",
+  "alt": 1.7,
+  "fov": 75,
+  "pitch": 12,
+  "hour": 10,
+  "out": "shots/orion/g-square.png"
+ },
+ {
+  "ll": "17.425259,78.376080,216",
+  "alt": 8,
+  "fov": 75,
+  "pitch": 8,
+  "hour": 16,
+  "out": "shots/orion/cement.png"
+ },
+ {
+  "ll": "17.421283,78.376504,287",
+  "alt": 45,
+  "fov": 70,
+  "pitch": 0,
+  "hour": 16,
+  "out": "shots/orion/block6.png"
+ },
+ {
+  "ll": "17.425115,78.383847,256",
+  "alt": 265,
+  "fov": 31,
+  "pitch": -23,
+  "hour": 10,
+  "out": "shots/orion/far-east.png"
+ },
+ {
+  "ll": "17.425115,78.383847,256",
+  "alt": 120,
+  "fov": 31,
+  "pitch": -8,
+  "hour": 19.6,
+  "out": "shots/orion/far-night.png"
+ }
+]

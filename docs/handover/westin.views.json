@@ -1,0 +1,84 @@
+[
+ {
+  "out": "shots/westin/entry.png",
+  "ll": "17.441917,78.380985,97",
+  "pitch": 7,
+  "hour": 16
+ },
+ {
+  "out": "shots/westin/board.png",
+  "ll": "17.441940,78.381136,80",
+  "pitch": 6,
+  "hour": 10
+ },
+ {
+  "out": "shots/westin/n-circle.png",
+  "ll": "17.441949,78.380317,82",
+  "pitch": 9,
+  "hour": 16
+ },
+ {
+  "out": "shots/westin/porch.png",
+  "ll": "17.442007,78.381588,12",
+  "pitch": 12,
+  "hour": 16
+ },
+ {
+  "out": "shots/westin/under-porch.png",
+  "ll": "17.442117,78.381465,95",
+  "pitch": 8,
+  "hour": 16
+ },
+ {
+  "out": "shots/westin/s-road.png",
+  "ll": "17.441736,78.381870,318",
+  "pitch": 18,
+  "hour": 9.5
+ },
+ {
+  "out": "shots/westin/n-gate.png",
+  "ll": "17.441777,78.382171,300",
+  "pitch": 14,
+  "hour": 9.5
+ },
+ {
+  "out": "shots/westin/east-wall.png",
+  "ll": "17.442084,78.382454,262",
+  "pitch": 6,
+  "hour": 10
+ },
+ {
+  "out": "shots/westin/b21.png",
+  "ll": "17.443422,78.381211,150",
+  "pitch": 14,
+  "hour": 16
+ },
+ {
+  "out": "shots/westin/garden-lane.png",
+  "ll": "17.442392,78.381399,318",
+  "pitch": 2,
+  "hour": 16
+ },
+ {
+  "out": "shots/westin/night-entry.png",
+  "ll": "17.441917,78.380985,97",
+  "pitch": 9,
+  "hour": 19.6
+ },
+ {
+  "out": "shots/westin/kv5.png",
+  "ll": "17.442002,78.380261,63",
+  "alt": 1.4,
+  "pitch": -1.4,
+  "fov": 37.4,
+  "hour": 10,
+  "compare": "data/raw/photos/westin/kv_2081426_5.jpg"
+ },
+ {
+  "out": "shots/westin/garden-air.png",
+  "ll": "17.442175,78.380910,38",
+  "alt": 30,
+  "pitch": -38,
+  "hour": 15
+ }
+]

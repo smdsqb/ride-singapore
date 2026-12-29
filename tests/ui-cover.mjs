@@ -1,0 +1,31 @@
+#!/usr/bin/env node
+// One browser, under 180 s, nine views: the opening's progress without the world (main.ts is replaced by a few lines that write what it writes), then the ride by day, with
+// the sky behind the display, narrow, and as a phone upright and across. node tools/heavy.mjs gpu -- node tests/ui-cover.mjs [cover] [--gl 1]
+import { mkdirSync } from 'node:fs'
+import { BASE, open } from '../tools/browser.mjs'
+mkdirSync('shots/ui', { recursive: true }); const gl = process.argv.includes('--gl') ? '&gl=1' : '', tag = gl ? 'look-gl-' : 'look-'; let bad = 0; const ok = (t, v, x = '') => { console.log(v ? 'ok  ' : 'FAIL', t, x); if (!v) bad++ }
+const { b, p } = await open({})
+const errs = []; p.on('pageerror', e => errs.push(String(e)))
+try {
+  await p.route(/\/src\/core\/main\.ts/, r => r.fulfill({ contentType: 'text/javascript', body: `const T = document.getElementById('cover-text'), wait = ms => new Promise(d => setTimeout(d, ms)); window.log = []
+    const look = () => log.push([+document.getElementById('cover-pct').textContent.slice(0, -1), T.textContent]), say = async (n, w) => { T.textContent = 'Loading ' + n + '% (' + w + ')'; await wait(120); look() }
+    for (const [n, w] of [[5, 'sky'], [20, 'traffic'], [25, 'streets'], [31, 'light and materials'], [43, 'light and materials'], [81, 'light and materials'], [84, 'first pictures'], [99, 'first pictures']]) { await say(n, w); if (n === 43) { document.documentElement.dataset.half = 1; await wait(900) } }
+    document.getElementById('cover').classList.add('gone'); await wait(300); look(); document.documentElement.dataset.done = 1` }))
+  await p.goto(BASE, { waitUntil: 'domcontentloaded' }); await p.waitForFunction(() => document.documentElement.dataset.half); await p.waitForTimeout(400); await p.screenshot({ path: 'shots/ui/cover-second-phase.png' })
+  await p.waitForFunction(() => document.documentElement.dataset.done); const log = await p.evaluate(() => window.log), n = log.map(l => l[0]); console.log(JSON.stringify(log))
+  ok('the bar shows the number the game writes', [5, 20, 25, 31, 43, 81, 84, 99, 100].every((v, i) => n[i] === v), n.join(' ')); ok('the bar never runs back', n.every((v, i) => !i || v >= n[i - 1])); ok('with words of its own', log.map(l => l[1]).join('|') === 'Opening the sky|Letting the traffic in|Filling in the streets|Painting the city|Painting the city|Painting the city|Nearly there|Nearly there|Nearly there', [...new Set(log.map(l => l[1]))].join(', '))
+  const before = p.workers().length; await p.waitForTimeout(6200); ok('the map worker has ended by itself', before === 1 && p.workers().length === 0, `${before} then ${p.workers().length}`); ok('no error on the page', !errs.length, errs.join(' | '))
+  if (process.argv[2] !== 'cover') { // a page of its own: the replaced main.ts must not come out of the cache
+    const c = await b.newContext({ viewport: { width: 1512, height: 893 }, deviceScaleFactor: 1 }), p = await c.newPage(), at = Date.now(), ev = (f, a) => p.evaluate(f, a), wait = ms => p.waitForTimeout(ms), secs = () => ((Date.now() - at) / 1000).toFixed(0) + ' s', shot = n => p.screenshot({ path: `shots/ui/${tag}${n}.png` })
+    p.on('pageerror', e => console.log('page error:', String(e).slice(0, 300))); p.on('console', m => { if (m.type() === 'error') console.log('page log:', m.text().slice(0, 200)) })
+    await p.goto(`${BASE}?ll=17.4357,78.382439,126&q=2&auto=0&cap=60&hour=12${gl}`, { waitUntil: 'domcontentloaded' }); await p.waitForFunction(() => document.documentElement.dataset.ready, null, { timeout: 110000 }); console.log('     ready after', secs(), await ev(() => window.__hyd.engine.backend)); await wait(1200)
+    /** is every part of the display on the screen and clear of the others? */
+    const clear = () => ev(() => { const r = [...document.querySelectorAll('.clock, .where > .street, .area, .speed, .mini, .hint.on, .tap, .pedal, .moment.on')].filter(e => { const q = e.getBoundingClientRect(); for (let n = e; n && n !== document.body; n = n.parentElement) if (+getComputedStyle(n).opacity < .5) return false; return q.width && q.height }).map(e => [e.className || e.tagName, e.getBoundingClientRect(), e]), out = []; for (const [n, q] of r) if (q.left < 0 || q.top < 0 || q.right > innerWidth + 1 || q.bottom > innerHeight + 1) out.push(n + ' off the screen'); for (let i = 0; i < r.length; i++) for (let k = i + 1; k < r.length; k++) { const [a, p, x] = r[i], [b, q, y] = r[k]; if (!x.contains(y) && !y.contains(x) && p.left < q.right - 1 && p.right > q.left + 1 && p.top < q.bottom - 1 && p.bottom > q.top + 1) out.push(a + ' over ' + b) } return out })
+    const look = async n => { const o = await clear(); ok(n + ': all on the screen and clear', !o.length, o.join(', ')); await shot(n) }
+    await look('1-noon'); await ev(() => window.__hyd.set({ view: 'free', pitch: 24 })); await wait(900); await look('2-noon-sky'); await ev(() => window.__hyd.set({ view: 'chase', pitch: 0 })); await wait(600)
+    await p.keyboard.press('KeyT'); await wait(1900); await look('3-running'); await p.waitForFunction(() => !window.__hyd.ui.day.to, null, { timeout: 15000 }); await p.setViewportSize({ width: 390, height: 844 }); await wait(3000); await look('4-narrow')
+    for (const [w, h, n] of [[390, 844, '5-upright'], [844, 390, '6-across']]) { await p.setViewportSize({ width: w, height: h }); await ev(() => { dispatchEvent(new Event('touchstart')); window.__hyd.ctx.env.set({ hour: 12.5 }); if (!window.__fresh) { window.__fresh = 1; window.__hyd.ui.prefs.known = {} } window.__hyd.drive({ throttle: 1 }) }); await wait(2600); ok(n + ': the hint about the time is up', await ev(() => /time of day/.test(document.querySelector('.hint.on')?.innerText ?? ''))); await look(n) }
+    await ev(() => window.__hyd.drive({ brake: 1 })); await p.click('[aria-label="Next time of day"]'); await wait(1900); await look('7-across-running'); await p.waitForFunction(() => !window.__hyd.ui.day.to, null, { timeout: 15000 }); await p.setViewportSize({ width: 390, height: 844 }); await ev(() => window.__hyd.ctx.env.set({ hour: 21 })); await wait(3500); await look('8-upright-night'); console.log('     all in', secs())
+  }
+} finally { await b.close() }
+console.log(bad ? `${bad} failed` : 'all good'); process.exit(bad ? 1 : 0)

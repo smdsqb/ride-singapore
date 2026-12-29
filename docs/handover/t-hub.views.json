@@ -1,0 +1,131 @@
+[
+ {
+  "name": "hub-from-the-road",
+  "ll": "17.433681,78.378245,68",
+  "alt": 1.65,
+  "fov": 80,
+  "pitch": 13,
+  "out": "shots/t-hub/hub-from-the-road.png"
+ },
+ {
+  "name": "hub-night",
+  "ll": "17.433681,78.378245,68",
+  "alt": 1.65,
+  "fov": 80,
+  "pitch": 13,
+  "hour": 19.6,
+  "out": "shots/t-hub/hub-night.png"
+ },
+ {
+  "name": "hub-pavilion",
+  "ll": "17.433663,78.378650,40",
+  "alt": 1.65,
+  "fov": 75,
+  "pitch": 6,
+  "out": "shots/t-hub/hub-pavilion.png"
+ },
+ {
+  "name": "hub-under-the-overhang",
+  "ll": "17.434169,78.378801,105",
+  "alt": 1.65,
+  "fov": 85,
+  "pitch": 8,
+  "out": "shots/t-hub/hub-under-the-overhang.png"
+ },
+ {
+  "name": "hub-north-east-court",
+  "ll": "17.434575,78.379611,226",
+  "alt": 1.65,
+  "fov": 80,
+  "pitch": 12,
+  "out": "shots/t-hub/hub-north-east-court.png"
+ },
+ {
+  "name": "hub-car-park",
+  "ll": "17.434404,78.378481,75",
+  "alt": 1.65,
+  "fov": 75,
+  "pitch": 8,
+  "out": "shots/t-hub/hub-car-park.png"
+ },
+ {
+  "name": "substation",
+  "ll": "17.433374,78.378970,62",
+  "alt": 1.65,
+  "fov": 70,
+  "pitch": 5,
+  "out": "shots/t-hub/substation.png"
+ },
+ {
+  "name": "t-works-garden",
+  "ll": "17.434593,78.378132,28",
+  "alt": 1.65,
+  "fov": 72,
+  "pitch": 8,
+  "out": "shots/t-hub/t-works-garden.png"
+ },
+ {
+  "name": "t-works-portal",
+  "ll": "17.434783,78.378744,322",
+  "alt": 1.65,
+  "fov": 70,
+  "pitch": 8,
+  "out": "shots/t-hub/t-works-portal.png"
+ },
+ {
+  "name": "dallas-road-photo",
+  "ll": "17.434234,78.377878,150",
+  "alt": 1.7,
+  "fov": 60,
+  "pitch": 8,
+  "out": "shots/t-hub/dallas-road-photo.png"
+ },
+ {
+  "name": "dallas-north",
+  "ll": "17.434234,78.377878,165",
+  "alt": 1.7,
+  "fov": 40,
+  "pitch": 14,
+  "out": "shots/t-hub/dallas-north.png"
+ },
+ {
+  "name": "image-tower-hoarding",
+  "ll": "17.436425,78.381408,248",
+  "alt": 1.65,
+  "fov": 70,
+  "pitch": 12,
+  "out": "shots/t-hub/image-tower-hoarding.png"
+ },
+ {
+  "name": "open-photo-2020",
+  "ll": "17.436965,78.381018,222.1",
+  "alt": 8.5,
+  "fov": 26.9,
+  "pitch": 8.3,
+  "out": "shots/t-hub/open-photo-2020.png"
+ },
+ {
+  "name": "all-four-from-above",
+  "ll": "17.432217,78.377351,42",
+  "alt": 130,
+  "fov": 60,
+  "pitch": -24,
+  "out": "shots/t-hub/all-four-from-above.png"
+ },
+ {
+  "name": "owner-25",
+  "ll": "17.439073,78.376623,142",
+  "alt": 248.6,
+  "fov": 29.7,
+  "pitch": -23.8,
+  "out": "shots/t-hub/owner-25.png"
+ },
+ {
+  "name": "owner-26",
+  "ll": "17.434497,78.374297,97.8",
+  "alt": 334.9,
+  "fov": 29.7,
+  "pitch": -24.3,
+  "out": "shots/t-hub/owner-26.png"
+ }
+]

@@ -1,0 +1,761 @@
+{
+ "id": "knowledge-city",
+ "solidAbove": 44,
+ "solidAbove_reason": "only the two towers have a mapped outline; court, portals and the amenity block (43 m) lie outside it",
+ "osm": [
+  "way/852979201",
+  "way/852979202",
+  "way/558351785",
+  "way/558276571",
+  "way/793742588",
+  "way/1496345306"
+ ],
+ "yNote": "roofY is world y (m above 560 m asl)",
+ "parts": [
+  {
+   "name": "JPMorgan block (Octave 4B)",
+   "osm": "way/852979201",
+   "height": 76.0,
+   "floors": 17,
+   "bays": {
+    "NE": 24,
+    "SE": 106
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "published G+16",
+    "bays.SE": "estimated: 127 m at 1.2 m; 39.6 m of it is white panel wall, see sideSE",
+    "bays.NE": "counted"
+   },
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg; photo knowledge-city/kartaview/kv3277305_0149..0167; Google Street View, April 2026, looked at 2026-12-24 (facts only)",
+   "roofY": 101.6,
+   "floorPitch": 3.9,
+   "groundFloor": 7.8,
+   "crown": 5.8,
+   "outlineMeasured": [
+    [
+     -35,
+     510.5
+    ],
+    [
+     47.5,
+     414
+    ],
+    [
+     25.5,
+     396
+    ],
+    [
+     -55,
+     494.5
+    ]
+   ],
+   "outlineNote": "main bar only, corners by two panoramas +-1.5 m; a lower wing stands on the NW side",
+   "sideSE": {
+    "from": "metres from the S corner",
+    "glass": [
+     [
+      0,
+      23.6
+     ],
+     [
+      24.5,
+      42.4
+     ],
+     [
+      82,
+      127
+     ]
+    ],
+    "darkSlot": [
+     23.6,
+     24.5
+    ],
+    "whitePanels": [
+     42.4,
+     82
+    ],
+    "whiteTopY": 104.5,
+    "darkStrips": [
+     [
+      43,
+      44
+     ],
+     [
+      46.4,
+      49.4
+     ],
+     [
+      54.9,
+      58.8
+     ],
+     [
+      65.4,
+      69.7
+     ],
+     [
+      75.5,
+      79
+     ]
+    ],
+    "goldColumns": [
+     29,
+     37,
+     87.5,
+     96
+    ],
+    "smallOpenings": {
+     "x": [
+      3.2,
+      7.4
+     ],
+     "topY": [
+      88,
+      72,
+      56
+     ]
+    },
+    "tunnel": [
+     20.4,
+     29.7
+    ],
+    "tunnelTopY": 32.5,
+    "ledgeY": 37.4,
+    "sign": [
+     104,
+     126
+    ],
+    "signY": 98.5
+   },
+   "sideSW": {
+    "from": "metres from the S corner",
+    "width": 25.4,
+    "terraces": {
+     "x": [
+      5,
+      12.6
+     ],
+     "y": [
+      [
+       53.8,
+       59
+      ],
+      [
+       69.8,
+       75.4
+      ],
+      [
+       86.1,
+       92.4
+      ]
+     ]
+    }
+   },
+   "ring": [
+    [
+     47.5,
+     414
+    ],
+    [
+     25.5,
+     396
+    ],
+    [
+     -0.6,
+     427.2
+    ],
+    [
+     -9.8,
+     419.5
+    ],
+    [
+     -59.9,
+     479.3
+    ],
+    [
+     -49.9,
+     487.7
+    ],
+    [
+     -55,
+     494
+    ],
+    [
+     -35,
+     510
+    ]
+   ],
+   "ringWhy": "The map traced this 76 m tower in a slanted picture, 3 to 5 m too far to the north-west. Two independent measurements agree within 1.5 m: bearings in street views of April 2026 (road end and lane side), and the roof corners in aerial pictures 01 and 02 of 2026 with solved cameras (step at 40.7 m from the N corner and 12 m deep, west corner of the court side (-59.8,479.3), rest error 0.1 to 2 pixels). They also show that the court side has the full height; before, it was modelled as a low wing."
+  },
+  {
+   "name": "Octave (4A)",
+   "osm": "way/852979202",
+   "height": 76.0,
+   "floors": 17,
+   "bays": {
+    "NE": {
+     "glassLeft": 14,
+     "spine": 1,
+     "glassRight": 26
+    }
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "counted 16 above the ledge on NE",
+    "bays.NE": "counted right part, left part estimated from module"
+   },
+   "source": "photo knowledge-city/kartaview/kv3277305_0149..0167",
+   "roofY": 102.0,
+   "floorPitch": 3.9,
+   "ledgeAboveRoad": 9.2
+  },
+  {
+   "name": "Nova / Novartis",
+   "osm": "way/558351785",
+   "height": 47.0,
+   "floors": 12,
+   "bays": {
+    "NE_S_wing": 27
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "published G+11, 7 counted above trees"
+   },
+   "source": "photo knowledge-city/kartaview/kv3277305_0149..0167; Google Street View, April 2026, looked at 2026-12-24 (facts only)",
+   "roofY": 71.3,
+   "floorPitch": 3.97,
+   "by": "knowledge-city-west",
+   "soffitY": 36.4
+  },
+  {
+   "name": "Orwell",
+   "osm": "way/558276571",
+   "height": 62.0,
+   "floors": 14,
+   "bays": {
+    "SE": "3 window columns between piers"
+   },
+   "evidence": {
+    "height": "estimated",
+    "floors": "published G+13"
+   },
+   "source": "photo knowledge-city/Knowledge_City_2.jpg; Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026 (facts only)",
+   "roofY": 91,
+   "glassTopY": 85,
+   "floorPitch": 4.0,
+   "by": "knowledge-city-west",
+   "heads": {
+    "SE_canopy": [
+     [
+      -186.2,
+      640.1
+     ],
+     [
+      -159.5,
+      662.4
+     ],
+     [
+      -101.1,
+      591.9
+     ]
+    ],
+    "NW_canopy": [
+     [
+      -267.8,
+      609.4
+     ],
+     [
+      -225.6,
+      644.9
+     ]
+    ]
+   },
+   "tenantTower": [
+    [
+     -209.5,
+     625.9
+    ],
+    [
+     -204.3,
+     618.3
+    ]
+   ],
+   "sideSE": {
+    "from": "metres from the canopy S corner",
+    "length": 91.5,
+    "glassSetBack": [
+     [
+      3,
+      17.5
+     ],
+     [
+      77,
+      89
+     ]
+    ],
+    "darkSlot": [
+     17.5,
+     19.5
+    ],
+    "cream": [
+     19.5,
+     74.6
+    ],
+    "ribs": [
+     [
+      23,
+      24
+     ],
+     [
+      31,
+      32.2
+     ],
+     [
+      62.1,
+      63.4
+     ],
+     [
+      69.2,
+      70.3
+     ]
+    ],
+    "slotWindows": [
+     [
+      27.8,
+      28.9
+     ],
+     [
+      34.5,
+      35.7
+     ],
+     [
+      59,
+      60.3
+     ],
+     [
+      65.4,
+      67
+     ]
+    ],
+    "glassStrip": [
+     36.9,
+     39.1
+    ],
+    "wideWindows": [
+     [
+      44.2,
+      48.8
+     ],
+     [
+      55.2,
+      57.4
+     ]
+    ],
+    "fins": [
+     36.5,
+     58
+    ]
+   }
+  },
+  {
+   "name": "SW twin block (Microsoft, ServiceNow)",
+   "osm": "way/793742588",
+   "height": 80.0,
+   "floors": 19,
+   "bays": {
+    "SW": 28
+   },
+   "evidence": {
+    "height": "measured",
+    "floors": "estimated from pitch: G+18"
+   },
+   "source": "photo knowledge-city/Knowledge_City_2.jpg; Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026, looked at 2026-12-24 (facts only)",
+   "roofY": 98.6,
+   "by": "knowledge-city-west",
+   "signName": "ARGUS",
+   "floorPitch": 4.07,
+   "heads": {
+    "S": [
+     [
+      -325.6,
+      547.4
+     ],
+     [
+      -300.1,
+      569.0
+     ]
+    ],
+    "W": [
+     [
+      -380.9,
+      502.2
+     ],
+     [
+      -355.3,
+      523.7
+     ]
+    ]
+   },
+   "sideSW": {
+    "from": "metres from the W corner of the S wing",
+    "glass": [
+     [
+      0,
+      20
+     ],
+     [
+      23.2,
+      33.5
+     ]
+    ],
+    "paleStrip": [
+     20,
+     23.2
+    ],
+    "columns": [
+     16,
+     2,
+     10
+    ],
+    "gapSoffitY": 55,
+    "gapLedgeY": 52.8,
+    "gapY_Wwing": 72.6
+   }
+  },
+  {
+   "name": "Amenity block (probably Elixir)",
+   "osm": null,
+   "height": 43.0,
+   "floors": 10,
+   "bays": {},
+   "evidence": {
+    "height": "measured (silver box), +-3 m; raster says 43 m",
+    "floors": "guess"
+   },
+   "source": "Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026, looked at 2026-12-24 (facts only)",
+   "roofY": 68,
+   "outline": [
+    [
+     -87,
+     489
+    ],
+    [
+     -130,
+     543
+    ],
+    [
+     -88,
+     570.5
+    ],
+    [
+     -49,
+     527.7
+    ]
+   ],
+   "signName": "SATTVA ELIXIR",
+   "goldBox": {
+    "front": [
+     [
+      -88,
+      570.5
+     ],
+     [
+      -49,
+      527.7
+     ]
+    ],
+    "bottomY": 36.5,
+    "topY": [
+     61,
+     58
+    ]
+   }
+  },
+  {
+   "name": "New block",
+   "osm": "way/1496345306",
+   "height": 72.0,
+   "floors": 16,
+   "bays": {},
+   "evidence": {
+    "height": "measured from the flyover, +-3 m; raster agrees",
+    "floors": "guess"
+   },
+   "source": "Google Research Open Buildings 2.5D Temporal 2023, CC BY 4.0; Google Street View, April 2026 (facts only)",
+   "roofY": 91,
+   "by": "knowledge-city-west",
+   "piersNE": {
+    "from": "metres from the N corner",
+    "wide": [
+     0,
+     6
+    ],
+    "narrow": [
+     12,
+     23,
+     34.5,
+     46.5
+    ]
+   }
+  },
+  {
+   "name": "Octave portal",
+   "osm": null,
+   "height": 9.3,
+   "floors": null,
+   "bays": {},
+   "evidence": {
+    "height": "measured"
+   },
+   "source": "KartaView 3277305 frames 156, 157, 159",
+   "outline": [
+    [
+     34,
+     385
+    ],
+    [
+     -7,
+     351
+    ]
+   ],
+   "note": "53 m long beam parallel to the road"
+  },
+  {
+   "name": "CapitaLand ITPH Block A / EY (towers agent)",
+   "osm": "way/1496345307",
+   "height": 62.5,
+   "floors": 15,
+   "bays": {
+    "SE": {
+     "glassLeft": 16,
+     "louvre": 1,
+     "glassRight": 17
+    }
+   },
+   "evidence": {
+    "height": "measured +-4",
+    "floors": "estimated",
+    "bays.SE": "counted"
+   },
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg",
+   "roofY": 92,
+   "floorPitch": 3.85,
+   "by": "towers"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Inorbit Mall Road level at the campus (world y)",
+   "value": 29.2,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "public/world height data (Copernicus DEM)"
+  },
+  {
+   "what": "NW-bound carriageway kerb to kerb",
+   "value": 13.5,
+   "unit": "m",
+   "evidence": "measured +-10%",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "median width",
+   "value": 3.3,
+   "unit": "m",
+   "evidence": "measured +-10%",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "SE-bound carriageway",
+   "value": 8.6,
+   "unit": "m",
+   "evidence": "measured +-10%",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "lane width",
+   "value": 3.5,
+   "unit": "m",
+   "evidence": "measured +-10%",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "median lamp spacing",
+   "value": 25,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "median lamp height",
+   "value": 9.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "glass colour JPMorgan SE",
+   "value": "#365988",
+   "unit": "sRGB",
+   "evidence": "sampled, overcast",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "glass colour Octave NE",
+   "value": "#8f9bb4",
+   "unit": "sRGB",
+   "evidence": "sampled, overcast",
+   "source": "photo knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg"
+  },
+  {
+   "what": "portal colour in sun",
+   "value": "#bd7850",
+   "unit": "sRGB",
+   "evidence": "sampled, low sun",
+   "source": "frames 157, 163"
+  },
+  {
+   "what": "Orwell white band",
+   "value": "#c9d3d6",
+   "unit": "sRGB",
+   "evidence": "estimated (sample #9aafb9 under dull sky)",
+   "source": "photo knowledge-city/Knowledge_City_2.jpg"
+  },
+  {
+   "what": "site area",
+   "value": 30,
+   "unit": "acres",
+   "evidence": "published",
+   "source": "https://www.sattvagroup.com/commercial/sattva-knowledge-city/"
+  },
+  {
+   "what": "built-up area",
+   "value": 9700000.0,
+   "unit": "sq ft",
+   "evidence": "published",
+   "source": "https://www.sattvagroup.com/commercial/sattva-knowledge-city/"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0149_x180_z463.jpg",
+   "ll": "17.433784,78.384678,305.5",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 0.2,
+   "roll": 1.1,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0151_x159_z446.jpg",
+   "ll": "17.433941,78.384485,306.3",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 0.7,
+   "roll": 1.2,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0153_x139_z431.jpg",
+   "ll": "17.434082,78.384308,306.0",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 1.4,
+   "roll": 1.5,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0155_x106_z407.jpg",
+   "ll": "17.434329,78.383983,309.8",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 2.9,
+   "roll": 1.6,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0159_x46_z360.jpg",
+   "ll": "17.434763,78.383433,308.4",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 4.1,
+   "roll": -0.2,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0161_x26_z344.jpg",
+   "ll": "17.434895,78.383247,308.4",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 3.3,
+   "roll": -0.0,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0163_x6_z330.jpg",
+   "ll": "17.435034,78.383051,309.2",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 3.4,
+   "roll": 0.1,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0165_x-15_z314.jpg",
+   "ll": "17.435173,78.382861,308.6",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 4.2,
+   "roll": -0.5,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/kartaview/kv3277305_0167_x-35_z299.jpg",
+   "ll": "17.435303,78.382671,308.3",
+   "alt": 1.2,
+   "fov": 37.6,
+   "pitch": 4.2,
+   "roll": -0.1,
+   "evidence": "measured (joint pose solve)",
+   "shows": "NE fronts, Nov 2020"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg",
+   "ll": "17.433694,78.384656,314.6",
+   "alt": 7.6,
+   "fov": 42,
+   "pitch": 5.6,
+   "roll": -2.8,
+   "evidence": "measured, stand on the footbridge deck",
+   "shows": "JPMorgan, Octave, EY, road section, July 2023"
+  },
+  {
+   "photo": "data/raw/photos/knowledge-city/Knowledge_City_2.jpg",
+   "ll": "17.431059,78.381419,308.0",
+   "alt": 1.6,
+   "fov": 53.3,
+   "pitch": 8.5,
+   "roll": 0.3,
+   "evidence": "measured: joint solve with street-view corners, 1 px rms (builder of the west half)",
+   "shows": "Orwell and SW twin block from the rock lay-by, July 2020",
+   "eyeY": 29.8
+  }
+ ],
+ "unknown": [
+  "rear and courtyard facades of all blocks",
+  "look of the amenity block",
+  "shape of the Clouds canopies",
+  "position of fountain and big screen",
+  "parcel names of way/793742588 and way/1496345306",
+  "night look",
+  "changes since July 2023"
+ ]
+}

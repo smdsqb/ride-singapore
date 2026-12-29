@@ -1,0 +1,651 @@
+{
+ "id": "ilabs",
+ "iouGate": 0.9,
+ "solidAbove": 4,
+ "solidAboveWhy": "compound walls, gate piers and cabins stand outside the building outlines",
+ "parts": [
+  {
+   "name": "iLabs Centre",
+   "osm": "way/51327327",
+   "ring": [
+    [
+     374.2,
+     575
+    ],
+    [
+     374.6,
+     581.5
+    ],
+    [
+     378,
+     587.8
+    ],
+    [
+     384.1,
+     593.5
+    ],
+    [
+     393.2,
+     600.2
+    ],
+    [
+     403.2,
+     607.5
+    ],
+    [
+     406,
+     609.5
+    ],
+    [
+     413,
+     614.4
+    ],
+    [
+     422.8,
+     621.3
+    ],
+    [
+     430.6,
+     626.7
+    ],
+    [
+     434,
+     622.9
+    ],
+    [
+     441.5,
+     628.2
+    ],
+    [
+     439,
+     632.4
+    ],
+    [
+     447.3,
+     637.5
+    ],
+    [
+     457.8,
+     643.9
+    ],
+    [
+     467.7,
+     649.5
+    ],
+    [
+     472.7,
+     652.4
+    ],
+    [
+     475,
+     653.6
+    ],
+    [
+     482.2,
+     657.4
+    ],
+    [
+     489.1,
+     661.1
+    ],
+    [
+     493.7,
+     663.4
+    ],
+    [
+     497.7,
+     664.6
+    ],
+    [
+     501.3,
+     664.7
+    ],
+    [
+     504.5,
+     663.7
+    ],
+    [
+     507.3,
+     661.9
+    ],
+    [
+     509.8,
+     659
+    ],
+    [
+     511.3,
+     655.7
+    ],
+    [
+     511.7,
+     653.1
+    ],
+    [
+     511.3,
+     650.8
+    ],
+    [
+     510.4,
+     647.4
+    ],
+    [
+     507.7,
+     643
+    ],
+    [
+     503.8,
+     637.9
+    ],
+    [
+     497.5,
+     631.2
+    ],
+    [
+     491.9,
+     625.6
+    ],
+    [
+     488.3,
+     622.3
+    ],
+    [
+     475.3,
+     624.9
+    ],
+    [
+     481.2,
+     616.8
+    ],
+    [
+     459,
+     600.3
+    ],
+    [
+     456.2,
+     603.6
+    ],
+    [
+     451.2,
+     600.4
+    ],
+    [
+     446.1,
+     596.9
+    ],
+    [
+     449,
+     592.6
+    ],
+    [
+     423.6,
+     580.6
+    ],
+    [
+     419.2,
+     578.2
+    ],
+    [
+     406.8,
+     571.2
+    ],
+    [
+     394.8,
+     566.3
+    ],
+    [
+     387.5,
+     564.7
+    ],
+    [
+     381.9,
+     565.2
+    ],
+    [
+     378.2,
+     567.4
+    ],
+    [
+     375.6,
+     570.6
+    ]
+   ],
+   "ringWhy": "OSM has a strip 26.5 m wide; the building is about 34 m wide. two aerials of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at and measured only), triangulated with ray gaps of 0.1 to 0.6 m put both long sides 3.5 to 8 m outside the mapped line, which a shift of the picture cannot do; a third camera (map app view, solved on nine points of the first two, 1 to 3 px) shows the same corners. The control building Seec falls within 0.9 m of OSM. The north tip is drawn up to 3.3 m inside the measured line so that the mapped drive (way in roads.json, edge 3064) stays 3.1 m clear.",
+   "height": 40,
+   "roofY": 56.4,
+   "floors": 12,
+   "evidence": "measured",
+   "source": "two aerials of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at and measured only), triangulated"
+  },
+  {
+   "name": "north block",
+   "roof": true,
+   "local": [
+    [
+     374.2,
+     575
+    ],
+    [
+     374.6,
+     581.5
+    ],
+    [
+     384.1,
+     593.5
+    ],
+    [
+     406,
+     609.5
+    ],
+    [
+     419.2,
+     578.2
+    ],
+    [
+     394.8,
+     566.3
+    ],
+    [
+     381.9,
+     565.2
+    ]
+   ],
+   "height": 49.1,
+   "roofY": 65.5,
+   "evidence": "measured",
+   "source": "two aerials of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at and measured only), triangulated"
+  },
+  {
+   "name": "terrace roof south of it",
+   "roof": true,
+   "local": [
+    [
+     412,
+     608
+    ],
+    [
+     432,
+     621.8
+    ],
+    [
+     451,
+     600.4
+    ],
+    [
+     448,
+     593
+    ],
+    [
+     427,
+     582
+    ],
+    [
+     421,
+     581
+    ]
+   ],
+   "height": 45.4,
+   "roofY": 61.8,
+   "evidence": "estimated",
+   "source": "same pictures; parapet 59.4 measured, sheet about 2 m over it"
+  },
+  {
+   "name": "round south end under its sail",
+   "roof": true,
+   "local": [
+    [
+     490,
+     661
+    ],
+    [
+     501,
+     664
+    ],
+    [
+     509,
+     659
+    ],
+    [
+     511,
+     652
+    ],
+    [
+     506,
+     641
+    ],
+    [
+     493,
+     628
+    ],
+    [
+     482,
+     630
+    ],
+    [
+     478,
+     643
+    ]
+   ],
+   "height": 31.6,
+   "roofY": 48,
+   "evidence": "measured",
+   "source": "two aerials of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at and measured only), triangulated"
+  },
+  {
+   "name": "Sanali Spazio",
+   "osm": "way/747204274",
+   "ring": [
+    [
+     419.4,
+     519.6
+    ],
+    [
+     455.6,
+     537.6
+    ],
+    [
+     461.8,
+     543
+    ],
+    [
+     490.3,
+     509.5
+    ],
+    [
+     437.3,
+     470.2
+    ],
+    [
+     432.2,
+     477
+    ],
+    [
+     437.2,
+     480.8
+    ]
+   ],
+   "ringWhy": "OSM maps the tower alone. It stands on a glass foot 2 to 4 m wider all round, whose south corner (453.3, 537.3) and east corner (478.3, 511.7) are triangulated in two aerials of 21 Aug 2026 and confirmed by a third camera to 1 to 3 px; its north corner is not seen and follows from the tower. With the paved terrace over parking storeys on the lake side, 8.6 m wide, corner (490.3, 509.5): owner's view 30, camera solved on nine points of the aerials (rms 4 px).",
+   "height": 60.6,
+   "roofY": 77,
+   "floors": 15,
+   "evidence": "estimated",
+   "source": "south edge 76.2, east peak 80.1, west peak 79.9 measured; roof slab behind them estimated; floors from the storey pitch 3.66 m"
+  },
+  {
+   "name": "Low white building (Seec Towers)",
+   "osm": "way/68876742",
+   "height": 11.3,
+   "roofY": 27.7,
+   "floors": 5,
+   "evidence": "measured",
+   "source": "laser roof y 27.9 (ICESat-2, 10 Mar 2020); aerials 27.5 to 27.7; three glazed storeys and two open parking storeys counted on the south-east face"
+  },
+  {
+   "name": "iLabs Oval Office",
+   "osm": "way/292730757",
+   "floors": 5,
+   "evidence": "measured",
+   "source": "docs/research/towers-render.md, The dome",
+   "heightNote": "a dome: its height is judged on the flat oval roof, next entry",
+   "ring": [
+    [
+     574.8,
+     689.5
+    ],
+    [
+     577.2,
+     688.6
+    ],
+    [
+     579.5,
+     686.3
+    ],
+    [
+     581.4,
+     682.6
+    ],
+    [
+     582.8,
+     677.9
+    ],
+    [
+     583.7,
+     672.3
+    ],
+    [
+     584.1,
+     666.2
+    ],
+    [
+     583.9,
+     659.7
+    ],
+    [
+     583.1,
+     653.3
+    ],
+    [
+     581.8,
+     647.3
+    ],
+    [
+     580,
+     641.9
+    ],
+    [
+     577.8,
+     637.4
+    ],
+    [
+     575.4,
+     634.2
+    ],
+    [
+     572.8,
+     632.2
+    ],
+    [
+     570.2,
+     631.7
+    ],
+    [
+     567.8,
+     632.6
+    ],
+    [
+     565.5,
+     634.9
+    ],
+    [
+     563.6,
+     638.6
+    ],
+    [
+     562.2,
+     643.3
+    ],
+    [
+     561.3,
+     648.9
+    ],
+    [
+     560.9,
+     655
+    ],
+    [
+     561.1,
+     661.5
+    ],
+    [
+     561.9,
+     667.9
+    ],
+    [
+     563.2,
+     673.9
+    ],
+    [
+     565,
+     679.3
+    ],
+    [
+     567.2,
+     683.8
+    ],
+    [
+     569.6,
+     687
+    ],
+    [
+     572.2,
+     689
+    ]
+   ],
+   "ringWhy": "The mapped outline lies 6 m too far north: both aerials of 21 Aug 2026 put the middle at (570.7, 660.6), so does the owner's view 30, whose camera was solved on other buildings only (ends of the dome 1 to 3 m from the aerials' ones). Drawn at (572.5, 660.6): 1.8 m further east, so that the deck stays clear of the mapped drive (roads.json, edge 3455)."
+  },
+  {
+   "name": "flat roof of the dome",
+   "roof": true,
+   "local": [
+    [
+     570.9,
+     655.5
+    ],
+    [
+     574.9,
+     656
+    ],
+    [
+     574.1,
+     665.5
+    ],
+    [
+     570.1,
+     665
+    ]
+   ],
+   "height": 16.8,
+   "roofY": 33.16,
+   "evidence": "measured",
+   "source": "docs/research/towers-render.md, The dome: 20.96 m over the deck at 12.2"
+  }
+ ],
+ "facts": [
+  {
+   "what": "storey pitch, iLabs Centre",
+   "value": 3.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "window rows equal in both aerials to 0.2 m"
+  },
+  {
+   "what": "window rows of iLabs Centre: north, second, middle, south block",
+   "value": "12, 10, 8, 6",
+   "evidence": "counted",
+   "source": "two aerials of 21 Aug 2026 (iMahesh, Commons, CC BY-SA 4.0, looked at and measured only), triangulated"
+  },
+  {
+   "what": "glass height per row",
+   "value": 1.72,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "same"
+  },
+  {
+   "what": "storey pitch, Sanali",
+   "value": 3.66,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "same"
+  },
+  {
+   "what": "glass panels of the Sanali foot, south-east side",
+   "value": 10,
+   "evidence": "counted",
+   "source": "third camera"
+  },
+  {
+   "what": "tenant boards on the north-west side of Sanali",
+   "value": 14,
+   "evidence": "counted",
+   "source": "street photo Durgan_Cheruvu_Road_27693, iMahesh, 2026"
+  },
+  {
+   "what": "board CODETANTRA on the north end of iLabs Centre",
+   "value": "seen",
+   "evidence": "counted",
+   "source": "same photo"
+  },
+  {
+   "what": "window bays of iLabs Centre",
+   "value": 1.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "aerial crops"
+  },
+  {
+   "what": "north-east side of Sanali, hall in the east bay, back wall of the undercroft, place of the CEIPAL sign",
+   "value": "see dossier",
+   "evidence": "guess",
+   "source": "not photographed from near"
+  },
+  {
+   "what": "free corner of the middle block behind the round end",
+   "value": 9,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "(488.3, 622.3) and (479.9, 616.1): view 30 and aerial A, rays 0.7 to 1 m apart"
+  },
+  {
+   "what": "roof of the covered foot bridge, length",
+   "value": 36.6,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's view 30 (map app, looked at and measured only)"
+  },
+  {
+   "what": "storey of the dome without zigzag",
+   "value": "third",
+   "evidence": "counted",
+   "source": "both aerials and view 30"
+  },
+  {
+   "what": "slots in the north slab of Sanali, north-east side",
+   "value": 6,
+   "evidence": "counted",
+   "source": "owner's view 30 (map app, looked at and measured only)"
+  },
+  {
+   "what": "terrace of Sanali, level",
+   "value": 21.7,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's view 30 (map app, looked at and measured only): foot of the glass at the east corner"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "Inorbit Mall Road, looking south-east, Sanali left and iLabs right",
+   "x": 335,
+   "z": 531,
+   "heading": 95,
+   "photo": "data/raw/photos/knowledge-city/Durgan_Cheruvu_Road_27693.jpg"
+  },
+  {
+   "name": "bridge approach beside the west side",
+   "x": 425,
+   "z": 652,
+   "heading": 95
+  },
+  {
+   "name": "approach curve, round south end and dome",
+   "x": 478,
+   "z": 712,
+   "heading": 40
+  }
+ ],
+ "unknown": [
+  "street view of the west side since 2020",
+  "colour of the glass at noon",
+  "night picture from near"
+ ]
+}

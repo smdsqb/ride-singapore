@@ -1,0 +1,62 @@
+/* A phone in the hand. What tells something sits at the top (map, street, speed), what the thumbs need at the bottom, and between them the road stays free.
+   Each thing has its own place, so nothing can lie over anything else; .run/phone.mjs measures that. Tablets keep the larger sizes of style.css. */
+#ui { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+#ui .onfoot kbd:empty { display: none; }
+@media (max-width: 760px), (max-height: 680px) {
+  #ui.thumbs { --x: max(10px, env(safe-area-inset-left)); --xr: max(10px, env(safe-area-inset-right)); --t: max(10px, env(safe-area-inset-top)); --b: max(14px, env(safe-area-inset-bottom)); --map: 80px; --radius: 12px; }
+  /* top left: map, beside it where one is, below it how fast */
+  #ui.thumbs .here, #ui.thumbs:has(.fs) .here { left: var(--x); top: var(--t); bottom: auto; flex-direction: row; align-items: flex-start; gap: 8px; max-width: calc(100vw - var(--x) - var(--xr) - 48px); }
+  #ui.thumbs .where { padding: 6px 11px 7px; } #ui.thumbs :is(.street, .street span, .area) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #ui.thumbs .street { font-size: 15px; } #ui.thumbs .street span { display: block; } #ui.thumbs .street .te { font-size: 12px; } #ui.thumbs .street .te:empty { display: none; } #ui.thumbs .area { font-size: 12px; margin-top: 0 !important; }
+  #ui.thumbs .clock { margin: 1px 0 0 !important; font-size: 12.5px; }
+  #ui.thumbs .ride { left: var(--x); right: auto; top: calc(var(--t) + var(--map) + 6px); bottom: auto; transform: none; width: var(--map); padding: 5px 0 6px; text-align: center; border-radius: 10px; } #ui.thumbs .speed { line-height: 1; } #ui.thumbs .speed b { font-size: 22px; line-height: 1; } #ui.thumbs .speed span { font-size: 11px; margin-left: 3px; } #ui.thumbs .engine { display: none; }
+  /* on the way somewhere the card says only that: the street is in the directions */ #ui.thumbs .where:has(.goal.on) :is(.street, .area, .clock) { display: none; }
+  #ui.thumbs .goal { gap: 9px; margin-bottom: 0; padding-bottom: 0; border-bottom: 0; } #ui.thumbs .goal b { font-size: 14px; line-height: 1.2; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; } #ui.thumbs .goal div > span { font-size: 12px; line-height: 1.3; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #ui.thumbs .goal > div { min-width: 0; } #ui.thumbs .turn { width: 28px; height: 28px; border-radius: 8px; } #ui.thumbs .turn :is(svg, canvas) { width: 19px !important; height: 19px !important; } #ui.thumbs .goal .drop { min-width: 44px; min-height: 36px; padding: 4px 6px; margin-right: -5px; font-size: 12px; } #ui.thumbs .meter { width: 100%; margin-top: 5px; font-size: 11.5px; }
+  /* top right */
+  #ui.thumbs .topbar, #ui.thumbs .corner { right: var(--xr); gap: 8px; } #ui.thumbs .topbar { top: var(--t); } #ui.thumbs .topbar button, #ui.thumbs .corner .tap { width: 38px; height: 38px; } #ui.thumbs .topbar svg, #ui.thumbs .corner .fs svg { width: 18px; height: 18px; } #ui.thumbs .corner .day { width: 26px; height: 15px; } #ui.thumbs .corner .tap[aria-label=Map] { display: none; } /* the small map opens it */
+  /* the right thumb: two pedals and one row of buttons over them; the left one: the steering */
+  #ui.thumbs .pedals { right: var(--xr); bottom: var(--b); gap: 10px; } #ui.thumbs .pedal { width: 62px; height: 74px; padding-bottom: 8px; border-radius: 16px; font-size: 12px; } #ui.thumbs .pedal.go { height: 94px; }
+  #ui.thumbs .taps { right: var(--xr); bottom: calc(var(--b) + 104px); gap: 8px; } #ui.thumbs .taps .tap { width: 40px; height: 40px; } #ui.thumbs .taps svg { width: 19px; height: 19px; } #ui.thumbs .tap { position: relative; } #ui.thumbs .tap::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; } /* the finger may miss by a little */
+  #ui.thumbs .steer { width: 122px; height: 42px; margin: -21px 0 0 -61px; border-radius: 21px; --throw: 41px; } #ui.thumbs .steer:not(.on) { left: calc(var(--x) + 61px); top: calc(100% - var(--b) - 37px); } #ui.thumbs .steer i { left: 43px; top: 3px; width: 34px; height: 34px; }
+  /* news, and what people say */
+  #ui.thumbs .plate, #ui.thumbs .top .hint { max-width: 100%; } #ui.thumbs .plate { padding: 7px 14px 8px; } #ui.thumbs .plate h2 { font-size: 16px; } #ui.thumbs .plate .te { font-size: 13px; line-height: 1.35; } #ui.thumbs .plate p { font-size: 12.5px; line-height: 1.35; margin-top: 1px; } #ui.thumbs .plate .line { font-size: 14px; } #ui.thumbs .plate .bits { gap: 12px; margin-top: 3px !important; }
+  #ui.thumbs .moment { gap: 12px; padding: 6px 14px 7px 12px; } #ui.thumbs .moment .day { width: 52px; height: 28px; } #ui.thumbs .moment > div { min-width: 92px; } #ui.thumbs .moment h2 { font-size: 15px; } #ui.thumbs .moment :is(.te, .hour) { font-size: 12.5px; line-height: 1.35; }
+  #ui.thumbs .hint { padding: 6px 12px; font-size: 13px; margin-top: 0; } #ui.thumbs .hint small { font-size: 12px; }
+  #ui.thumbs .mid { gap: 8px; } #ui.thumbs .say { padding: 6px 13px 7px; line-height: 1.3; } #ui.thumbs .say .roman { display: none; } /* two lines are enough here: the words and what they mean */ #ui.thumbs .script { font-size: 14.5px; } #ui.thumbs .mean { font-size: 13px; } #ui.thumbs .who { font-size: 11px; }
+  #ui.thumbs .prompt button, #ui.thumbs .onfoot button { gap: 8px; padding: 6px 13px 7px; min-height: 40px; } #ui.thumbs :is(.prompt, .onfoot) b { font-size: 14px; } #ui.thumbs :is(.prompt, .onfoot) small { font-size: 12px; }
+}
+/* upright: the round buttons at the top right form a column, news hangs below map and speed */
+@media (max-width: 760px) and (min-height: 481px) {
+  #ui.thumbs .topbar { flex-direction: column-reverse; } #ui.thumbs .corner { flex-direction: column-reverse; top: calc(var(--t) + 92px); }
+  #ui.thumbs .top { top: max(calc(var(--t) + var(--map) + 48px), calc(var(--card-low, 0px) + 8px)); left: calc(var(--xr) + 48px); right: calc(var(--xr) + 48px); width: auto; } #ui.thumbs .mid { left: 50%; width: min(88vw, 340px); bottom: calc(var(--b) + 154px); }
+}
+/* sideways: everything at the top lies in one row; while there is news the street makes room for it */
+@media (max-height: 480px), (min-width: 761px) and (max-height: 680px) {
+  #ui.thumbs { --card: min(300px, calc(100vw - 420px)); } #ui.thumbs .here, #ui.thumbs:has(.fs) .here { max-width: var(--card); } #ui.thumbs .corner { flex-direction: row; top: var(--t); right: calc(var(--xr) + 92px); }
+  #ui.thumbs .top { top: var(--t); left: calc(var(--x) + 96px); right: calc(var(--xr) + 184px); width: auto; } #ui.thumbs:has(.goal.on) .top { left: calc(var(--x) + var(--card) + 8px); } #ui.thumbs:has(.top :is(.plate, .hint, .moment, .say).on) .where:not(:has(.goal.on, .meter:not([hidden]))) { visibility: hidden; } #ui.thumbs .mid { left: 50%; width: calc(100vw - 330px); bottom: var(--b); }
+}
+/* ---- one thumb, anywhere (prefs.thumbs): the glass is empty until it is touched */
+#ui.one .pedals { display: none; } #ui.one .zone { width: 100%; height: 100%; }
+#ui.one .steer, #ui.one .steer.on { width: 124px; height: 124px; margin: -62px 0 0 -62px; border-radius: 50%; --throw: 42px; background: radial-gradient(circle, rgba(18,20,24,.05) 40%, rgba(18,20,24,.22)); border: 1.5px solid rgba(255,255,255,.42); opacity: 0; pointer-events: none; transition: opacity .22s; } #ui.one .steer.on { opacity: .9; transition-duration: .08s; }
+#ui.one .steer i { left: 43px; top: 43px; width: 35px; height: 35px; background: rgba(244,245,247,.78); } #ui.one .steer.slows i { background: #ff9270d9; }
+#ui.one .steer::before, #ui.one .steer::after { content: ""; position: absolute; left: 50%; width: 9px; height: 9px; margin-left: -5px; border: solid rgba(255,255,255,.6); border-width: 2px 0 0 2px; } #ui.one .steer::before { top: 9px; transform: rotate(45deg); } #ui.one .steer::after { bottom: 9px; transform: rotate(225deg); }
+/* the three dots; what is behind them stands above, with its name */
+#ui .tap.more { display: none; } #ui .tap.more svg { stroke-width: 3.4; }
+#ui.one .taps { right: max(12px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); flex-direction: column-reverse; align-items: center; gap: 8px; } #ui.one .taps .tap { width: 42px; height: 42px; } #ui.one .taps svg { width: 20px; height: 20px; }
+#ui.one .touch .taps .tap.more { display: grid !important; opacity: .72; } #ui.one .touch:not(.open) .taps .tap:not(.more) { display: none !important; } #ui.one .touch:not(.open) .corner { display: none; }
+/* what one is likely to want now stands there without asking: off the bike when it stands, the bat when on foot */
+#ui.one .touch.slow.canoff:not(.open) .taps .tap[data-name="Get off"], #ui.one .touch.walking:not(.open) .taps .tap[data-name=Bat] { display: grid !important; }
+#ui.one .touch .taps .tap.on-bat { display: none !important; } /* a tap swings */
+#ui.one .tap { position: relative; } #ui.one .touch.open .tap::before { content: attr(data-name); position: absolute; right: calc(100% + 8px); top: 50%; transform: translateY(-50%); padding: 3px 9px 4px; border-radius: 8px; background: var(--panel-strong); font-size: 12.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; } #ui.one .touch.open .tap.more::before { display: none; }
+/* the street tells its news and goes, as on a desktop: the clock with it */
+#ui.one .where:has(.street.new):not(:has(.goal.on, .meter:not([hidden]))) { animation: told 9s forwards; }
+#ui.one .mid { bottom: max(16px, env(safe-area-inset-bottom)); width: min(calc(100vw - 136px), 340px); } #ui.one:has(.touch.open) :is(.mid, .top) { visibility: hidden; }
+#ui.one .top .say { grid-area: 1 / 1; text-align: center; } #ui.one .top:has(:is(.plate, .hint, .moment).on) .say { grid-area: 2 / 1; margin-top: 8px; } #ui.one .top .say:not(.on) { display: none; }
+@media (max-height: 480px), (min-width: 761px) and (max-height: 680px) {
+  #ui.one .taps { flex-direction: row-reverse; } #ui.one .touch.open .taps .tap::before { right: 50%; top: auto; bottom: calc(100% + 5px); transform: translateX(50%); padding: 1px 6px 2px; font-size: 11px; } #ui.one .touch.open .taps { gap: 26px; }
+  #ui.one .touch.open .corner .tap::before { display: none; }
+}
+/* a word in passing: play on a computer */
+#ui .pill { order: 9; justify-self: center; align-self: center; display: flex; align-items: center; gap: 8px; width: fit-content; margin: 0; padding: 6px 14px 6px 11px; border: 1px solid var(--line); border-radius: 99px; background: var(--panel-strong); font-size: 12.5px; line-height: 1.3; color: var(--dim); pointer-events: none; animation: pill .45s cubic-bezier(.2, .8, .3, 1); transition: opacity .4s; } #ui .pill.off { opacity: 0; }
+#ui .pill b { font-weight: 600; color: var(--text); } #ui .pill svg { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; } @keyframes pill { from { opacity: 0; transform: translateY(10px); } }
+@media (max-width: 385px) { #ui .pill { padding: 6px 12px; font-size: 11.5px; } #ui .pill svg { display: none; } } /* one line on small phones too */
+@media (min-width: 761px) and (min-height: 1000px) { #ui.thumbs:not(.one) .pill { margin-bottom: -190px; } } /* an upright tablet: just above the speed, not over the bike */

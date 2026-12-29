@@ -1,0 +1,43 @@
+{
+ "id": "tech-park",
+ "osm": ["way/1496345307"],
+ "iouGate": 0.9,
+ "solidAbove": 9.5,
+ "solidAboveWhy": "steps, cabins, tent roofs, lamp posts and the 8.4 m granite portal of gate 1 stand outside the building outline",
+ "parts": [
+  {
+   "name": "Block A",
+   "osm": "way/1496345307",
+   "ring": [[78.4, 336.3], [-63.4, 224.8], [-32.2, 185.2], [109.6, 296.7]],
+   "ringWhy": "OSM traced the roof of a 63 m building in a slanted picture, 10.6 m too close to the road. Three independent sources agree within 1.5 m: (1) Google Open Buildings 2.5D 2023 (CC BY 4.0), overlap with the half-height line rises from 0.58 to 0.86 when the OSM ring is moved 9 m east and 6 m north; (2) OSM's own service lane 1503269444 runs through the mapped front wall; (3) bearings in two Street View panoramas of April and October 2026 (looked at only) give 20.5 to 21.4 m from kerb to glass, the OSM ring would leave 11 m. Size (180.4 x 50.4 m) is OSM's; heading 308.2 seen, 307.7 in OSM.",
+   "height": 61.4,
+   "roofY": 92.2,
+   "floors": 14,
+   "bays": { "south-west": 111, "south-east left of the shaft": 16, "south-east right of the shaft": 17, "sill lines on the south-west front": 12 },
+   "evidence": "measured",
+   "source": "roof: angles in two Street View panoramas of 2026 (62.8 m over the road), 68 m in Open Buildings 2023, dossier roofY 92 in data/dossier/towers/raidurg.json; 14 storeys published by CapitaLand (press release of 20 September 2023): two in the foot, twelve above; bays counted in frontal views"
+  }
+ ],
+ "facts": [
+  { "what": "storey height above the foot", "value": 4.03, "unit": "m", "evidence": "measured", "source": "twelve sill lines, bearings from two panoramas 2026; the CC0 photo of July 2023 agrees to 0.3 m" },
+  { "what": "clear glass per storey", "value": 2.3, "unit": "m", "evidence": "measured", "source": "same" },
+  { "what": "bay width, road front", "value": 1.62, "unit": "m", "evidence": "counted", "source": "111 bays on 180 m" },
+  { "what": "height of the two-storey foot", "value": 10.3, "unit": "m", "evidence": "measured", "source": "same" },
+  { "what": "depth of the black frames before the glass", "value": 0.95, "unit": "m", "evidence": "estimated", "source": "widths of five uprights in the photo of July 2023, 0.93 to 1.13 m" },
+  { "what": "dark upright slots on the recessed walls, distance", "value": 4.86, "unit": "m", "evidence": "measured", "source": "same; shifted by half in every other storey" },
+  { "what": "corner terraces, levels over the road", "value": "24.4 to 30 and 40.6 to 45.9", "unit": "m", "evidence": "measured", "source": "same; 21.5 m of the road front in the south-east, 17 m in the north-west, 20.8 m of both ends" },
+  { "what": "louvred shaft on both ends", "value": 7.9, "unit": "m", "evidence": "measured", "source": "same, 20.8 to 28.7 m from the road corner" },
+  { "what": "kerb to glass", "value": 21, "unit": "m", "evidence": "measured", "source": "same" },
+  { "what": "plaza at gate 3 over the road", "value": 1.65, "unit": "m", "evidence": "estimated", "source": "October 2026: 8 or 9 stone steps" },
+  { "what": "garage mouths at gate 2", "value": 2, "unit": "", "evidence": "counted", "source": "October 2026; 5.9 and 7 m wide, 3.1 m high" },
+  { "what": "stretched tent roofs over the terrace", "value": 4, "unit": "", "evidence": "counted", "source": "October 2026" },
+  { "what": "names on the road front, right to left", "value": "CapitaLand, LSEG, Bristol Myers Squibb, RYAN, COSTCO, EY, Cloud4C, UST, VXI, WARNER BROS. DISCOVERY", "unit": "", "evidence": "counted", "source": "April 2026" }
+ ],
+ "viewpoints": [
+  { "name": "footbridge, July 2023", "photo": "data/raw/photos/knowledge-city/Sattva_Knowledge_City_and_Capitaland_Buldings_in_Hyderabad.jpg", "ll": "17.433763,78.384702,313", "alt": 7.4, "fov": 42.6, "pitch": 5.7 },
+  { "name": "start of the ride", "photo": "", "ll": "17.4357,78.382439,126", "alt": 1.65, "fov": 60 },
+  { "name": "gate 3 from the road", "photo": "", "ll": "17.434744,78.383444,0", "alt": 1.65, "fov": 60 },
+  { "name": "gate 2 from the road", "photo": "", "ll": "17.435080,78.383200,38", "alt": 1.65, "fov": 60 }
+ ],
+ "unknown": ["rear facade", "roof plant except the solar roof and the small masts", "look at night: no photo found", "inside of the entrance hall behind the glass", "the data centre south-east of Block A: seen from the road, no outline on any open map"]
+}

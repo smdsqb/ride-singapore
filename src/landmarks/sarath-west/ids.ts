@@ -1,0 +1,2 @@
+/** Outlines this folder stands in for, ids as in public/world/buildings/all.json: Asian Sun City's three rows, its club house, the dark glass office, both towers of Block D. Four more outlines of the height raster are ghosts beside them, see the dossier. */
+export const ids = ['g-2206_-2348', 'g-2188_-2148', 'g-2202_-2244', 'g-2159_-2332', 'g-2097_-2305', 'g-2037_-2302', 'g-2037_-2302.b', 'g-1999_-2299']

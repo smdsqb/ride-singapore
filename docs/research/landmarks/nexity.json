@@ -1,0 +1,234 @@
+{
+ "id": "nexity",
+ "osm": [
+  "way/1273264872",
+  "way/1273264873",
+  "way/1586368262"
+ ],
+ "iouGate": 0.9,
+ "solidAbove": 12,
+ "solidAboveWhy": "fences, cabins, name posts, ramps and the play court with its 4 m net stand on the campus outside the building outlines",
+ "parts": [
+  {
+   "name": "RMZ Nexity Tower 10",
+   "osm": "way/1273264872",
+   "height": 95.3,
+   "roofY": 124,
+   "floors": 22,
+   "bays": {
+    "columns on the front": 5,
+    "columns on the long side": 6,
+    "rows of the proud box": 15
+   },
+   "evidence": "estimated",
+   "source": "roof edge from cameras of the owner's aerial pictures 01 and 02 solved together from mapped corners (most residuals below 1 px, worst 3 px), good to about 3 m; 20 office rows of 4.2 m, a mezzanine and a ground floor counted, 22 storeys as RMZ publishes (G+21)"
+  },
+  {
+   "name": "RMZ Nexity Tower 30",
+   "osm": "way/1273264873",
+   "height": 99.7,
+   "roofY": 124,
+   "floors": 22,
+   "bays": {
+    "columns on the front": 5,
+    "columns on the long side": 6,
+    "rows of the proud box": 15
+   },
+   "evidence": "estimated",
+   "source": "roof edge from cameras of the owner's aerial pictures 01 and 02 solved together from mapped corners (most residuals below 1 px, worst 3 px), good to about 3 m; 20 office rows of 4.2 m, a mezzanine and a ground floor counted, 22 storeys as RMZ publishes (G+21)"
+  },
+  {
+   "name": "RMZ Nexity Tower 20",
+   "height": 97.7,
+   "roofY": 125.6,
+   "floors": 22,
+   "ring": [
+    [
+     -29.6,
+     809.3
+    ],
+    [
+     25.1,
+     742
+    ],
+    [
+     -5.2,
+     717.4
+    ],
+    [
+     -59.9,
+     784.7
+    ]
+   ],
+   "ringWhy": "OpenStreetMap has no outline of this tower; the ring is the one of the building list, and roof corners in two solved aerial pictures lie within 3 m of it",
+   "bays": {
+    "arches of the portico": 3
+   },
+   "evidence": "estimated",
+   "source": "roof edge from cameras of the owner's aerial pictures 01 and 02 solved together from mapped corners (most residuals below 1 px, worst 3 px), good to about 3 m; 20 office rows of 4.2 m, a mezzanine and a ground floor counted, 22 storeys as RMZ publishes (G+21)"
+  },
+  {
+   "name": "Gowra Palladium",
+   "osm": "way/1586368262",
+   "ring": [
+    [
+     -96.3,
+     759.5
+    ],
+    [
+     -43.9,
+     697.9
+    ],
+    [
+     -93.5,
+     655.8
+    ],
+    [
+     -145.9,
+     717.4
+    ]
+   ],
+   "ringWhy": "the mapped outline lies on the lane: two solved aerial cameras put the roof corners 18 m further east, the height raster 12 to 21 m, and the lane between Orwell and Palladium only comes free with that move; set 15 m east and 5 m south",
+   "height": 86.3,
+   "roofY": 112.8,
+   "floors": 19,
+   "evidence": "estimated",
+   "source": "roof edge from cameras of the owner's aerial pictures 01 and 02 solved together from mapped corners (most residuals below 1 px, worst 3 px), about 3 m; 19 floors published by Gowra Ventures"
+  }
+ ],
+ "facts": [
+  {
+   "what": "pane width of the Nexity towers",
+   "value": 1.1,
+   "unit": "m",
+   "evidence": "counted",
+   "source": "award photos: ten panes per column bay of 11 m on the published plan"
+  },
+  {
+   "what": "upright fins",
+   "value": 2.2,
+   "unit": "m apart, shifted by one pane every storey",
+   "evidence": "counted",
+   "source": "award photos and the owner's picture 02"
+  },
+  {
+   "what": "opening windows a row, long side and front",
+   "value": "14 to 15, 5 to 6",
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 02"
+  },
+  {
+   "what": "set back of the plaza face at its foot",
+   "value": 5.5,
+   "unit": "m, over 5.2 storeys",
+   "evidence": "estimated",
+   "source": "award photo"
+  },
+  {
+   "what": "names on the roof of tower 10",
+   "value": "Providence and HSBC, on both street sides",
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 02"
+  },
+  {
+   "what": "name on tower 20",
+   "value": "zelis",
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 02"
+  },
+  {
+   "what": "height of the portal of Palladium",
+   "value": 5.4,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's picture 02, camera solved"
+  },
+  {
+   "what": "height of the play court net",
+   "value": 4,
+   "unit": "m",
+   "evidence": "guess",
+   "source": "none"
+  },
+  {
+   "what": "names on tower 30",
+   "value": "HETERO on the long side, Electronic Arts on the front",
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 31; a first word on the front cannot be read"
+  },
+  {
+   "what": "box on the long side of towers 10 and 30",
+   "value": 32,
+   "unit": "m, slot to 34.4",
+   "evidence": "estimated",
+   "source": "owner's picture 31, camera solved, about 1 m"
+  },
+  {
+   "what": "windows a row on the long side of the box",
+   "value": 15,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 31"
+  },
+  {
+   "what": "pale core on the north-west side of tower 20",
+   "value": "24.4 to 63",
+   "unit": "m from the west corner, dark slot 41.6 to 43.8",
+   "evidence": "estimated",
+   "source": "owner's picture 26, camera solved, about 1.5 m"
+  },
+  {
+   "what": "recessed ledges on the north-east end of tower 20",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's picture 31"
+  },
+  {
+   "what": "frame line on Palladium's lane side",
+   "value": "upper pair y 86.1 and 90.2, turns down 46 m from the west corner, lower pair y 54.2 and 58.6",
+   "unit": "m, world height",
+   "evidence": "estimated",
+   "source": "owner's picture 26, camera solved, about 1.5 m"
+  },
+  {
+   "what": "pale strip on Palladium's Kandukuri side",
+   "value": "46.5 to 61",
+   "unit": "m from the south corner",
+   "evidence": "estimated",
+   "source": "owner's picture 31, camera solved, about 1 m"
+  },
+  {
+   "what": "top of Palladium's stone foot",
+   "value": 39,
+   "unit": "m, world height",
+   "evidence": "estimated",
+   "source": "38 in the owner's picture 26, 41.5 in picture 31"
+  }
+ ],
+ "viewpoints": [
+  {
+   "name": "owner's picture 02",
+   "x": -79.93,
+   "y": 471.57,
+   "z": 1457.39,
+   "lookAt": [
+    -5,
+    75,
+    765
+   ],
+   "fov": 13.5
+  }
+ ],
+ "unknown": [
+  "north-west side of tower 20 and lane side of Palladium above the entrance, never seen square on",
+  "words on the dark sign board on the roof of Palladium",
+  "tenant names on the white panels of the name posts (drawn as grey lines)",
+  "depth and slope of the basement ramps",
+  "red words on a white board on the roof of tower 20, blue and red sign on the upper storeys of tower 10"
+ ]
+}

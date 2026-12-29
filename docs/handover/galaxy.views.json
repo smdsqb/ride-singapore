@@ -1,0 +1,83 @@
+[
+ {
+  "name": "galaxy-street",
+  "ll": "17.43349,78.37818,302.7",
+  "out": "shots/galaxy/galaxy-street.png"
+ },
+ {
+  "name": "galaxy-station",
+  "ll": "17.44139,78.37745,183.2",
+  "y": 47,
+  "out": "shots/galaxy/galaxy-station.png"
+ },
+ {
+  "name": "galaxy-sw-road",
+  "ll": "17.43585,78.37585,20",
+  "out": "shots/galaxy/galaxy-sw-road.png"
+ },
+ {
+  "name": "galaxy-sw-far",
+  "ll": "17.4352,78.3745,45",
+  "out": "shots/galaxy/galaxy-sw-far.png"
+ },
+ {
+  "name": "galaxy-nw-gate",
+  "ll": "17.4374,78.3752,130",
+  "out": "shots/galaxy/galaxy-nw-gate.png"
+ },
+ {
+  "name": "galaxy-se-end",
+  "ll": "17.4353,78.3767,350",
+  "out": "shots/galaxy/galaxy-se-end.png"
+ },
+ {
+  "name": "galaxy-dallas-road",
+  "ll": "17.4368,78.3787,265",
+  "out": "shots/galaxy/galaxy-dallas-road.png"
+ },
+ {
+  "name": "galaxy-ikea-side",
+  "ll": "17.4391,78.3772,205",
+  "out": "shots/galaxy/galaxy-ikea-side.png"
+ },
+ {
+  "name": "galaxy-night",
+  "ll": "17.4391,78.3772,205",
+  "hour": 19.6,
+  "out": "shots/galaxy/galaxy-night.png"
+ },
+ {
+  "name": "galaxy-entrance",
+  "ll": "17.437448,78.375152,150",
+  "out": "shots/galaxy/galaxy-entrance.png",
+  "pitch": 4
+ },
+ {
+  "name": "galaxy-car-park-entrance",
+  "ll": "17.436185,78.375631,89",
+  "out": "shots/galaxy/galaxy-car-park-entrance.png"
+ },
+ {
+  "name": "galaxy-shed",
+  "ll": "17.435705,78.376194,110",
+  "out": "shots/galaxy/galaxy-shed.png"
+ },
+ {
+  "name": "site-from-the-rotary-road",
+  "ll": "17.439301,78.377191,184",
+  "out": "shots/galaxy/site-from-the-rotary-road.png",
+  "pitch": 8
+ },
+ {
+  "name": "site-from-dallas-road",
+  "ll": "17.438045,78.379093,260",
+  "out": "shots/galaxy/site-from-dallas-road.png",
+  "pitch": 6
+ },
+ {
+  "name": "site-from-the-flyover",
+  "ll": "17.438271,78.378961,267",
+  "out": "shots/galaxy/site-from-the-flyover.png",
+  "pitch": 4
+ }
+]

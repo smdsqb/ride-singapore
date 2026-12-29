@@ -1,0 +1,246 @@
+{
+ "id": "kc-around",
+ "osm": [
+  "way/754163943",
+  "way/626554613",
+  "way/626554614",
+  "way/746947580",
+  "way/746947579",
+  "way/747200715"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Ratnadeep",
+   "osm": "way/754163943",
+   "height": 21.7,
+   "roofY": 23.8,
+   "floors": 5,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: ledge 5.6 to 6.9, top of the glass 18.8, top of the parapet 22.3 above datum, +-0.5 m; raster 24.2 at its highest"
+  },
+  {
+   "name": "PSR",
+   "osm": "way/626554613",
+   "height": 22.8,
+   "roofY": 24.3,
+   "floors": 7,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: west half up to y 24.0, east half 20.3, storey 3.25 m read off six window rows; raster 30.4 is too high"
+  },
+  {
+   "name": "Ribbon block",
+   "osm": "way/626554614",
+   "height": 22.8,
+   "roofY": 23.8,
+   "floors": 6,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: five ribbon bands 3.5 m apart over shops, +-1.5 m; raster 26"
+  },
+  {
+   "name": "Flats south",
+   "osm": "way/746947580",
+   "height": 47.1,
+   "roofY": 49.4,
+   "floors": 14,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/03.png and 04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: roof edge meets the mapped outline at y 47 to 49; raster 49.5"
+  },
+  {
+   "name": "Flats north",
+   "osm": "way/746947579",
+   "height": 47.4,
+   "roofY": 49.4,
+   "floors": 14,
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/03.png and 04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: roof edge meets the mapped outline at y 49 to 51, same storeys as its twin; raster 38.2 is too low"
+  },
+  {
+   "name": "Mindspace parking house",
+   "osm": "way/747200715",
+   "height": 20.9,
+   "roofY": 38.75,
+   "floors": 5,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/07.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: roof deck meets the mapped south edge at y 37.5 to 38, parapet 1 m; laser 21.1"
+  },
+  {
+   "name": "Plant block",
+   "ring": [
+    [
+     386.6,
+     169.8
+    ],
+    [
+     404,
+     177.7
+    ],
+    [
+     420.1,
+     142.2
+    ],
+    [
+     402.7,
+     134.3
+    ]
+   ],
+   "ringWhy": "raster block g403_158, its south end cut back 4 m after picture 04",
+   "height": 26.3,
+   "roofY": 37.2,
+   "floors": 0,
+   "evidence": "estimated",
+   "source": "height raster; owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "name": "The Loft, RMZ Nexity",
+   "ring": [
+    [
+     -56.8,
+     635.5
+    ],
+    [
+     -0.8,
+     680.2
+    ],
+    [
+     12.9,
+     663.0
+    ],
+    [
+     -43.1,
+     618.3
+    ]
+   ],
+   "ringWhy": "raster block g-20_652, longer by 10 m to the north-west and 4 m to the south-east after picture 01",
+   "height": 30.6,
+   "roofY": 57.2,
+   "floors": 6,
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/01.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: cornice y 50.0, parapet 55.6; with the rooms on the terrace 57 (raster 30.3 above ground)"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Ratnadeep storey height",
+   "value": 3.175,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: window rows at y 11.6, 14.8, 17.9"
+  },
+  {
+   "what": "Ratnadeep window columns beside the glass",
+   "value": 2,
+   "unit": "pairs",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "what": "PSR window columns south side, grey and cream",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "what": "Flats storey height",
+   "value": 3.3,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/03.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: window rows 6.6 px apart"
+  },
+  {
+   "what": "Parking decks",
+   "value": 5,
+   "unit": "",
+   "evidence": "counted",
+   "source": "owner's aerial pictures data/raw/apple/07.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "what": "Parking deck height",
+   "value": 3.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/07.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: bands at y 22.5, 26.3, 30.1, 33.1, 36.4"
+  },
+  {
+   "what": "Lattice masts over the roof",
+   "value": 11,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/07.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "what": "The Loft storey height",
+   "value": 4.35,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "owner's aerial pictures data/raw/apple/16.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: window rows 4.2 to 4.4 m apart"
+  },
+  {
+   "what": "The Loft main bays on the long side",
+   "value": 8,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures data/raw/apple/01.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders: piers 8 to 10 m apart, two shaded"
+  },
+  {
+   "what": "Office fronts behind Ratnadeep, PSR and the ribbon block (north and west sides)",
+   "value": "as the visible sides",
+   "unit": "",
+   "evidence": "guess",
+   "source": "in no picture"
+  },
+  {
+   "what": "Ratnadeep, name and place",
+   "value": "Ratnadeep",
+   "unit": "",
+   "evidence": "measured",
+   "source": "OpenStreetMap way 754163943"
+  }
+ ],
+ "notBuilt": [
+  {
+   "id": "g-482_43",
+   "at": [
+    -482,
+    43
+   ],
+   "rasterHeight": 31.5,
+   "why": "Rock pit of the building site, now src/landmarks/pit-site/.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/08.png and 19.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "id": "g422_418",
+   "at": [
+    422,
+    418
+   ],
+   "rasterHeight": 21.5,
+   "why": "Lies inside the outline of Inorbit's east front (way 68871414): the upper left edge of its box falls on the golden scales in picture 04.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/04.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  },
+  {
+   "id": "vc66b7c3c6b",
+   "at": [
+    -63,
+    631
+   ],
+   "rasterHeight": 25,
+   "why": "Garden beds and low roofs in the shade between The Loft and Gowra Palladium; nothing 25 m high stands there. Smear of the height raster between the two.",
+   "evidence": "seen",
+   "source": "owner's aerial pictures data/raw/apple/01.png, looked at for facts only (docs/research/apple-views.md), cameras solved by the neighbours' builders"
+  }
+ ],
+ "leftGeneric": [
+  {
+   "id": "w746920848",
+   "at": [
+    442,
+    108
+   ],
+   "why": "hidden behind NCC House and the Planful block in every picture"
+  }
+ ]
+}

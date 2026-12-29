@@ -1,0 +1,44 @@
+[
+ {
+  "out": "shots/flyover-offices/intellect.png",
+  "ll": "17.438498,78.378865,100",
+  "pitch": 10,
+  "hour": 16
+ },
+ {
+  "out": "shots/flyover-offices/classical.png",
+  "ll": "17.437687,78.379877,75",
+  "pitch": 10,
+  "hour": 16
+ },
+ {
+  "out": "shots/flyover-offices/n-heights.png",
+  "ll": "17.437463,78.380172,75",
+  "pitch": 12,
+  "hour": 16
+ },
+ {
+  "out": "shots/flyover-offices/solitaire.png",
+  "ll": "17.436710,78.381112,75",
+  "pitch": 14,
+  "hour": 16
+ },
+ {
+  "out": "shots/flyover-offices/ctrls.png",
+  "ll": "17.436305,78.381618,80",
+  "pitch": 14,
+  "hour": 16
+ },
+ {
+  "out": "shots/flyover-offices/row-from-south-east.png",
+  "ll": "17.435835,78.382190,315",
+  "pitch": 8,
+  "hour": 16
+ },
+ {
+  "out": "shots/flyover-offices/night-solitaire.png",
+  "ll": "17.436710,78.381112,75",
+  "pitch": 14,
+  "hour": 19.6
+ }
+]

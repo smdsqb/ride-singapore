@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node tools/heavy.mjs cpu -- npx vite build --logLevel warn && node tools/pack-dist.mjs dist",
+  "outputDirectory": "dist",
+  "installCommand": "npm ci"
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "ll": "17.430356,78.378405,95",
+  "alt": 1.6,
+  "pitch": 8,
+  "fov": 75,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/street-name.png"
+ },
+ {
+  "ll": "17.431524,78.378413,133.3",
+  "alt": 1.6,
+  "pitch": 25.7,
+  "fov": 60.4,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/north-photo.png"
+ },
+ {
+  "ll": "17.429905,78.378534,29",
+  "alt": 1.6,
+  "pitch": 18,
+  "fov": 66.4,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/tower1-photo.png"
+ },
+ {
+  "ll": "17.429578,78.378437,64.8",
+  "alt": 1.6,
+  "pitch": 21.3,
+  "fov": 73.1,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/tower2-photo.png"
+ },
+ {
+  "ll": "17.43044,78.378347,95",
+  "alt": 2.6,
+  "pitch": 12,
+  "fov": 90,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/both.png"
+ },
+ {
+  "ll": "17.429835,78.378525,82",
+  "alt": 1.6,
+  "pitch": 4,
+  "fov": 60,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/gate9.png"
+ },
+ {
+  "ll": "17.430330,78.378640,100",
+  "alt": 1.6,
+  "pitch": 8,
+  "fov": 70,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/wave-near.png"
+ },
+ {
+  "ll": "17.430520,78.378690,165",
+  "alt": 1.6,
+  "pitch": 4,
+  "fov": 70,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/dropoff.png"
+ },
+ {
+  "ll": "17.429580,78.378700,100",
+  "alt": 1.6,
+  "pitch": 6,
+  "fov": 65,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/stone-wall.png"
+ },
+ {
+  "ll": "17.430356,78.378405,95",
+  "alt": 1.6,
+  "pitch": 8,
+  "fov": 75,
+  "hour": 19.6,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/street-name-night.png"
+ },
+ {
+  "ll": "17.428300,78.378900,350",
+  "alt": 1.6,
+  "pitch": 10,
+  "fov": 60,
+  "hour": 16.4,
+  "extra": "skip=traffic",
+  "out": "shots/knowledge-park/from-south.png"
+ }
+]

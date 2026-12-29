@@ -1,0 +1,130 @@
+[
+{
+"ll": "17.445747,78.377255,339.8",
+"alt": 1.6,
+"pitch": 15,
+"fov": 41,
+"out": "shots/cyber-gateway/photo2024.png",
+"hour": 9
+},
+{
+"ll": "17.447714,78.377728,226",
+"alt": 1.6,
+"pitch": 7,
+"fov": 40,
+"out": "shots/cyber-gateway/photo2010.png",
+"hour": 9
+},
+{
+"ll": "17.445326,78.377224,348",
+"alt": 1.6,
+"pitch": 10,
+"fov": 40,
+"out": "shots/cyber-gateway/photo2008.png",
+"hour": 10
+},
+{
+"ll": "17.446449,78.377615,283",
+"alt": 1.6,
+"pitch": 10,
+"fov": 60,
+"out": "shots/cyber-gateway/c50_gate.png",
+"hour": 9
+},
+{
+"ll": "17.446132,78.377351,305",
+"alt": 1.6,
+"pitch": 8,
+"fov": 65,
+"out": "shots/cyber-gateway/c10_stop.png",
+"hour": 9
+},
+{
+"ll": "17.446218,78.377308,284",
+"alt": 1.6,
+"pitch": 4,
+"fov": 65,
+"out": "shots/cyber-gateway/c2_stop.png",
+"hour": 9
+},
+{
+"ll": "17.445925,78.377172,310",
+"alt": 1.6,
+"pitch": 8,
+"fov": 65,
+"out": "shots/cyber-gateway/c10_roller.png",
+"hour": 9
+},
+{
+"ll": "17.447072,78.377539,285",
+"alt": 1.6,
+"pitch": 12,
+"fov": 65,
+"out": "shots/cyber-gateway/c10_canopy_n.png",
+"hour": 16
+},
+{
+"ll": "17.446675,78.377050,285",
+"alt": 1.6,
+"pitch": 16,
+"fov": 75,
+"out": "shots/cyber-gateway/court.png",
+"hour": 12
+},
+{
+"ll": "17.446069,78.376504,20",
+"alt": 1.6,
+"pitch": 12,
+"fov": 65,
+"out": "shots/cyber-gateway/south.png",
+"hour": 12
+},
+{
+"ll": "17.447506,78.376409,190",
+"alt": 1.6,
+"pitch": 14,
+"fov": 65,
+"out": "shots/cyber-gateway/north.png",
+"hour": 12
+},
+{
+"ll": "17.446900,78.377492,285",
+"alt": 1.6,
+"pitch": 4,
+"fov": 60,
+"out": "shots/cyber-gateway/gate_e.png",
+"hour": 9
+},
+{
+"ll": "17.445590,78.378104,310",
+"alt": 60,
+"pitch": -18,
+"fov": 55,
+"out": "shots/cyber-gateway/air.png",
+"hour": 9
+},
+{
+"ll": "17.445747,78.377255,339.8",
+"alt": 1.6,
+"pitch": 15,
+"fov": 41,
+"out": "shots/cyber-gateway/n_photo2024.png",
+"hour": 19.6
+},
+{
+"ll": "17.446132,78.377351,305",
+"alt": 1.6,
+"pitch": 8,
+"fov": 65,
+"out": "shots/cyber-gateway/n_stop.png",
+"hour": 19.6
+},
+{
+"ll": "17.444687,78.378575,310",
+"alt": 1.6,
+"pitch": 6,
+"fov": 40,
+"out": "shots/cyber-gateway/far.png",
+"hour": 17
+}
+]

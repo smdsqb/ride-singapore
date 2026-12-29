@@ -1,0 +1,1037 @@
+{
+ "id": "t-hub",
+ "osm": [
+  "way/1122214529",
+  "way/1133460477",
+  "way/1122214740"
+ ],
+ "parts": [
+  {
+   "name": "upper box",
+   "height": 46.5,
+   "roofY": 64.5,
+   "bottomY": 47.0,
+   "floors": 4,
+   "bays": {
+    "panel_rows": 9,
+    "panels_SW": 36,
+    "panels_NW": 70
+   },
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras, +-4 m in plan, +-1.5 m in height; length and width 97 x 50 m from the solved cameras of aerials 25 and 26 and the 2023 raster (98 x 50)",
+   "floors_evidence": "guess",
+   "note": "panel top; an open steel crown stands 1.7 m higher, to y 66.2",
+   "bays_evidence": "counted",
+   "osm": "way/1122214529",
+   "ring": [
+    [
+     -454.8,
+     446.8
+    ],
+    [
+     -417.1,
+     479.6
+    ],
+    [
+     -353.5,
+     406.4
+    ],
+    [
+     -391.2,
+     373.6
+    ]
+   ],
+   "ringWhy": "The mapped outline lies 15 to 20 m too far SSW. Two street cameras (corners +-4 m), the solved camera of an open photo and the 2023 height raster agree on this ring."
+  },
+  {
+   "name": "lower box",
+   "local": [
+    [
+     -453.6,
+     445.8
+    ],
+    [
+     -416.1,
+     478.4
+    ],
+    [
+     -354.5,
+     407.6
+    ],
+    [
+     -392.0,
+     375.0
+    ]
+   ],
+   "height": 24.5,
+   "roofY": 42.5,
+   "bottomY": 33.0,
+   "floors": 2,
+   "bays": {
+    "panel_rows": 5
+   },
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras; aerials 25 and 26: 1.5 m shorter than the upper box at both ends, flush on the long sides, walls upright, no taper",
+   "floors_evidence": "guess",
+   "outline": false
+  },
+  {
+   "name": "glass base",
+   "local": [
+    [
+     -404,
+     426
+    ]
+   ],
+   "height": 15,
+   "roofY": 33.0,
+   "floors": 3,
+   "bays": {},
+   "evidence": "estimated",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras; plan not known",
+   "floors_evidence": "guess",
+   "note": "foot 54 x 32 m in the model: SW and NE faces from night drone pictures and the May 2025 panorama, NW and SE faces are a guess"
+  },
+  {
+   "name": "plant deck inside the roof screen",
+   "roof": true,
+   "local": [
+    [
+     -446.3,
+     443.6
+    ],
+    [
+     -415.3,
+     470.5
+    ],
+    [
+     -360.9,
+     407.9
+    ],
+    [
+     -391.9,
+     380.9
+    ]
+   ],
+   "height": 49.5,
+   "roofY": 67,
+   "evidence": "estimated",
+   "floors": 1,
+   "floors_evidence": "guess",
+   "source": "upright mesh screen round it to y 72.7 (aerials 25 and 26, +-1 m); height here is that of the deck and its plant"
+  },
+  {
+   "name": "T-Works",
+   "osm": "way/1133460477",
+   "height": 15.4,
+   "roofY": 33.8,
+   "floors": 3,
+   "floors_evidence": "estimated",
+   "evidence": "estimated",
+   "source": "W, N and S corner in aerials 01 and 25 meet within 0.4 m at y 33.7 to 33.8; front photo 13.6 m at the S corner by the height of its door (+-1.5); the 2023 raster says y 36.6 and is not followed"
+  },
+  {
+   "name": "Dallas Center",
+   "osm": "way/1122214740",
+   "height": 69.9,
+   "roofY": 90.5,
+   "floors": 16,
+   "floors_evidence": "counted",
+   "evidence": "measured",
+   "bays": {
+    "boxes": 4,
+    "black_joints_N": 3,
+    "terraces_W": 3
+   },
+   "bays_evidence": "counted",
+   "source": "height raster 2023; 4 + 4 + 4 + 2 office floors counted on Dallas_Center_in_Hitec_City.jpg over a ground floor two floors high"
+  },
+  {
+   "name": "Image Tower, site deck",
+   "ring": [
+    [
+     -439.6,
+     288.9
+    ],
+    [
+     -331.3,
+     164.3
+    ],
+    [
+     -218.5,
+     262.4
+    ],
+    [
+     -326.7,
+     386.9
+    ]
+   ],
+   "ringWhy": "Not on the map. aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m.",
+   "height": 17.8,
+   "roofY": 35.2,
+   "evidence": "estimated",
+   "floors": 3,
+   "floors_evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m"
+  },
+  {
+   "name": "Image Tower, long bar",
+   "roof": true,
+   "local": [
+    [
+     -374.0,
+     243.2
+    ],
+    [
+     -343.5,
+     208.1
+    ],
+    [
+     -283.5,
+     260.2
+    ],
+    [
+     -314.0,
+     295.3
+    ]
+   ],
+   "height": 70.1,
+   "roofY": 87.5,
+   "floors": 10,
+   "floors_evidence": "counted",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, SE end of the bar",
+   "roof": true,
+   "local": [
+    [
+     -314.0,
+     295.3
+    ],
+    [
+     -283.5,
+     260.2
+    ],
+    [
+     -262.4,
+     278.6
+    ],
+    [
+     -292.9,
+     313.7
+    ]
+   ],
+   "height": 74.3,
+   "roofY": 91.7,
+   "floors": 11,
+   "floors_evidence": "estimated",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, SW arm",
+   "roof": true,
+   "local": [
+    [
+     -374.9,
+     286.8
+    ],
+    [
+     -352.9,
+     261.5
+    ],
+    [
+     -314.0,
+     295.3
+    ],
+    [
+     -336.0,
+     320.6
+    ]
+   ],
+   "height": 78.4,
+   "roofY": 95.8,
+   "floors": 12,
+   "floors_evidence": "estimated",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, NE arm",
+   "roof": true,
+   "local": [
+    [
+     -322.4,
+     226.4
+    ],
+    [
+     -300.7,
+     201.5
+    ],
+    [
+     -261.9,
+     235.3
+    ],
+    [
+     -283.5,
+     260.2
+    ]
+   ],
+   "height": 70.1,
+   "roofY": 87.5,
+   "floors": 10,
+   "floors_evidence": "estimated",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, hanging block W",
+   "roof": true,
+   "local": [
+    [
+     -382.7,
+     266.1
+    ],
+    [
+     -367.6,
+     248.7
+    ],
+    [
+     -352.9,
+     261.5
+    ],
+    [
+     -368.0,
+     278.9
+    ]
+   ],
+   "height": 66.0,
+   "roofY": 83.4,
+   "floors": 6,
+   "floors_evidence": "counted",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, hanging block N",
+   "roof": true,
+   "local": [
+    [
+     -338.6,
+     212.3
+    ],
+    [
+     -324.5,
+     196.1
+    ],
+    [
+     -308.3,
+     210.2
+    ],
+    [
+     -322.4,
+     226.4
+    ]
+   ],
+   "height": 66.0,
+   "roofY": 83.4,
+   "floors": 6,
+   "floors_evidence": "counted",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, hanging block S",
+   "roof": true,
+   "local": [
+    [
+     -329.1,
+     312.7
+    ],
+    [
+     -314.0,
+     295.3
+    ],
+    [
+     -298.9,
+     308.4
+    ],
+    [
+     -314.0,
+     325.8
+    ]
+   ],
+   "height": 61.8,
+   "roofY": 79.2,
+   "floors": 5,
+   "floors_evidence": "estimated",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, hanging block E",
+   "roof": true,
+   "local": [
+    [
+     -283.5,
+     260.2
+    ],
+    [
+     -269.1,
+     243.6
+    ],
+    [
+     -254.7,
+     256.1
+    ],
+    [
+     -269.2,
+     272.7
+    ]
+   ],
+   "height": 66.0,
+   "roofY": 83.4,
+   "floors": 6,
+   "floors_evidence": "estimated",
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; storeys 4.15 m"
+  },
+  {
+   "name": "Image Tower, hall W",
+   "roof": true,
+   "local": [
+    [
+     -400.1,
+     265.5
+    ],
+    [
+     -377.8,
+     239.9
+    ],
+    [
+     -367.6,
+     248.7
+    ],
+    [
+     -382.7,
+     266.1
+    ],
+    [
+     -368.0,
+     278.9
+    ],
+    [
+     -375.2,
+     287.2
+    ]
+   ],
+   "height": 28.5,
+   "roofY": 45.9,
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; ring: the part of its roof that no block hangs over"
+  },
+  {
+   "name": "Image Tower, hall N",
+   "roof": true,
+   "local": [
+    [
+     -347.7,
+     204.5
+    ],
+    [
+     -325.7,
+     179.2
+    ],
+    [
+     -300.4,
+     201.2
+    ],
+    [
+     -308.3,
+     210.2
+    ],
+    [
+     -324.5,
+     196.1
+    ],
+    [
+     -338.6,
+     212.3
+    ]
+   ],
+   "height": 28.5,
+   "roofY": 45.9,
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; ring: the part of its roof that no block hangs over"
+  },
+  {
+   "name": "Image Tower, hall S",
+   "roof": true,
+   "local": [
+    [
+     -337.0,
+     321.7
+    ],
+    [
+     -329.1,
+     312.7
+    ],
+    [
+     -314.0,
+     325.8
+    ],
+    [
+     -298.9,
+     308.4
+    ],
+    [
+     -289.5,
+     316.6
+    ],
+    [
+     -312.4,
+     343.1
+    ]
+   ],
+   "height": 28.5,
+   "roofY": 45.9,
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; ring: the part of its roof that no block hangs over"
+  },
+  {
+   "name": "Image Tower, hall E",
+   "roof": true,
+   "local": [
+    [
+     -269.1,
+     243.6
+    ],
+    [
+     -259.6,
+     232.7
+    ],
+    [
+     -238.0,
+     251.4
+    ],
+    [
+     -257.1,
+     273.3
+    ],
+    [
+     -264.2,
+     267.0
+    ],
+    [
+     -254.7,
+     256.1
+    ]
+   ],
+   "height": 28.5,
+   "roofY": 45.9,
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m; ring: the part of its roof that no block hangs over"
+  },
+  {
+   "name": "site row, slab and ring of beams",
+   "roof": true,
+   "local": [
+    [
+     -439.6,
+     288.9
+    ],
+    [
+     -426.1,
+     273.4
+    ],
+    [
+     -386.1,
+     308.2
+    ],
+    [
+     -399.6,
+     323.6
+    ]
+   ],
+   "height": 20.1,
+   "roofY": 37.5,
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m",
+   "note": "slab; the ring of beams on columns over it reaches y 42.2"
+  },
+  {
+   "name": "site row, grey roofed house",
+   "roof": true,
+   "local": [
+    [
+     -367.9,
+     351.2
+    ],
+    [
+     -354.4,
+     335.7
+    ],
+    [
+     -313.3,
+     371.5
+    ],
+    [
+     -326.7,
+     386.9
+    ]
+   ],
+   "height": 21.8,
+   "roofY": 39.2,
+   "evidence": "estimated",
+   "source": "aerials 01, 25 and 26 looked at only, cameras solved on T-Hub; corners seen in two or three pictures meet within 0.2 to 3 m"
+  },
+  {
+   "name": "camp shed 1",
+   "ring": [
+    [
+     -504.3,
+     224.6
+    ],
+    [
+     -497.1,
+     216.3
+    ],
+    [
+     -478.7,
+     232.3
+    ],
+    [
+     -485.9,
+     240.6
+    ]
+   ],
+   "ringWhy": "Not on the map; blue metal sheds of the workers, corners from the solved camera of aerial 01, +-2 to 4 m; the fourth row of the group from aerial 25.",
+   "evidence": "estimated",
+   "floors": 1,
+   "source": "aerials 01 and 25"
+  },
+  {
+   "name": "camp shed 2",
+   "ring": [
+    [
+     -480.7,
+     238.6
+    ],
+    [
+     -476.1,
+     233.3
+    ],
+    [
+     -460.2,
+     247.1
+    ],
+    [
+     -464.8,
+     252.4
+    ]
+   ],
+   "ringWhy": "Not on the map; blue metal sheds of the workers, corners from the solved camera of aerial 01, +-2 to 4 m; the fourth row of the group from aerial 25.",
+   "evidence": "estimated",
+   "floors": 1,
+   "source": "aerials 01 and 25"
+  },
+  {
+   "name": "camp shed 3",
+   "ring": [
+    [
+     -453.3,
+     253.0
+    ],
+    [
+     -439.6,
+     237.2
+    ],
+    [
+     -435.5,
+     240.7
+    ],
+    [
+     -449.3,
+     256.6
+    ]
+   ],
+   "ringWhy": "Not on the map; blue metal sheds of the workers, corners from the solved camera of aerial 01, +-2 to 4 m; the fourth row of the group from aerial 25.",
+   "evidence": "estimated",
+   "floors": 1,
+   "source": "aerials 01 and 25"
+  },
+  {
+   "name": "camp shed 4",
+   "ring": [
+    [
+     -458.3,
+     248.7
+    ],
+    [
+     -444.6,
+     232.9
+    ],
+    [
+     -440.5,
+     236.4
+    ],
+    [
+     -454.3,
+     252.3
+    ]
+   ],
+   "ringWhy": "Not on the map; blue metal sheds of the workers, corners from the solved camera of aerial 01, +-2 to 4 m; the fourth row of the group from aerial 25.",
+   "evidence": "estimated",
+   "floors": 1,
+   "source": "aerials 01 and 25"
+  },
+  {
+   "name": "camp shed 5",
+   "ring": [
+    [
+     -463.2,
+     244.4
+    ],
+    [
+     -449.5,
+     228.6
+    ],
+    [
+     -445.4,
+     232.1
+    ],
+    [
+     -459.2,
+     248.0
+    ]
+   ],
+   "ringWhy": "Not on the map; blue metal sheds of the workers, corners from the solved camera of aerial 01, +-2 to 4 m; the fourth row of the group from aerial 25.",
+   "evidence": "estimated",
+   "floors": 1,
+   "source": "aerials 01 and 25"
+  },
+  {
+   "name": "camp shed 6",
+   "ring": [
+    [
+     -467.2,
+     239.0
+    ],
+    [
+     -453.1,
+     222.8
+    ],
+    [
+     -449.0,
+     226.4
+    ],
+    [
+     -463.1,
+     242.6
+    ]
+   ],
+   "ringWhy": "Not on the map; blue metal sheds of the workers, corners from the solved camera of aerial 01, +-2 to 4 m; the fourth row of the group from aerial 25.",
+   "evidence": "estimated",
+   "floors": 1,
+   "source": "aerials 01 and 25"
+  }
+ ],
+ "facts": [
+  {
+   "what": "opened",
+   "value": "2022-06-28",
+   "unit": "date",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "floors",
+   "value": 10,
+   "unit": "count",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "floor area",
+   "value": 582689,
+   "unit": "sq ft",
+   "evidence": "measured",
+   "source": "published"
+  },
+  {
+   "what": "panel row height",
+   "value": 1.95,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras"
+  },
+  {
+   "what": "panel width",
+   "value": 1.43,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras"
+  },
+  {
+   "what": "long side heading",
+   "value": 41,
+   "unit": "deg",
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras; raster 39 to 40"
+  },
+  {
+   "what": "round T-Hub sign diameter",
+   "value": 5.4,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras"
+  },
+  {
+   "what": "round emblem diameter",
+   "value": 5.5,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras"
+  },
+  {
+   "what": "height raster",
+   "value": 43.8,
+   "unit": "m",
+   "evidence": "measured",
+   "source": "data/survey/building_heights.json, sd 4.7"
+  },
+  {
+   "what": "gap between the boxes",
+   "value": [
+    42.5,
+    47.0
+   ],
+   "unit": "y m",
+   "evidence": "measured",
+   "source": "street panoramas Apr 2026 and May 2025, looked at only; corners from two cameras"
+  },
+  {
+   "what": "dark panels, one in",
+   "value": 3,
+   "unit": "panels, one step right per row down",
+   "evidence": "counted",
+   "source": "Commons photo knowledge_city_1.jpg, 2020-08-08"
+  },
+  {
+   "what": "panel rows, upper and lower box",
+   "value": [
+    9,
+    5
+   ],
+   "unit": "count",
+   "evidence": "counted",
+   "source": "Commons photo knowledge_city_1.jpg, 2020-08-08"
+  },
+  {
+   "what": "roof plant blocks, top",
+   "value": 75,
+   "unit": "y m",
+   "evidence": "estimated",
+   "source": "two pale green chillers on a frame, aerials 25 and 26, +-1.5 m"
+  },
+  {
+   "what": "skin",
+   "value": "expanded aluminium sheet in front of ordinary windows",
+   "unit": "",
+   "evidence": "estimated",
+   "source": "articles on the building"
+  },
+  {
+   "what": "published cantilever",
+   "value": 34,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "one article; the pictures show about 25 m at the NE side"
+  },
+  {
+   "what": "court through the building",
+   "value": [
+    11.5,
+    16.5
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "owner's aerial pictures 01 and 16, looked at only, both cameras solved with known building corners, +-3 to 5 m"
+  },
+  {
+   "what": "light lines at the panel joints",
+   "value": "cyan, blue, violet, slanted groups on both boxes",
+   "unit": "",
+   "evidence": "estimated",
+   "source": "two night drone pictures of the lighting firm, looked at only"
+  },
+  {
+   "what": "pylon at the drive",
+   "value": 18,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "camera of aerial 01, +-2 m; foot (-509, 406.3)"
+  },
+  {
+   "what": "T-Works name on the roof",
+   "value": [
+    68,
+    11.4
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solved camera of aerial 25, +-1 m"
+  },
+  {
+   "what": "Image Tower finished",
+   "value": 104,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "published; ground and 20 floors"
+  },
+  {
+   "what": "lawn before the SW wall",
+   "value": [
+    10.6,
+    30.8
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solved camera of aerial 01, looked at only, +-3 m (dossier 10)"
+  },
+  {
+   "what": "planted bank along Knowledge City Road",
+   "value": [
+    8,
+    39.6
+   ],
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solved camera of aerial 01, looked at only, +-3 m (dossier 10)"
+  },
+  {
+   "what": "planted strips in the car park",
+   "value": 8,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "aerial 25; three of them with a cross piece at both ends"
+  },
+  {
+   "what": "spacing of those strips",
+   "value": 17,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "solved camera of aerial 25, +-1.5 m"
+  },
+  {
+   "what": "pavilion under the SW overhang",
+   "value": [
+    8.4,
+    23,
+    4.3
+   ],
+   "unit": "m",
+   "evidence": "guess",
+   "source": "seen in night drone pictures of the lighting firm; size and place are a guess"
+  },
+  {
+   "what": "shape of both boxes",
+   "value": "rectangular, flat walls, no curve",
+   "unit": "",
+   "evidence": "measured",
+   "source": "two street cameras, open photo of 2020, aerial 01"
+  },
+  {
+   "what": "solar panels on the roof screen",
+   "value": 20,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "aerials 25 and 26: 16 on the NW side, 4 at the E end of the SE side"
+  },
+  {
+   "what": "grey bars on the roof of T-Works",
+   "value": 14,
+   "unit": "count",
+   "evidence": "estimated",
+   "source": "aerial 25; a map label hides three of them"
+  },
+  {
+   "what": "Image Tower, tower cranes",
+   "value": 4,
+   "unit": "count",
+   "evidence": "counted",
+   "source": "aerials 01 and 25"
+  },
+  {
+   "what": "Image Tower, top of the frame in the aerials",
+   "value": 95.8,
+   "unit": "m y",
+   "evidence": "estimated",
+   "source": "three solved cameras; a panorama of August 2026 gives y 101 to 109, so the frame has probably grown since"
+  },
+  {
+   "what": "top of the roof screen",
+   "value": 72.7,
+   "unit": "m y",
+   "evidence": "estimated",
+   "source": "aerials 25 and 26, solved cameras, +-1 m"
+  }
+ ],
+ "colours": {
+  "panel_sun_eye": "#a19c92",
+  "panel_shade_eye": "#56575b",
+  "mesh_sun_eye": "#7f7d78",
+  "mesh_shade_eye": "#3b3d42",
+  "crown_eye": "#c9ccce",
+  "gap_eye": "#1d1f22",
+  "base_glass_eye": "#16302f",
+  "soffit_eye": "#d9d8d4",
+  "plaza_eye": "#b9bab8"
+ },
+ "viewpoints": [
+  {
+   "photo": "data/raw/photos/skyview/knowledge_city_1.jpg",
+   "ll": "17.436965,78.381018,222.1",
+   "alt": 8.5,
+   "pitch": 8.3,
+   "fov": 26.9,
+   "evidence": "measured",
+   "note": "2020, base in scaffolding; T-Hub at the left edge"
+  },
+  {
+   "photo": "data/raw/photos/towers-raidurg/Dallas_Center_road.jpg",
+   "ll": "17.434234,78.377878,150",
+   "alt": 1.7,
+   "pitch": 8,
+   "fov": 60,
+   "evidence": "estimated",
+   "note": "heading and field of view not fitted yet"
+  },
+  {
+   "photo": "data/raw/photos/towers-raidurg/Dallas_Center_in_Hitec_City.jpg",
+   "ll": "17.434234,78.377878,165",
+   "alt": 1.7,
+   "pitch": 14,
+   "fov": 40,
+   "evidence": "estimated",
+   "note": "heading and field of view not fitted yet"
+  },
+  {
+   "photo": "street photo of 10 March 2025, looked at only",
+   "ll": "17.436425,78.381408,248",
+   "alt": 1.7,
+   "pitch": 12,
+   "fov": 70,
+   "evidence": "estimated",
+   "note": "hoarding of the Image Tower; heading fitted to the podium corners, field of view not"
+  }
+ ],
+ "unknown": [
+  "plan of the glass base, NW and SE sides",
+  "storeys per box of T-Hub",
+  "roof of T-Works: cameras y 32, raster y 36.6",
+  "which floors of the Image Tower are glazed today"
+ ]
+}

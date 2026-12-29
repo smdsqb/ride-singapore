@@ -1,0 +1,219 @@
+{
+ "id": "trident",
+ "osm": [
+  "way/416945180",
+  "way/416945202",
+  "way/1091525774"
+ ],
+ "iouGate": false,
+ "parts": [
+  {
+   "name": "Trident",
+   "osm": "way/416945180",
+   "height": 52.1,
+   "roofY": 87.1,
+   "floors": 16,
+   "evidence": "estimated",
+   "source": "data/raw/apple/28 and 29 (owner's aerial views, cameras solved together: roof frame 87.8, lower edge of the guest floors 47.3); street frames KartaView 3058882 solved for themselves give 86.5 and 48.6; the raw height raster has 51.5 m, the corrected one 44.6 m, which is the roof deck (82.6) under the open frame. Floors: 12 guest floors counted, 4 below them a guess",
+   "ring": [
+    [
+     -415.0,
+     -1336.8
+    ],
+    [
+     -436.5,
+     -1289.9
+    ],
+    [
+     -428.2,
+     -1286.1
+    ],
+    [
+     -449.2,
+     -1240.3
+    ],
+    [
+     -465.3,
+     -1247.7
+    ],
+    [
+     -454.9,
+     -1270.6
+    ],
+    [
+     -465.6,
+     -1275.5
+    ],
+    [
+     -433.6,
+     -1345.3
+    ]
+   ],
+   "ringWhy": "map outline moved by (13.1, -4.9): best place of the height raster (building_shift.json), five street frames solved together put the hotel 10 to 19 m nearer the road, the metro track in picture 28 fits decks.json only then (2.5 m against 12 m), the mapped lanes would touch the west wall otherwise and the gatehouse falls between the two mapped gate lanes"
+  },
+  {
+   "name": "South building (unfinished)",
+   "osm": "way/416945202",
+   "height": 49.6,
+   "roofY": 83.2,
+   "floors": 14,
+   "evidence": "estimated",
+   "source": "data/raw/apple/28, camera solved: 83 to 84 at the north wall and +-2 m; steel beams 3 m over the roof; the corrected raster has 38.1 m, about 11 m too low like the hotel's",
+   "ring": [
+    [
+     -535.7,
+     -1159.9
+    ],
+    [
+     -504.0,
+     -1144.8
+    ],
+    [
+     -499.7,
+     -1153.5
+    ],
+    [
+     -481.5,
+     -1144.9
+    ],
+    [
+     -441.4,
+     -1228.1
+    ],
+    [
+     -461.4,
+     -1237.6
+    ],
+    [
+     -489.7,
+     -1178.7
+    ],
+    [
+     -519.7,
+     -1193
+    ]
+   ],
+   "ringWhy": "map outline moved by (-0.9, -6.0), best place of the height raster (building_shift.json, +-5 m); picture 28 has the north and the road wall there within 2 m"
+  },
+  {
+   "name": "Medicover Cancer Institute",
+   "osm": "way/1091525774",
+   "height": 22.5,
+   "roofY": 47.7,
+   "floors": 5,
+   "evidence": "estimated",
+   "source": "height raster in public/world/buildings/all.json; ground floor, two double-height bands of glass and the attic counted on one listing photo and KartaView 3058882 frames 411 to 413"
+  }
+ ],
+ "facts": [
+  {
+   "what": "Guest floors of the hotel",
+   "value": 12,
+   "unit": "",
+   "evidence": "counted",
+   "source": "planted ledges every three floors, four rows, on pictures 28 and 29; Business Traveller: rooms on floors 10 to 21"
+  },
+  {
+   "what": "Rooms of the hotel",
+   "value": 323,
+   "unit": "",
+   "evidence": "published",
+   "source": "https://www.businesstraveller.com/tried-and-tested/hotel-check-trident-hyderabad/ and https://www.oyster.com/india/hotels/trident-hyderabad/"
+  },
+  {
+   "what": "Storey height of the guest floors",
+   "value": 2.9,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "ledges three floors apart stand 8.7 m apart in the solved street frames and aerial views"
+  },
+  {
+   "what": "Overhang of the north wall over the podium",
+   "value": 4.5,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "picture 28, +-1 m"
+  },
+  {
+   "what": "Bays of the north glass box",
+   "value": 12,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 28 and KartaView 3058882 frame 392"
+  },
+  {
+   "what": "Bays of the south glass box",
+   "value": 19,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "17 counted on picture 28, two behind the bend are a guess"
+  },
+  {
+   "what": "Bays of the garden glass box",
+   "value": 20,
+   "unit": "",
+   "evidence": "estimated",
+   "source": "16 counted on picture 29 before the trees, the rest from the spacing"
+  },
+  {
+   "what": "Slit windows in the slate block",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 28"
+  },
+  {
+   "what": "Ledges on the garden side",
+   "value": 14,
+   "unit": "",
+   "evidence": "counted",
+   "source": "picture 29: 4 + 4 + 3 + 3"
+  },
+  {
+   "what": "Pool",
+   "value": 27.6,
+   "unit": "m",
+   "evidence": "estimated",
+   "source": "picture 29, length, +-2 m; water at 48.1 +-1.5"
+  },
+  {
+   "what": "Bays of the cancer institute to the road",
+   "value": 4,
+   "unit": "",
+   "evidence": "counted",
+   "source": "listing photo on practo.com and KartaView 3058882 frames 411 to 413"
+  }
+ ],
+ "viewpoints": [
+  {
+   "photo": "data/raw/apple/28",
+   "ll": [
+    17.450442,
+    78.381296
+   ],
+   "alt": 153,
+   "fov": 30.7,
+   "heading": 246,
+   "pitch": -25.6
+  },
+  {
+   "photo": "data/raw/apple/29",
+   "ll": [
+    17.452858,
+    78.377669
+   ],
+   "alt": 193,
+   "fov": 30.4,
+   "heading": 157,
+   "pitch": -25
+  }
+ ],
+ "unknown": [
+  "storeys inside the podium",
+  "what the roof plant is and how high",
+  "the north and west walls of the cancer institute behind the first bay, and its back",
+  "whether the deck between the south box and the south building is a car park",
+  "species of the trees",
+  "road front and south side of Hotel Maritan (no outline in the map; corners solved in picture 28)"
+ ]
+}

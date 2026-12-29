@@ -1,0 +1,11 @@
+# For the bake (pipeline/) and the fetch scripts in tools/. Versions of the last bake, Python 3.13.
+certifi==2026.11.20
+duckdb==2.0.1
+mapbox_earcut==2.1.0
+numpy==2.5.5
+pillow==13.0.0
+pyproj==3.8.0
+scipy==1.18.1
+shapely==2.2.0
+triangle==20250106
+# Only for remaking people and sounds (tools/assets-people, tools/assets-audio): Blender's bpy, opencv-python, faster-whisper.

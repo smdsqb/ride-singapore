@@ -1,0 +1,19 @@
+name: Idea
+description: Something the game should have.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the player see or be able to do?
+    validations: { required: true }
+  - type: textarea
+    id: real
+    attributes:
+      label: Is it like this in the real place?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Help
+      options:
+        - label: I would like to build this myself

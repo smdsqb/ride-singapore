@@ -1,0 +1,44 @@
+[
+ {
+  "ll": "17.431277,78.388273,75",
+  "alt": 1.7,
+  "pitch": 3,
+  "fov": 60,
+  "out": "shots/cable-bridge/f_deck_w.png",
+  "hour": 10,
+  "compare": "shots/final/deck-day.png"
+ },
+ {
+  "ll": "17.431458,78.388885,20",
+  "alt": 1.7,
+  "pitch": 35,
+  "fov": 50,
+  "out": "shots/cable-bridge/f_collars.png",
+  "hour": 10
+ },
+ {
+  "ll": "17.431548,78.389591,75",
+  "alt": 1.7,
+  "pitch": -4,
+  "fov": 65,
+  "out": "shots/cable-bridge/f_southpath.png",
+  "hour": 16
+ },
+ {
+  "ll": "17.428587,78.390681,-31.24",
+  "alt": 250,
+  "pitch": -23.8,
+  "fov": 34.6,
+  "out": "shots/cable-bridge/f_aerial04.png",
+  "hour": 10,
+  "compare": "data/raw/apple/04.png"
+ },
+ {
+  "ll": "17.431277,78.388273,75",
+  "alt": 1.7,
+  "pitch": 5,
+  "fov": 60,
+  "out": "shots/cable-bridge/f_night.png",
+  "hour": 21
+ }
+]
