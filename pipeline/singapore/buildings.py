@@ -13,13 +13,14 @@ import zlib
 
 import numpy as np
 import shapely
-from shapely import Polygon, box, Point as Pt
+from shapely import Polygon, box, Point as Pt, Point
 
 import bake_buildings as city
 import buildings_lib as lib
 from . import skyline
 
-from geo import ROOT, WORLD, Grid, ll2xz, load, load_osm
+import geo
+from geo import ROOT, WORLD, RAW, Grid, ll2xz, load, load_osm
 from .level import EXTENT
 from .surfaces import grounds
 
@@ -45,15 +46,35 @@ def footprints(roads, water):
     shapely.prepare(restricted)
     bs = [b for b in bs if not restricted.contains(b['poly'].representative_point())]
     bs = lib.merge(bs, set(), city.log)
-    corridors = shapely.STRtree([r[0].buffer(r[1] + (.82 if r[2] in ('primary', 'trunk') else .43), quad_segs=3) for r in roads])
+    # a building that streets run through traps the rider against its walls:
+    # drop any footprint that contains carriageway points of two or more roads
+    car_by_street = {}
+    for line, half, cls, layer, covered, name in roads:
+        if cls == 'foot': continue
+        for c in line.coords: car_by_street.setdefault((round(c[0]), round(c[1])), set()).add(id(line))
+    def street_through(poly):
+        seen = set()
+        for c in poly.exterior.coords: pass
+        mn_x, mn_z, mx_x, mx_z = poly.bounds
+        for (cx, cz), streets in car_by_street.items():
+            if mn_x < cx < mx_x and mn_z < cz < mx_z and poly.contains(Point(cx, cz)):
+                seen.update(streets)
+                if len(seen) >= 1: return True   # any street point inside a building is a mapping error
+        return False
+    corridors = shapely.STRtree([r[0].buffer(r[1] + (1.0 if r[2] in ('primary', 'trunk') else .65), quad_segs=3) for r in roads])
     out, notes = [], Counter()
+    # a rider got wedged in the pocket between this block and Coleman Street's
+    # kerbs: its bounds straddle the street, so it is mapped out of place. Out.
+    MISALIGNED = {'w1075234631'}
     for b in bs:
         if b['poly'].area < 9: notes['too small'] += 1; continue
+        if b['id'] in MISALIGNED: notes['left out, mapped over its street'] += 1; continue
+        if street_through(b['poly']): notes['streets run through it'] += 1; continue
         hits = [int(q) for q in corridors.query(b['poly'], predicate='intersects')]
         if hits:
             keep = b['poly']
             for q in hits:
-                keep = keep.difference(roads[q][0].buffer(roads[q][1] + .42, quad_segs=2))
+                keep = keep.difference(roads[q][0].buffer(roads[q][1] + .65, quad_segs=2))
             keep = [p for p in (keep.geoms if hasattr(keep, 'geoms') else [keep]) if p.geom_type == 'Polygon' and p.area > 9]
             if not keep: notes['cut away over a road'] += 1; continue
             b['poly'] = max(keep, key=lambda p: p.area)
@@ -66,11 +87,14 @@ class Heights:
     """Tags first, then the Open Buildings height map, then a guess."""
 
     def __init__(s):
-        s.raster = lib.Raster()
+        import os
+        # the open height map has no sheet for this UTM zone: heights come from
+        # the map tags and Overture, and what neither shows is guessed
+        s.raster = lib.Raster() if os.path.exists(f'{RAW}/open_buildings/height_2023.npz') else None
         s.out = Counter()
 
     def look(s, b):
-        r = b['r'] = s.raster.under(b['poly'])
+        r = b['r'] = s.raster.under(b['poly']) if s.raster else None
         t = b['tags']
         tagh = lib.num(t.get('height') or t.get('building:height'))
         if tagh is None and t.get('building:levels'):
@@ -93,7 +117,10 @@ class Heights:
         if b['src'] != 'osm' or b.get('part') or b['tags'].get('name'): return True
         if b['gone']: s.out['left out, gone from the height map'] += 1; return False
         r = b['r']
-        if r is None or r[3] < .3:
+        if r is None:
+            if b['poly'].area > 120 or b['tags'].get('building:levels'): return True
+            s.out['left out, nothing stands'] += 1; return False
+        if r[3] < .3:
             if b['poly'].area > 500 and b.get('conf', 1) >= .8: return True
             s.out['left out, nothing stands'] += 1; return False
         return True

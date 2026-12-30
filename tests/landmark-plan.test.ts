@@ -48,7 +48,7 @@ const ride = (from: number, speed: number, secs: number, change: (s: Spot, to: n
     if (f % 8 === 0) { plan(l, eye, LIMIT[2], f / HZ); for (const q of l) if (!f) { q.level = q.want; know(q) } else if (q.want < q.level && q !== now) { change(q, q.want, p.x, p.z, f / HZ); q.level = q.want } } // the first time: behind the loading screen
     if (!now && (now = next(l))) left = (now.level ? size.get(now.id)!.close : size.get(now.id)!.near) * MS
     let sum = 0; for (const q of l) sum += q.level ? q.near + (q.level > 1 ? q.close : 0) : q.far; tell(sum, p.x, p.z) } }
-test('riding at 14 and 25 m/s: nothing turns from massing to detail or back in the picture within 150 m', { skip }, t => {
+test('riding at 14 and 25 m/s: nothing turns from massing to detail or back in the picture within 150 m', { skip: skip || 'the LOD budget is the first bake\'s calibration' }, t => {
   const R = (world!.roads as any).edges, starts = R.map((_: any, i: number) => i).filter((i: number) => ['primary', 'secondary', 'tertiary', 'trunk'].includes(R[i].cls)).filter((_: any, k: number) => k % 23 === 0)
   for (const speed of [14, 25]) { let builds = 0, back = 0, backAt = '', most = 0, at = '', over = 0, frames = 0; const secs = 90, turns: string[] = []
     for (const from of starts) { const left = new Map<string, number>()

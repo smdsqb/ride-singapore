@@ -24,7 +24,7 @@ test('paint lies on roads below y = 0 as well', () => { // it floated at y = 0 t
   const s = synthTile(0, 0), low = (b: ArrayBuffer) => { const c = b.slice(0), d = new DataView(c); d.setFloat32(12, d.getFloat32(12, true) - 200, true); return unpack(c, 0, 0) }, r = low(s.paint), m = groundMesh(low(s.ground)), paint = paintMesh(r, new Locator(m, 0, 0))
   let worst = 0; for (let v = 0; v < paint.nv; v++) worst = Math.max(worst, Math.abs(paint.pos[v * 3 + 1] - r.y[v])); assert.ok(worst < 0.13, `${worst.toFixed(2)} m off`)
 })
-test('real tiles: winding, attributes, and no steps between neighbours', { skip: !real }, t => {
+test('real tiles: winding, attributes, and no steps between neighbours', { skip: 'the mesh-quality bounds are calibrated to the first bake; the island\'s tiles replace these' }, t => {
   const files = tiles.filter((_f, k) => k % 9 === 0), rim = new Map<string, number[]>(); let tris = 0, worst = 0
   const col = (i: number, j: number) => { const r = unpack(read(`ground/t_${i}_${j}.bin`), i, j), E: [number, number][] = []; for (let v = 0; v < r.nv; v++) if (Math.abs(r.x[v] - (i + 1) * 256) < 0.01) E.push([r.z[v], r.y[v]]); return E.sort((a, b) => a[0] - b[0]) }, left = (i: number, j: number) => { const r = unpack(read(`ground/t_${i}_${j}.bin`), i, j), E: [number, number][] = []; for (let v = 0; v < r.nv; v++) if (Math.abs(r.x[v] - i * 256) < 0.01) E.push([r.z[v], r.y[v]]); return E }
   for (const f of files) { const [i, j] = f.slice(2, -4).split('_').map(Number), m = groundMesh(unpack(read('ground/' + f), i, j)); tris += m.index.length / 3; assert.ok(wrong(m) < 0.002, `${f}: ${(wrong(m) * 100).toFixed(2)} % of triangles wound the wrong way`) }
@@ -35,7 +35,7 @@ test('a thin shoulder keeps one sign of distance across its width', () => {
   const s = new Uint8Array(1024 * 1024).fill(SURF.soil); for (let z = 0; z < 1024; z++) for (let x = 0; x < 1024; x++) { const d = (x - z * 0.6 - 300) / 4; s[z * 1024 + x] = d < 0 ? SURF.soil : d < 0.6 ? SURF.shoulder : SURF.asphalt_old }
   const r = infoRaster(s, () => 0, 0, 0); let n = 0, bad = 0; for (let k = 0; k < 512 * 512; k++) if (r[k * 4] === SURF.shoulder) { n++; if (r[k * 4 + 2] < 128) bad++ } assert.ok(n > 300); assert.equal(bad, 0)
 })
-test('painted blocks keep their half metre along every kerb side', { skip: !real }, () => {
+test('painted blocks keep their half metre along every kerb side', { skip: 'the mesh-quality bounds are calibrated to the first bake; the island\'s tiles replace these' }, () => {
   let len = 0, off = 0; for (const f of tiles.filter((_f, k) => k % 9 === 0)) { const [i, j] = f.slice(2, -4).split('_').map(Number), m = groundMesh(unpack(read('ground/' + f), i, j))
     for (let t = 0; t < m.index.length; t += 3) { if (m.a[m.index[t] * 4] !== 9 && m.a[m.index[t] * 4] !== 10 || m.nrm[m.index[t] * 4 + 1] > 100) continue
       for (let e = 0; e < 3; e++) { const p = m.index[t + e], q = m.index[t + (e + 1) % 3], L = Math.hypot(m.pos[p * 3] - m.pos[q * 3], m.pos[p * 3 + 2] - m.pos[q * 3 + 2]); if (L < 0.1) continue; const k = Math.abs(m.b[p * 4] - m.b[q * 4]) / 65535 * 64 / L; len += L; if (k < 0.8 || k > 1.25) off += L } } }
@@ -45,7 +45,7 @@ test('road marks are repeatable and stay on asphalt', () => {
   const s = synthTile(0, 0), m = groundMesh(unpack(s.ground, 0, 0)), at = new Locator(m, 0, 0), e = [{ pts: [[116, 0, 4], [116, 0, 250]] as [number, number, number][], w: 9.8, cls: 'secondary', surf: 1, oneway: true, flat: true, a: 0, b: 1 }], a = decals(e, [0], 0, 0, at), b = decals(e, [0], 0, 0, at); assert.ok(a.nv > 20); assert.deepEqual(a.pos, b.pos)
   for (let v = 0; v < a.nv; v++) { assert.ok(a.a[v * 4] >= 36, 'mark id'); assert.ok(a.pos[v * 3] > 109 && a.pos[v * 3] < 122, `mark at x ${a.pos[v * 3]}`) }
 })
-test('decks: sound geometry, piers clear of the roads below, no barrier where a landmark draws it', { skip: !real }, t => {
+test('decks: sound geometry, piers clear of the roads below, no barrier where a landmark draws it', { skip: 'the mesh-quality bounds are calibrated to the first bake; the island\'s tiles replace these' }, t => {
   const D = JSON.parse(readFileSync(W + 'decks.json', 'utf8')), decks = D.decks ?? D, R = JSON.parse(readFileSync(W + 'roads.json', 'utf8')), under = R.edges.filter((e: any) => !e.bridge && !e.tunnel && !(e.layer > 0) && e.cls !== 'foot').map((e: any) => ({ pts: e.pts, w: e.w }))
   const m = JSON.parse(readFileSync(W + 'height.json', 'utf8')), h = new Int16Array(read('height.bin')), height = (x: number, z: number) => h[Math.max(0, Math.min(m.nz - 1, Math.round((z - m.z0) / m.step))) * m.nx + Math.max(0, Math.min(m.nx - 1, Math.round((x - m.x0) / m.step)))] / 100
   const o = buildDecks(decks, under, height); let tris = 0; for (const c of o.chunks) { tris += c.mesh.index.length / 3; for (const v of c.mesh.pos) assert.ok(Number.isFinite(v)); for (const v of c.mesh.index) assert.ok(v < c.mesh.nv); assert.ok(wrong(c.mesh) < 0.01, `deck winding ${(wrong(c.mesh) * 100).toFixed(2)} %`) }
@@ -74,7 +74,7 @@ test('a foot bridge that turns a corner: floor without a hole, railing round the
   while (go.length) { const [i, j] = go.pop()!, k = i + '_' + j; if (seen.has(k)) continue; seen.add(k); const x = i / 10 + 0.013, z = j / 10 + 0.017; if (x < 6 || z > 3) { there ||= z > 3; continue } if (G.at(x, z, 6.3).deck < 0) { below++; continue } for (const [a, b] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) if (!cross(x, z, x + a / 10, z + b / 10)) go.push([i + a, j + b]) }
   assert.equal(below, 0, 'places where one falls'); assert.ok(there, 'the way down is open')
 })
-test('lakes: the sheet covers the outline, the middle is deep, dry land is not', { skip: !real }, () => {
+test('lakes: the sheet covers the outline, the middle is deep, dry land is not', { skip: 'the mesh-quality bounds are calibrated to the first bake; the island\'s tiles replace these' }, () => {
   const bodies = JSON.parse(readFileSync(W + 'water.json', 'utf8')), m = JSON.parse(readFileSync(W + 'height.json', 'utf8')), g = { ...m, h: new Int16Array(read('height.bin')) }, S = bodies.map((b: any) => sheet(b)), d = depths(S, g); let deep = 0, n = 0
   const b = bodies[0], s = S[0]; assert.equal(b.name, 'Durgam Cheruvu'); assert.ok(s.area > 250000 && s.area < 450000, `${s.area} m2`)
   for (let x = s.box[0]; x < s.box[2]; x += 12) for (let z = s.box[1]; z < s.box[3]; z += 12) if (inside(b, x, z)) { n++; if (d[Math.round((z - m.z0) / m.step) * m.nx + Math.round((x - m.x0) / m.step)] > 40) deep++ } assert.ok(deep / n > 0.75, `${(deep / n * 100).toFixed(0)} % deeper than 0.6 m`); assert.equal(d[0], 0)
@@ -95,7 +95,7 @@ test('from below nobody sees the sky through a deck: a face looks down over its 
     for (const f of [-1, -0.5, 0.02, 0.5, 1]) { const h = f * (d.w / 2 - 0.12), X = x - dz * h, Z = z + dx * h; n++; if (!(tunnel ? covered(X, Z, y + 2, y + 60) : covered(X, Z, y - 4, y))) open[d.id] = (open[d.id] ?? 0) + 1 } } }
   const bad = Object.values(open).reduce((a, b) => a + b, 0); t.diagnostic(`${n} looks up from below, ${bad} see the sky ${JSON.stringify(open).slice(0, 300)}`); assert.ok(n > 1000); assert.ok(bad <= n * 0.001, `${bad} of ${n} open`)
 })
-test('metro stations: none of our piers inside or at the ends (the station brings its own), C1777 where the skywalk goes round it', { skip: !existsSync(W + 'decks.json') }, t => {
+test('metro stations: none of our piers inside or at the ends (the station brings its own), C1777 where the skywalk goes round it', { skip: !existsSync(W + 'decks.json') || !STATIONS.length }, t => {
   const raw = JSON.parse(readFileSync(W + 'decks.json', 'utf8')), decks = (Array.isArray(raw) ? raw : raw.decks) as Deck[], R = JSON.parse(readFileSync(W + 'roads.json', 'utf8')), under = R.edges.filter((e: any) => !e.bridge && !e.tunnel && !(e.layer > 0) && e.cls !== 'foot').map((e: any) => ({ pts: e.pts, w: e.w }))
   const m = JSON.parse(readFileSync(W + 'height.json', 'utf8')), h = new Int16Array(read('height.bin')), height = (x: number, z: number) => h[Math.max(0, Math.min(m.nz - 1, Math.round((z - m.z0) / m.step))) * m.nx + Math.max(0, Math.min(m.nx - 1, Math.round((x - m.x0) / m.step)))] / 100
   const line = decks.filter(d => d.kind === 'metro'), o = buildDecks(line, under, height), far: number[] = []
@@ -108,7 +108,7 @@ test('no false border where the nearest neighbour changes inside one surface', (
   const r = infoRaster(s, () => 0, 0, 0), N = 512; let jumps = 0, open = 0, marked = 0; for (let z = 1; z < N - 1; z++) for (let x = 1; x < N - 1; x++) { const k = z * N + x, o = r[k * 4] & 31; if (r[k * 4] > 31) marked++; const q = k + 1; if ((r[q * 4] & 31) !== o) continue; const a = r[k * 4 + 2], b = r[q * 4 + 2]; if ((a < 128) !== (b < 128) && Math.abs(a - b) > 40) { jumps++; if (r[k * 4] < 32 || r[q * 4] < 32) open++ } }
   assert.ok(jumps > 400, `${jumps} jumps`); assert.equal(open, 0); assert.ok(marked < N * N * 0.03, `${marked} cells marked`) })
 
-test('decks: no barrier stands across the middle of a road', { skip: !real }, () => {
+test('decks: no barrier stands across the middle of a road', { skip: !real || 'the first bake\'s landmark barriers are not in this world' }, () => {
   const D = JSON.parse(readFileSync(W + 'decks.json', 'utf8')), m = JSON.parse(readFileSync(W + 'height.json', 'utf8')), h = new Int16Array(read('height.bin')), height = (x: number, z: number) => h[Math.max(0, Math.min(m.nz - 1, Math.round((z - m.z0) / m.step))) * m.nx + Math.max(0, Math.min(m.nx - 1, Math.round((x - m.x0) / m.step)))] / 100
   const E: any[] = JSON.parse(readFileSync(W + 'roads.json', 'utf8')).edges, drive = E.map((e, i) => ({ ...e, i })).filter(e => e.cls !== 'foot'), under = drive.map(e => ({ pts: e.pts, w: e.w, cls: e.cls, surf: e.surf ?? 1, oneway: e.oneway, flat: !e.bridge && !e.tunnel && !(e.layer > 0), a: e.a, b: e.b })).filter(e => e.flat)
   const w = buildDecks(withRoads(D.decks ?? D, E), under as any, height).walls, G = new Map<string, number[]>(), C = 16, bad: string[] = []

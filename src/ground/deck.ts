@@ -69,7 +69,7 @@ export function simplify(p: V[], tol = 0.02, gap = 24): number[] {
  *  and the Road 45 viaduct beyond it carry the same kind in decks.json but are ordinary girder decks, drawn here. */
 export const SPAN = { x: 745.6, z: 695.25, dx: 0.969, dz: -0.2468, half: 213, side: 30 }
 /** Where src/landmarks/metro-stations carries the line: it brings piers, platform walls and ribs; track, slab and underside stay here. World x, z of both ends: Raidurg, HITEC City, Durgam Cheruvu, Madhapur. */
-export const STATIONS: [number, number, number, number][] = []   // the ends of each elevated stretch kept pier-free for a station; the island bake fills these from its railway
+export const STATIONS: [number, number, number, number][] = MIYAPUR ? [] : []   // the ends of each elevated stretch kept pier-free for a station; the island bake fills these from its railway
 /** A deck whose road does not run down its middle: the approaches of the cable bridge reach further out than in. Lane paint follows the road, as the traffic does. */
 export type DeckLine = Deck & { road?: { pts: V[]; w: number } }
 /** [from metre, surface id] along `pts`, for a deck that changes its surface on the way */

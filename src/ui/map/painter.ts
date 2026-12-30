@@ -36,6 +36,8 @@ export function mapServer(changed: () => void = () => {}) {
   const grow = (c: Cell, x: number, z: number) => { if (x < c.x0) c.x0 = x; if (x > c.x1) c.x1 = x; if (z < c.z0) c.z0 = z; if (z > c.z1) c.z1 = z }
   const ring = (list: number[][], close: boolean) => { const p = new Path2D(); for (const r of list) { p.moveTo(r[0], r[1]); for (let i = 2; i < r.length; i += 2) p.lineTo(r[i], r[i + 1]); if (close) p.closePath() } return p }
   const load = (r: PackedRoads, f: MapFile) => {
+    // a map file from any city carries what it has: missing layers are empty
+    f.water ??= []; f.parks ??= []; f.areas ??= []; f.streets ??= {}; f.metro ??= []; f.places ??= []
     file = f; water = ring(f.water, true); parks = ring(f.parks, true)
     mrt = []; { const byCol = new Map<string, Path2D>(); for (const m of f.metro ?? []) { const col = typeof m === 'number' || Array.isArray(m) ? C.metro : m.c || C.metro; const p = typeof m === 'number' || Array.isArray(m) ? m : m.p; const q = ring([p as number[]], false); const g = byCol.get(col) ?? new Path2D(); g.addPath(q); byCol.set(col, g) } for (const [col, p] of byCol) mrt.push({ col, p }) }
     const best = new Map<string, Tag[]>()

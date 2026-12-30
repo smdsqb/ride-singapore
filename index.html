@@ -67,8 +67,8 @@ html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: non
   }
   let again; try { again = JSON.parse(sessionStorage.getItem(miyapur ? 'hyd.again.miyapur' : 'hyd.again') || '{}').ll } catch {} // after a loss (src/core/rescue.ts) it goes on where it was
   const launch = !miyapur
-    ? params.get('ll') || again || '17.4357,78.382439,126'
-    : params.get('ll') || again || '17.493718,78.367953,265'
+    ? params.get('ll') || again || '1.292189,103.857563,119'
+    : params.get('ll') || again || '1.292189,103.857563,119'
   const q = launch.split(',').map(Number), at = { x: (q[1] - (miyapur ? 78.362 : 78.383)) * 106212, z: -(q[0] - (miyapur ? 17.495 : 17.438)) * 110668, h: q[2] || 0 }
   const view = () => ({ w: innerWidth, h: innerHeight, d: Math.min(devicePixelRatio || 1, touch ? 1.25 : 1.5) })
 

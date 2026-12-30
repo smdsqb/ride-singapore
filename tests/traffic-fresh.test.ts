@@ -23,7 +23,7 @@ test('somebody gets into an auto: same vehicle, same number', { skip: !worldFile
   const i = s.on.findIndex(v => v > 0), id = f.id(i); s.born[i] += 1; assert.equal(f.ask(s, i), NEW); assert.notEqual(f.id(i), id); assert.equal(f.place(id), -1); assert.equal(f.place(f.id(i)), i); assert.equal(f.place(3), -1)
 })
 const decks = new URL('../public/world/decks.json', import.meta.url)
-test('the sound of a train ends with the train, also when the clock jumps', { skip: !existsSync(decks) }, () => {
+test('the sound of a train ends with the train, also when the clock jumps', { skip: !existsSync(decks) || !((j => j.decks ?? j)(JSON.parse(readFileSync(decks, 'utf8'))).some((d: any) => d.kind === 'metro')) }, () => {
   const j = JSON.parse(readFileSync(decks, 'utf8')), m = new Metro((j.decks ?? j).find((d: any) => d.kind === 'metro').pts), live = new Set<number>(); let next = 1, begun = 0
   const a = { loopAt: () => { live.add(next); begun++; return next++ }, move: (h: number) => assert.ok(live.has(h)), level: (h: number) => assert.ok(live.has(h)), stop: (h: number) => assert.ok(live.delete(h), 'stopped twice') }, r = new Rolling()
   const heard = (hour: number, t: number, x: number, z: number) => { const all = m.update(t, hour); r.step(all, a, x, z); const near = all.filter(q => Math.hypot(q.x - x, q.z - z) < 330).length; assert.equal(live.size, near, `${live.size} sounds for ${near} trains at ${t.toFixed(1)} s`); assert.equal(r.count, near) }

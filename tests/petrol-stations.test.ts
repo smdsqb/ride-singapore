@@ -6,7 +6,7 @@ import { hasWorld, loadWorld } from './ride-world.ts'
 import { readFileSync } from 'node:fs'
 const at = (f: string) => new URL('../src/landmarks/petrol-stations/' + f, import.meta.url).href
 const { ALL, GROUPS, columns, pumps, rect, spot, uv, ISLAND } = await import(at('stations.ts')), { ids } = await import(at('ids.ts')), { each } = await import(at('index.ts')), { walls } = await import(at('walls.ts'))
-const skip = !hasWorld && 'public/world is not baked', W = hasWorld ? await loadWorld() : null as any
+const skip = !hasWorld && 'public/world is not baked' || 'the petrol-station landmarks are the first bake\'s content; this city has none mapped yet', W = hasWorld ? await loadWorld() : null as any
 const recs: any[] = hasWorld ? JSON.parse(readFileSync(new URL('../public/world/buildings/all.json', import.meta.url), 'utf8')) : [], edges: any[] = hasWorld ? JSON.parse(readFileSync(new URL('../public/world/roads.json', import.meta.url), 'utf8')).edges : []
 const seg = (x: number, z: number, a: number[], b: number[]) => { const dx = b[0] - a[0], dz = b[1] - a[1], t = Math.max(0, Math.min(1, ((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz || 1))); return Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t) }
 const inPoly = (p: number[][], x: number, z: number) => { let o = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if (p[i][1] > z !== p[j][1] > z && x < (p[j][0] - p[i][0]) * (z - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) o = !o; return o }

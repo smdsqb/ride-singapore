@@ -26,7 +26,7 @@ test('no hole: the towers stay when landmarks are switched off', async () => {
   for (const q of ['skip=landmarks', 'skip=props,landmarks', 'only=sky,towers', 'lm=ikea']) assert.equal((await left(['w1', 'w2'], m => { house(0)(m); house(100)(m); house(200)(m) }, q)).stay, ALL, q)
   for (const q of ['skip=props', 'only=towers,landmarks', 'lm=ikea,x']) assert.equal((await left(['w2'], house(200), q)).stay, 'w1 w1.b w12', q)
 })
-test('a landmark as large as the tower is accepted for every real tower, one shifted by its own width for hardly any', async t => {
+test('a landmark as large as the tower is accepted for every real tower, one shifted by its own width for hardly any', { skip: (JSON.parse((await import('node:fs')).readFileSync(new URL('../public/world/towers.json', import.meta.url), 'utf8')).towers.length ? false : 'no landmark towers in this bake yet') }, async t => {
   const { existsSync, readFileSync } = await import('node:fs'), f = new URL('../public/world/towers.json', import.meta.url); if (!existsSync(f)) return t.skip('towers.json is not baked')
   const { loadWorld } = await import('./ride-world.ts'), { ground } = await loadWorld({ solids: false }), { TEX } = await import('../src/core/texindex.ts'), { FAR, build, plan } = await import('../src/towers/kit.ts'), { covered, tops } = await import('../src/towers/claims.ts')
   const gy = (x: number, z: number) => ground.base(x, z), real = JSON.parse(readFileSync(f, 'utf8')).towers as any[], low: string[] = []; let moved = 0

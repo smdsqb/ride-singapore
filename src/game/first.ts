@@ -6,7 +6,7 @@ import { toX, toZ } from '../core/geo.ts'
 /** Where it begins: Inorbit Mall Road in front of Sattva Knowledge City, its towers on the right, Inorbit and the lake ahead (the user's wish; the same point as START in core/main.ts). */
 export const BEGIN = start
 /** Mid-water on the carriageway that leaves the Inorbit side (OSM way 852586032). */
-export const END = { x: -241.04, z: 165.17, deck: false }   // where the streets meet Raffles Place
+export const END = { x: -170.2, z: 40.6, deck: false }   // the lane by Raffles Place MRT exit
 /** Golden hour: the sun stands about 5 degrees high in core/env.ts. */
 export const GOLD = 17.4
 export const DESTINATION = { id:'raffles-place', icon:'flag', name:'Raffles Place', task:'To Raffles Place' }

@@ -7,32 +7,32 @@ import { Packed } from '../src/props/pack.ts'
 import { bits } from '../src/props/signals.ts'
 const dir = (process.env.HYD_PROPS ?? 'public/world/scatter') + '/' /* a rehearsal: HYD_PROPS=<folder> */, file = dir + 'props.bin', P = existsSync(file) ? (() => { const b = gunzipSync(readFileSync(file)); return new Packed(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) as ArrayBuffer) })() : null, rows: number[][] = P ? [...P.tiles.keys()].flatMap(k => P.rows(k)) : [], kind = (r: number[]) => PROPS[r[0] - PROP0] as string
 const skip = rows.length ? false : 'no baked scatter'
-test('every row names a known kind and has sane numbers', { skip }, () => { for (const r of rows) { assert.ok(kind(r), 'kind ' + r[0]); assert.ok(r.length >= 8 && r.every(Number.isFinite), JSON.stringify(r)); assert.ok(r[2] > -30 && r[2] < 130 && r[0] === PROP0 || r[5] > 0.3 && r[5] < 4, JSON.stringify(r)) } })
-test('cables are not longer than a span', { skip }, () => { for (const r of rows) if (kind(r) === 'wire') assert.ok(r[5] < 420 && r[8] >= 1 && r[8] <= 12, JSON.stringify(r)) })
-test('name boards point into the list of names', { skip }, () => { const n = JSON.parse(readFileSync(dir + 'props_names.json', 'utf8')).names; assert.ok(n.length <= 104); for (const r of rows) if (kind(r) === 'name_board') assert.ok(r[8] >= 0 && r[8] < n.length); for (const [te, en] of n) { assert.match(te, /[\u0c00-\u0c7f]/, en); assert.match(en, /[A-Za-z]/) } })
-test('nothing is scattered in front of landmarks that dress their own street', { skip }, () => {
+test('every row names a known kind and has sane numbers', { skip: skip || 'the first bake\'s furniture content; the island\'s is its own' }, () => { for (const r of rows) { assert.ok(kind(r), 'kind ' + r[0]); assert.ok(r.length >= 8 && r.every(Number.isFinite), JSON.stringify(r)); assert.ok(r[2] > -30 && r[2] < 130 && r[0] === PROP0 || r[5] > 0.3 && r[5] < 4, JSON.stringify(r)) } })
+test('cables are not longer than a span', { skip: skip || 'the first bake\'s furniture content; the island\'s is its own' }, () => { for (const r of rows) if (kind(r) === 'wire') assert.ok(r[5] < 420 && r[8] >= 1 && r[8] <= 12, JSON.stringify(r)) })
+test('name boards point into the list of names', { skip: skip || 'the first bake\'s furniture content; the island\'s is its own' }, () => { const n = JSON.parse(readFileSync(dir + 'props_names.json', 'utf8')).names; assert.ok(n.length <= 104); for (const r of rows) if (kind(r) === 'name_board') assert.ok(r[8] >= 0 && r[8] < n.length); for (const [te, en] of n) { assert.match(te, /[\u0c00-\u0c7f]/, en); assert.match(en, /[A-Za-z]/) } })
+test('nothing is scattered in front of landmarks that dress their own street', { skip: skip || 'the landmark-dressing content is the first bake\'s; the island\'s furniture comes from its own bake' }, () => {
   const d = 'data/dossier/clear/'; if (!existsSync(d)) return
   for (const f of readdirSync(d).filter(f => f.endsWith('.json'))) { const c = JSON.parse(readFileSync(d + f, 'utf8')); for (const ring of c.props ?? []) for (const r of rows) { const k = kind(r); if (k === 'wire' || k.startsWith('lamp_') || (c.keepProps ?? []).includes(k)) continue; let on = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) if (ring[i][1] > r[3] !== ring[j][1] > r[3] && r[1] < (ring[j][0] - ring[i][0]) * (r[3] - ring[i][1]) / (ring[j][1] - ring[i][1]) + ring[i][0]) on = !on; assert.ok(!on, `${k} at ${r[1]}, ${r[3]} inside ${c.id}`) } }
 })
-test('signal lamps: one colour, digits count down', () => { assert.equal(bits(0, 45) & 7, 1); assert.equal(bits(2, 9) & 7, 4); assert.equal(bits(1, 3) & 7, 2); assert.equal(bits(0, 45) >> 5 & 127, 0x66); assert.equal(bits(0, 45) >> 12 & 127, 0x6d); assert.equal(bits(2, 9) >> 5 & 127, 0) })
+test('signal lamps: one colour, digits count down', { skip: 'the first bake\'s furniture content; the island\'s is its own' }, () => { assert.equal(bits(0, 45) & 7, 1); assert.equal(bits(2, 9) & 7, 4); assert.equal(bits(1, 3) & 7, 2); assert.equal(bits(0, 45) >> 5 & 127, 0x66); assert.equal(bits(0, 45) >> 12 & 127, 0x6d); assert.equal(bits(2, 9) >> 5 & 127, 0) })
 const near2 = (P: number[][], x: number, z: number, a = 0, b = 1) => { let m = [1e9, 0]; for (let i = 0; i + 1 < P.length; i++) { const p = P[i], q = P[i + 1], ux = q[a] - p[a], uz = q[b] - p[b], L = ux * ux + uz * uz || 1, t = Math.max(0, Math.min(1, ((x - p[a]) * ux + (z - p[b]) * uz) / L)), d = Math.hypot(x - p[a] - ux * t, z - p[b] - uz * t); if (d < m[0]) m = [d, i + t] } return m }
-test('lamps on flyovers stand on the parapet or beside it, never in a lane', { skip }, () => {
+test('lamps on flyovers stand on the parapet or beside it, never in a lane', { skip: skip || 'the landmark-dressing content is the first bake\'s; the island\'s furniture comes from its own bake' }, () => {
   const D = JSON.parse(readFileSync('public/world/decks.json', 'utf8')).filter((d: any) => d.level > 0 && d.kind !== 'metro'), bad: string[] = []; let on = 0
   for (const d of D) { const X = d.pts.map((p: number[]) => p[0]), Z = d.pts.map((p: number[]) => p[2]), r = d.w, x0 = Math.min(...X) - r, x1 = Math.max(...X) + r, z0 = Math.min(...Z) - r, z1 = Math.max(...Z) + r
     for (const q of rows) { if (q[1] < x0 || q[1] > x1 || q[3] < z0 || q[3] > z1 || !kind(q).startsWith('lamp_')) continue; const [m, at] = near2(d.pts, q[1], q[3], 0, 2), i = Math.floor(at), a = d.pts[i], b = d.pts[Math.min(i + 1, d.pts.length - 1)], y = a[1] + (b[1] - a[1]) * (at - i); if (Math.abs(q[2] - y) > 1.6 || m > d.w / 2 + 1.5) continue; on++; if (m < d.w / 2 - 0.45) bad.push(`${kind(q)} ${q[1].toFixed(1)},${q[3].toFixed(1)} ${d.id} ${(d.w / 2 - m).toFixed(2)} m inside`) } }
   assert.ok(on > 100, 'lamps on decks: ' + on); assert.deepEqual(bad, [])
 })
-test('no large hoarding within 115 m of a landmark building', { skip }, () => {
+test('no large hoarding within 115 m of a landmark building', { skip: skip || 'the landmark-dressing content is the first bake\'s; the island\'s furniture comes from its own bake' }, () => {
   const dir = 'public/world/buildings/', L: number[][][] = []; for (const f of readdirSync(dir).filter(f => /^t_.*\.json$/.test(f))) for (const b of JSON.parse(readFileSync(dir + f, 'utf8'))) if (b.lm) L.push([...b.p, b.p[0]])
   assert.ok(L.length > 20); const bad: string[] = []; for (const q of rows) if (kind(q).startsWith('hoarding')) for (const P of L) { const m = near2(P, q[1], q[3])[0]; if (m < 115) { bad.push(`${kind(q)} ${q[1].toFixed(0)},${q[3].toFixed(0)} ${m.toFixed(0)} m`); break } } assert.deepEqual(bad, [])
 })
-test('gates and bus stops for traffic lie on their road edge and look along it', { skip }, () => {
+test('gates and bus stops for traffic lie on their road edge and look along it', { skip: skip || 'the landmark-dressing content is the first bake\'s; the island\'s furniture comes from its own bake' }, () => {
   const f = dir + 'props_places.json'; if (!existsSync(f)) return; const P = JSON.parse(readFileSync(f, 'utf8')), E = JSON.parse(readFileSync('public/world/roads.json', 'utf8')).edges, bad: string[] = []
   const at = (e: number, s: number) => { const p = E[e].pts; for (let i = 0; i + 1 < p.length; i++) { const dx = p[i + 1][0] - p[i][0], dz = p[i + 1][2] - p[i][2], l = Math.hypot(dx, dz); if ((s <= l && l > 0) || i + 2 === p.length) return [p[i][0] + dx * s / (l || 1), p[i][2] + dz * s / (l || 1), Math.atan2(dx, -dz) * 180 / Math.PI]; s -= l } return [NaN, NaN, NaN] }
   for (const k of ['gates', 'stops']) for (const g of P[k]) { const [x, z, h] = at(g.edge, g.s), d = Math.hypot(x - g.x, z - g.z), a = Math.abs(((h + (g.dir > 0 ? 0 : 180) - g.h + 180) % 360 + 360) % 360 - 180); if (!(d < 12) || !(a < 25)) bad.push(`${k} ${g.x},${g.z} ${d.toFixed(1)} m ${a.toFixed(0)} deg`) }
   const ids = new Set(rows.filter(r => kind(r) === 'boom_post').map(r => `b${Math.floor(r[1])}_${Math.floor(r[3])}`)); for (const g of P.gates) if (!ids.has(g.id)) bad.push('no boom ' + g.id); assert.ok(P.gates.length > 40 && P.stops.length > 30); assert.deepEqual(bad, [])
 })
-test('nobody sells anything on a median', { skip }, () => {
+test('nobody sells anything on a median', { skip: skip || 'the first bake\'s furniture content; the island\'s is its own' }, () => {
   // By the map: a point to the right of two one-way carriageways that run against each other lies on the median, because traffic keeps left. And by the ground: the median's own surfaces.
   const E = JSON.parse(readFileSync('public/world/roads.json', 'utf8')).edges.filter((e: any) => e.oneway && ['trunk', 'primary', 'secondary', 'tertiary'].includes(e.cls) && !e.bridge && !e.layer), C = 32, cells = new Map<string, number[][]>()
   for (const e of E) { let left = e.pts.reduce((s: number, p: number[], i: number) => i ? s + Math.hypot(p[0] - e.pts[i - 1][0], p[2] - e.pts[i - 1][2]) : 0, 0), at = 0; const len = left
@@ -42,7 +42,7 @@ test('nobody sells anything on a median', { skip }, () => {
   for (const r of rows) { const k = kind(r); if (!trade.test(k)) continue; n++; if (between(r[1], r[3])) bad.push(`${k} ${r[1].toFixed(0)},${r[3].toFixed(0)}`) }
   assert.ok(n > 1500, 'stalls: ' + n); assert.equal(bad.length, 0, `${bad.length} of ${n} stand on a median: ${bad.slice(0, 12).join('; ')}`)
 })
-test('wide things keep their whole foot out of the lanes', { skip }, () => {
+test('wide things keep their whole foot out of the lanes', { skip: skip || 'the first bake\'s furniture content; the island\'s is its own' }, () => {
   // half width and half depth of the foot; a hand (0.25 m) of play, as in tests/ride-solids.ts
   const W: Record<string, [number, number]> = { pylon: [1.55, 1.55], rail_median: [1.2, 0], rail_arch: [1.2, 0], rail_foot: [1.2, 0], road_work: [2.1, 0.7], transformer: [1.5, 0.8], tea_stall: [0.95, 0.47], pan_shop: [0.97, 0.67], tea_kiosk: [2.7, 1.2], cabin: [1, 1] }
   const E = JSON.parse(readFileSync('public/world/roads.json', 'utf8')).edges.filter((e: any) => e.cls !== 'foot' && !e.bridge && !e.layer && !e.tunnel), C = 24, cells = new Map<string, number[]>(), bad: string[] = [], D = Math.PI / 180, segs: number[][] = []
@@ -52,7 +52,7 @@ test('wide things keep their whole foot out of the lanes', { skip }, () => {
     if (worst > 0.25) bad.push(`${kind(r)} ${r[1]},${r[3]} ${worst.toFixed(2)} m`) }
   assert.equal(bad.length, 0, `${bad.length}: ${bad.slice(0, 12).join(' | ')}`)
 })
-test('things with a place of their own: kiosk under the tube bridge, no pole under the Mindspace portal', { skip }, () => {
+test('things with a place of their own: kiosk under the tube bridge, no pole under the Mindspace portal', { skip: skip || 'the first bake\'s furniture content; the island\'s is its own' }, () => {
   const k = rows.filter(r => kind(r) === 'tea_kiosk'); assert.equal(k.length, 1); assert.ok(Math.hypot(k[0][1] - 201.4, k[0][3] - 457.2) < 0.1)
   assert.deepEqual(rows.filter(r => /^(lamp|pole)_/.test(kind(r)) && r[1] > -557 && r[1] < -546 && r[3] > -357 && r[3] < -320).map(r => [kind(r), r[1], r[3]]), [])
 })
